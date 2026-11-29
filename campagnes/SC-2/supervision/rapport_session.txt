@@ -1,0 +1,47 @@
+==============================================================================
+ ECO-SENTINELLE - RAPPORT DE SESSION DE SUPERVISION
+ Station K1, lagune de Korba
+==============================================================================
+
+ Debut de session   : 2026-08-09 15:59:26
+ Duree              : 24 s
+ Messages recus     : 48
+ Alertes levees     : 36
+
+------------------------------------------------------------------------------
+ ETAT FINAL DES NOEUDS
+------------------------------------------------------------------------------
+NOEUD  PARAMETRE              DERNIERE   BATTERIE   MESSAGES
+------------------------------------------------------------------------------
+S1     Temperature         30.576 degC      76.0%          6
+S2     pH                      8.593 -      97.9%          6
+S3     Conductivite        8.343 mS/cm      97.9%          6
+S4     Oxygene dissous      2.738 mg/L      97.9%          6
+S5     Potentiel redox       67.864 mV      97.9%          6
+------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------
+ REPARTITION DES ALERTES PAR TYPE
+------------------------------------------------------------------------------
+   SEUIL          36  (100.0 %)
+
+------------------------------------------------------------------------------
+ DIX DERNIERES ALERTES
+------------------------------------------------------------------------------
+   15:59:44  ALERTE    S1   Temperature 30.739 degC > (seuil 30.0)
+   15:59:44  ALERTE    S1   Temperature 30.739 degC > (seuil 30.0)
+   15:59:44  ALERTE    S5   Potentiel redox 69.408 mV < (seuil 80.0)
+   15:59:44  ALERTE    S5   Potentiel redox 69.408 mV < (seuil 80.0)
+   15:59:46  CRITIQUE  S4   Oxygene dissous 2.738 mg/L < (seuil 3.0)
+   15:59:46  CRITIQUE  S4   Oxygene dissous 2.738 mg/L < (seuil 3.0)
+   15:59:46  ALERTE    S1   Temperature 30.576 degC > (seuil 30.0)
+   15:59:46  ALERTE    S1   Temperature 30.576 degC > (seuil 30.0)
+   15:59:46  ALERTE    S5   Potentiel redox 67.864 mV < (seuil 80.0)
+   15:59:46  ALERTE    S5   Potentiel redox 67.864 mV < (seuil 80.0)
+------------------------------------------------------------------------------
+
+ Journaux detailles :
+   supervision\journal_temps_reel.csv
+   supervision\alertes_temps_reel.csv
+
+==============================================================================

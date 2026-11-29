@@ -1,0 +1,6 @@
+;Temperature;pH;Conductivite;Oxygene dissous;Potentiel redox
+Temperature;1.0;0.883;0.891;-0.78;-0.502
+pH;0.883;1.0;0.787;-0.516;-0.332
+Conductivite;0.891;0.787;1.0;-0.725;-0.464
+Oxygene dissous;-0.78;-0.516;-0.725;1.0;0.643
+Potentiel redox;-0.502;-0.332;-0.464;0.643;1.0

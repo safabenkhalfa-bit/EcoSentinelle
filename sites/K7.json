@@ -1,0 +1,53 @@
+{
+  "_description": "Exemple : configuration K7 existante (config_K7.json), site FICTIF de demonstration. Essai technique, non valide. Valeurs relues dans config_K7.json ; les champs inconnus restent A_REMPLIR (rien n'est invente).",
+  "nom": "K7",
+  "lagune": "Site fictif K7 (profil océanique)",
+  "lagune_en": "Fictitious site K7 (oceanic profile)",
+  "description": "K7 - site fictif de demonstration (profil oceanique, oppose a K1)",
+  "statut": "essai technique, non validé",
+  "latitude": 37.1,
+  "longitude": 11.5,
+  "carte": {
+    "centre": [
+      37.1,
+      11.5
+    ],
+    "zoom": 12
+  },
+  "fichier_config_generateur": "config_K7.json",
+  "dossier_series": "series_config_K7",
+  "seuil_pluie_mm": "A_REMPLIR",
+  "duree_masque_pluie_j": "A_REMPLIR",
+  "validation": {
+    "source": "A_REMPLIR"
+  },
+  "prefixe_mqtt": "ecosentinelle/A_REMPLIR",
+  "journees_scenarios": "A_REMPLIR",
+  "sorties": "A_REMPLIR",
+  "parametres_F1": {
+    "latitude": {
+      "valeur": 37.1,
+      "source": "config_K7.json : _documentation.coordonnees"
+    },
+    "longitude": {
+      "valeur": 11.5,
+      "source": "config_K7.json : _documentation.coordonnees"
+    },
+    "S_base": {
+      "valeur": 37.5,
+      "source": "config_K7.json : salinite.S_base"
+    },
+    "T_base": {
+      "valeur": 22.0,
+      "source": "config_K7.json : temperature.T_base"
+    },
+    "A_s": {
+      "valeur": 3.0,
+      "source": "config_K7.json : temperature.A_s"
+    },
+    "pH_base": {
+      "valeur": 8.1,
+      "source": "config_K7.json : ph.pH_base"
+    }
+  }
+}

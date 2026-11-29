@@ -1,0 +1,56 @@
+==============================================================================
+ FICHE DE SCENARIO - SC-3
+ Indisponibilite temporaire (S2)
+==============================================================================
+
+ Classe             : B. Noeud et energie
+ Nature de la faute : omission bornee
+ Support technique  : senscript
+ Niveau de priorite : noyau
+ Verite terrain     : vrai positif
+
+------------------------------------------------------------------------------
+ REALITE MODELISEE
+------------------------------------------------------------------------------
+ Obstruction radio passagere par une embarcation ou la vegetation, ou
+ micro-coupure d'alimentation suivie d'un redemarrage automatique.
+
+------------------------------------------------------------------------------
+ COMPORTEMENT ATTENDU DU SYSTEME DE DETECTION
+------------------------------------------------------------------------------
+ Alerte SILENCE puis alerte RETOUR a la reprise. Eprouve la capacite du
+ systeme a constater un retablissement, que SC-1 ne teste pas. Comparer la
+ duree mesuree aux 24 s reels revele la resolution temporelle du systeme.
+
+------------------------------------------------------------------------------
+ MISE EN OEUVRE
+------------------------------------------------------------------------------
+ Attacher aux capteurs les scripts du dossier scenarios/SC-3/.
+ Ne modifier aucun autre parametre.
+
+------------------------------------------------------------------------------
+ PARAMETRES EFFECTIFS DE L'INJECTION
+------------------------------------------------------------------------------
+   S2   transformation : interruptions
+        cycles_silencieux        : 12
+        emissions                : 36
+        fenetres_s               : [(34, 58)]
+
+------------------------------------------------------------------------------
+ RESULTAT OBSERVE  (a completer apres execution)
+------------------------------------------------------------------------------
+   Instant reel de la panne t_panne      : ......... s
+   Instant de la premiere alerte         : ......... s
+   Delai de detection                    : ......... s
+   Type d'alerte levee                   : ..................
+   PDR observe                           : ......... %
+   Energie moyenne consommee             : ......... J
+   Classement dans la matrice de confusion :
+     [ ] vrai positif   [ ] faux negatif
+     [ ] faux positif   [ ] vrai negatif
+   Interpretation (ecart, cause mecanique, consequence terrain) :
+     ........................................................
+     ........................................................
+     ........................................................
+
+==============================================================================

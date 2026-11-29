@@ -1,0 +1,23 @@
+==========================================================================
+ DETECTEUR ML SUR CUPCARBON - campagne ML-03-v2
+==========================================================================
+ Mesures recues par S9 : 576 / 576  (doublons elimines : 0)
+ Modele : RF_adapte_v2 (seuil 0.605) + Isolation Forest
+ Verite terrain : panne pic sur S4 a partir du cycle 12 (t = 24 s)
+
+ Alarmes par capteur (cycle de la premiere alarme) :
+   S1 :  0 alarmes  
+   S2 :  0 alarmes  
+   S3 :  0 alarmes  
+   S4 :  2 alarmes  premiere au cycle 46 (t = 92.0 s)
+   S5 :  0 alarmes  
+   S7 :  0 alarmes  
+
+ RESULTAT : panne DETECTEE
+   delai : 34 cycles = 17.0 h reelles = 68 s simulees
+   detectee par : Isolation Forest
+   capteur designe par le modele : S4 (correct)
+   type probable a la 1re alerte : pic (75 %)  (correct)
+   type majoritaire sur les 2 alertes : pic (1/2)  (correct)
+   pourquoi : mesure plus bruitee que d'habitude; variation brusque sur CE capteur seulement; mesure qui varie plus que d'habitude [SHAP]
+   fausses alertes (autres capteurs ou avant la panne) : 0

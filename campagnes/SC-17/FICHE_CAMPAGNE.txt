@@ -1,0 +1,40 @@
+==============================================================================
+ FICHE DE CAMPAGNE - SC-17
+ Eco-Sentinelle, station K1, lagune de Korba
+==============================================================================
+
+ Scenario      : (non repertorie)
+ Archive le    : 2026-09-04 00:41:28
+ Note          : relais S6, adressage direct, propagation active
+
+------------------------------------------------------------------------------
+ SENSCRIPTS ATTACHES AUX NOEUDS
+------------------------------------------------------------------------------
+   GW_passerelle.csc
+   R1_relais.csc
+   S1_temperature.csc
+   S2_ph.csc
+   S3_conductivite.csc
+   S4_oxygene.csc
+   S5_potentiel.csc
+   S5_redox.csc
+   S6_relais.csc
+
+------------------------------------------------------------------------------
+ VOLUMETRIE
+------------------------------------------------------------------------------
+   Journal de simulation : 14278 lignes
+   Mesures supervisees   : 390
+   Alertes journalisees  : 267
+
+------------------------------------------------------------------------------
+ A REMPLIR APRES LECTURE DU RAPPORT DE METRIQUES
+------------------------------------------------------------------------------
+   Instant reel de la panne (t_panne)  : ......... s
+   Instant de la premiere alerte       : ......... s
+   Delai de detection                  : ......... s
+   Interpretation de l'ecart avec SC-0 :
+     ....................................................
+     ....................................................
+
+==============================================================================

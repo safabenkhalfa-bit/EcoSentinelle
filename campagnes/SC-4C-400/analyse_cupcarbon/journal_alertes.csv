@@ -1,0 +1,31 @@
+t_simulation_s;action;passerelle;noeud_source;parametre;valeur;unite;seuil;etat;changement_etat
+1.5861;MARK;S9;S4;Oxygene dissous;2.906;mg/L;3.0;ALERTE;OUI
+3.5861;MARK;S9;S4;Oxygene dissous;2.718;mg/L;3.0;ALERTE;NON
+5.5861;MARK;S9;S4;Oxygene dissous;2.479;mg/L;3.0;ALERTE;NON
+7.5861;MARK;S9;S4;Oxygene dissous;2.712;mg/L;3.0;ALERTE;NON
+9.5861;MARK;S9;S4;Oxygene dissous;2.782;mg/L;3.0;ALERTE;NON
+11.5861;MARK;S9;S4;Oxygene dissous;2.738;mg/L;3.0;ALERTE;NON
+17.3808;MARK;S9;S4;Oxygene dissous;2.464;mg/L;3.0;ALERTE;NON
+19.3808;MARK;S9;S4;Oxygene dissous;2.208;mg/L;3.0;ALERTE;NON
+22.3764;MARK;S9;S4;Oxygene dissous;2.388;mg/L;3.0;ALERTE;NON
+24.3764;MARK;S9;S4;Oxygene dissous;2.451;mg/L;3.0;ALERTE;NON
+26.3764;MARK;S9;S4;Oxygene dissous;2.458;mg/L;3.0;ALERTE;NON
+28.3764;MARK;S9;S4;Oxygene dissous;2.677;mg/L;3.0;ALERTE;NON
+36.4520;MARK;S9;S4;Oxygene dissous;2.913;mg/L;3.0;ALERTE;NON
+40.3992;MARK;S9;S4;Oxygene dissous;2.969;mg/L;3.0;ALERTE;NON
+42.3992;MARK;S9;S4;Oxygene dissous;2.944;mg/L;3.0;ALERTE;NON
+53.5380;UNMARK;S9;S4;Oxygene dissous;3.676;mg/L;3.0;RETOUR NORMAL;OUI
+55.5380;UNMARK;S9;S4;Oxygene dissous;3.192;mg/L;3.0;RETOUR NORMAL;NON
+57.5380;UNMARK;S9;S4;Oxygene dissous;3.767;mg/L;3.0;RETOUR NORMAL;NON
+60.2949;UNMARK;S9;S4;Oxygene dissous;4.259;mg/L;3.0;RETOUR NORMAL;NON
+62.6150;UNMARK;S9;S4;Oxygene dissous;3.823;mg/L;3.0;RETOUR NORMAL;NON
+71.4024;UNMARK;S9;S4;Oxygene dissous;3.877;mg/L;3.0;RETOUR NORMAL;NON
+74.4468;UNMARK;S9;S4;Oxygene dissous;3.806;mg/L;3.0;RETOUR NORMAL;NON
+78.8156;UNMARK;S9;S4;Oxygene dissous;3.809;mg/L;3.0;RETOUR NORMAL;NON
+81.9823;UNMARK;S9;S4;Oxygene dissous;3.847;mg/L;3.0;RETOUR NORMAL;NON
+84.9550;UNMARK;S9;S4;Oxygene dissous;4.057;mg/L;3.0;RETOUR NORMAL;NON
+88.0016;UNMARK;S9;S4;Oxygene dissous;3.445;mg/L;3.0;RETOUR NORMAL;NON
+90.0016;UNMARK;S9;S4;Oxygene dissous;3.804;mg/L;3.0;RETOUR NORMAL;NON
+92.8804;UNMARK;S9;S4;Oxygene dissous;3.711;mg/L;3.0;RETOUR NORMAL;NON
+99.8783;UNMARK;S9;S4;Oxygene dissous;3.58;mg/L;3.0;RETOUR NORMAL;NON
+101.8791;UNMARK;S9;S4;Oxygene dissous;3.927;mg/L;3.0;RETOUR NORMAL;NON

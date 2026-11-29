@@ -1,0 +1,3 @@
+# identifiants et donnees locales : jamais versionnes
+.env
+donnees/

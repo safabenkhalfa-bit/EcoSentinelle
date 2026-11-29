@@ -1,0 +1,39 @@
+==============================================================================
+ FICHE DE CAMPAGNE - ML-06-R
+ Eco-Sentinelle, station K1, lagune de Korba
+==============================================================================
+
+ Scenario      : (non repertorie)
+ Archive le    : 2026-11-01 02:08:11
+ Note          : -
+
+------------------------------------------------------------------------------
+ SENSCRIPTS ATTACHES AUX NOEUDS
+------------------------------------------------------------------------------
+   GW_passerelle.csc
+   S1_temperature.csc
+   S2_ph.csc
+   S3_conductivite.csc
+   S4_oxygene.csc
+   S5_redox.csc
+   S6_relais.csc
+   S7_niveau.csc
+
+------------------------------------------------------------------------------
+ VOLUMETRIE
+------------------------------------------------------------------------------
+   Journal de simulation : 32909 lignes
+   Mesures supervisees   : 336
+   Alertes journalisees  : 252
+
+------------------------------------------------------------------------------
+ A REMPLIR APRES LECTURE DU RAPPORT DE METRIQUES
+------------------------------------------------------------------------------
+   Instant reel de la panne (t_panne)  : ......... s
+   Instant de la premiere alerte       : ......... s
+   Delai de detection                  : ......... s
+   Interpretation de l'ecart avec SC-0 :
+     ....................................................
+     ....................................................
+
+==============================================================================

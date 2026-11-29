@@ -1,0 +1,577 @@
+cycle;t_sim_s;heure_reelle;capteur;valeur;recue;proba_RF;score_IF;alarme_RF;alarme_IF;alarme;capteur_designe;reattribuee_de;alerte_environnementale;type_probable;explication
+0;0.47523918342474114;J1 00:00;S1;31.057;True;0.329;0.343;False;False;False;S7;;False;;
+1;2.476072516758074;J1 00:30;S1;31.183;True;0.318;0.331;False;False;False;S3;;False;;
+2;4.476072516758073;J1 01:00;S1;31.231;True;0.361;0.328;False;False;False;S3;;False;;
+3;6.47607251675807;J1 01:30;S1;31.172;True;0.348;0.327;False;False;False;S4;;False;;
+4;8.455239183424732;J1 02:00;S1;31.23;True;0.385;0.326;False;False;False;S7;;False;;
+5;10.47607251675806;J1 02:30;S1;31.099;True;0.412;0.33;False;False;False;S1;;False;;
+6;12.476072516758057;J1 03:00;S1;31.171;True;0.372;0.329;False;False;False;S3;;False;;
+7;14.476072516758054;J1 03:30;S1;31.379;True;0.31;0.33;False;False;False;S7;;False;;
+8;16.476072516758066;J1 04:00;S1;31.283;True;0.323;0.326;False;False;False;S4;;False;;
+9;18.476072516758073;J1 04:30;S1;31.278;True;0.297;0.329;False;False;False;S7;;False;;
+10;20.47607251675808;J1 05:00;S1;31.412;True;0.306;0.329;False;False;False;S7;;False;;
+11;22.476072516758087;J1 05:30;S1;30.989;True;0.337;0.349;False;False;False;S1;;False;;
+12;24.476072516758094;J1 06:00;S1;31.273;True;0.354;0.343;False;False;False;S7;;False;;
+13;26.4760725167581;J1 06:30;S1;31.429;True;0.322;0.33;False;False;False;S7;;False;;
+14;28.47607251675811;J1 07:00;S1;31.476;True;0.322;0.33;False;False;False;S7;;False;;
+15;30.476072516758116;J1 07:30;S1;31.474;True;0.292;0.332;False;False;False;S7;;False;;
+16;32.476072516758094;J1 08:00;S1;32.037;True;0.28;0.357;False;False;False;S7;;False;;
+17;34.47607251675808;J1 08:30;S1;31.895;True;0.3;0.335;False;False;False;S7;;False;;
+18;36.476072516758066;J1 09:00;S1;32.033;True;0.322;0.332;False;False;False;S7;;False;;
+19;38.456072516758056;J1 09:30;S1;32.16;True;0.311;0.336;False;False;False;S4;;False;;
+20;40.47607251675804;J1 10:00;S1;31.913;True;0.306;0.341;False;False;False;S2;;False;;
+21;42.47607251675802;J1 10:30;S1;32.029;True;0.339;0.334;False;False;False;S3;;False;;
+22;44.47523918342468;J1 11:00;S1;32.061;True;0.337;0.334;False;False;False;S7;;False;;
+23;46.476072516757995;J1 11:30;S1;31.982;True;0.351;0.333;False;False;False;S7;;False;;
+24;48.47607251675798;J1 12:00;S1;32.581;True;0.394;0.373;False;False;False;S5;;False;;
+25;50.47607251675797;J1 12:30;S1;32.464;True;0.43;0.351;False;False;False;S5;;False;;
+26;52.47523918342462;J1 13:00;S1;32.506;True;0.348;0.346;False;False;False;S5;;False;;
+27;54.47607251675794;J1 13:30;S1;32.469;True;0.503;0.339;False;False;False;S5;;False;;
+28;56.476072516757924;J1 14:00;S1;32.328;True;0.431;0.342;False;False;False;S5;;False;;
+29;58.47607251675791;J1 14:30;S1;32.141;True;0.341;0.335;False;False;False;S5;;False;;
+30;60.476072516757895;J1 15:00;S1;32.491;True;0.375;0.348;False;False;False;S5;;False;;
+31;62.456072516757885;J1 15:30;S1;32.43;True;0.382;0.336;False;False;False;S5;;False;;
+32;64.4360725167579;J1 16:00;S1;32.8;True;0.482;0.359;False;False;False;S5;;False;;
+33;66.4744058500913;J1 16:30;S1;32.611;True;0.406;0.345;False;False;False;S5;;False;;
+34;68.47523918342466;J1 17:00;S1;32.073;True;0.354;0.353;False;False;False;S5;;False;;
+35;70.47607251675804;J1 17:30;S1;32.479;True;0.407;0.356;False;False;False;S5;;False;;
+36;72.47607251675808;J1 18:00;S1;32.098;True;0.351;0.345;False;False;False;S5;;False;;
+37;74.47607251675812;J1 18:30;S1;32.03;True;0.324;0.34;False;False;False;S5;;False;;
+38;76.47607251675817;J1 19:00;S1;32.192;True;0.373;0.338;False;False;False;S5;;False;;
+39;78.47607251675821;J1 19:30;S1;32.064;True;0.374;0.332;False;False;False;S5;;False;;
+40;80.47607251675825;J1 20:00;S1;31.853;True;0.375;0.335;False;False;False;S5;;False;;
+41;82.4760725167583;J1 20:30;S1;32.212;True;0.359;0.349;False;False;False;S5;;False;;
+42;84.47607251675834;J1 21:00;S1;31.885;True;0.365;0.345;False;False;False;S5;;False;;
+43;86.47607251675838;J1 21:30;S1;31.833;True;0.363;0.332;False;False;False;S5;;False;;
+44;88.47607251675842;J1 22:00;S1;31.312;True;0.364;0.353;False;False;False;S5;;False;;
+45;90.47607251675846;J1 22:30;S1;32.014;True;0.359;0.41;False;False;False;S5;;False;;
+46;92.4760725167585;J1 23:00;S1;30.998;True;0.423;0.431;False;False;False;S5;;False;;
+47;94.47607251675855;J1 23:30;S1;31.473;True;0.324;0.362;False;False;False;S5;;False;;
+48;96.47607251675859;J2 00:00;S1;31.468;True;0.32;0.337;False;False;False;S5;;False;;
+49;98.4752391834253;J2 00:30;S1;31.601;True;0.362;0.341;False;False;False;S5;;False;;
+50;100.47607251675868;J2 01:00;S1;31.329;True;0.369;0.343;False;False;False;S5;;False;;
+51;102.45607251675871;J2 01:30;S1;31.52;True;0.353;0.346;False;False;False;S5;;False;;
+52;104.47607251675876;J2 02:00;S1;31.218;True;0.376;0.344;False;False;False;S5;;False;;
+53;106.4760725167588;J2 02:30;S1;31.133;True;0.361;0.336;False;False;False;S5;;False;;
+54;108.47607251675885;J2 03:00;S1;31.786;True;0.381;0.378;False;False;False;S5;;False;;
+55;110.47607251675889;J2 03:30;S1;31.142;True;0.384;0.378;False;False;False;S5;;False;;
+56;112.47607251675893;J2 04:00;S1;31.495;True;0.389;0.354;False;False;False;S5;;False;;
+57;114.47607251675898;J2 04:30;S1;31.232;True;0.395;0.341;False;False;False;S5;;False;;
+58;116.47607251675902;J2 05:00;S1;31.362;True;0.331;0.331;False;False;False;S5;;False;;
+59;118.47607251675906;J2 05:30;S1;31.584;True;0.336;0.332;False;False;False;S5;;False;;
+60;120.47523918342577;J2 06:00;S1;31.41;True;0.327;0.331;False;False;False;S5;;False;;
+61;122.47607251675915;J2 06:30;S1;31.837;True;0.285;0.342;False;False;False;S5;;False;;
+62;124.47607251675919;J2 07:00;S1;31.308;True;0.333;0.351;False;False;False;S5;;False;;
+63;126.45607251675922;J2 07:30;S1;31.82;True;0.293;0.35;False;False;False;S5;;False;;
+64;128.47607251675916;J2 08:00;S1;31.954;True;0.274;0.333;False;False;False;S5;;False;;
+65;130.45607251675912;J2 08:30;S1;32.04;True;0.272;0.331;False;False;False;S5;;False;;
+66;132.47607251675905;J2 09:00;S1;32.035;True;0.295;0.331;False;False;False;S5;;False;;
+67;134.476072516759;J2 09:30;S1;32.159;True;0.31;0.332;False;False;False;S5;;False;;
+68;136.47607251675893;J2 10:00;S1;32.245;True;0.334;0.331;False;False;False;S5;;False;;
+69;138.47607251675888;J2 10:30;S1;31.878;True;0.366;0.343;False;False;False;S5;;False;;
+70;140.47607251675882;J2 11:00;S1;32.206;True;0.468;0.341;False;False;False;S5;;False;;
+71;142.45607251675878;J2 11:30;S1;32.24;True;0.478;0.334;False;False;False;S5;;False;;
+72;144.4760725167587;J2 12:00;S1;32.328;True;0.52;0.333;False;False;False;S5;;False;;
+73;146.47607251675865;J2 12:30;S1;32.861;True;0.451;0.363;False;False;False;S5;;False;;
+74;148.47523918342526;J2 13:00;S1;32.337;True;0.364;0.356;False;False;False;S5;;False;;
+75;150.47607251675853;J2 13:30;S1;32.388;True;0.339;0.336;False;False;False;S5;;False;;
+76;152.47607251675848;J2 14:00;S1;32.618;True;0.42;0.343;False;False;False;S5;;False;;
+77;154.47607251675842;J2 14:30;S1;32.726;True;0.399;0.336;False;False;False;S5;;False;;
+78;156.47607251675836;J2 15:00;S1;32.336;True;0.351;0.345;False;False;False;S5;;False;;
+79;158.4760725167583;J2 15:30;S1;31.901;True;0.331;0.349;False;False;False;S5;;False;;
+80;160.47607251675825;J2 16:00;S1;32.848;True;0.404;0.418;False;False;False;S5;;False;;
+81;162.4760725167582;J2 16:30;S1;32.255;True;0.362;0.356;False;False;False;S5;;False;;
+82;164.47607251675814;J2 17:00;S1;32.344;True;0.338;0.338;False;False;False;S5;;False;;
+83;166.47607251675808;J2 17:30;S1;32.189;True;0.352;0.337;False;False;False;S5;;False;;
+84;168.47607251675802;J2 18:00;S1;32.411;True;0.353;0.344;False;False;False;S5;;False;;
+85;170.47607251675797;J2 18:30;S1;32.363;True;0.363;0.335;False;False;False;S5;;False;;
+86;172.4760725167579;J2 19:00;S1;32.446;True;0.366;0.338;False;False;False;S5;;False;;
+87;174.47607251675785;J2 19:30;S1;31.771;True;0.343;0.359;False;False;False;S5;;False;;
+88;176.4760725167578;J2 20:00;S1;32.211;True;0.291;0.352;False;False;False;S5;;False;;
+89;178.47607251675774;J2 20:30;S1;32.154;True;0.339;0.336;False;False;False;S5;;False;;
+90;180.47607251675768;J2 21:00;S1;31.672;True;0.326;0.348;False;False;False;S5;;False;;
+91;182.47607251675763;J2 21:30;S1;31.781;True;0.324;0.336;False;False;False;S5;;False;;
+92;184.47607251675757;J2 22:00;S1;31.623;True;0.283;0.329;False;False;False;S5;;False;;
+93;186.4760725167575;J2 22:30;S1;31.701;True;0.331;0.331;False;False;False;S5;;False;;
+94;188.47607251675745;J2 23:00;S1;31.508;True;0.286;0.333;False;False;False;S5;;False;;
+95;190.4760725167574;J2 23:30;S1;31.493;True;0.305;0.33;False;False;False;S5;;False;;
+0;0.4152391834247411;J1 00:00;S2;8.505;True;0.324;0.341;False;False;False;S7;;False;;
+1;2.3960725167580756;J1 00:30;S2;8.526;True;0.33;0.333;False;False;False;S3;;False;;
+2;4.396072516758075;J1 01:00;S2;8.537;True;0.345;0.331;False;False;False;S3;;False;;
+3;6.396072516758072;J1 01:30;S2;8.559;True;0.328;0.336;False;False;False;S4;;False;;
+4;8.395239183424733;J1 02:00;S2;8.52;True;0.313;0.34;False;False;False;S7;;False;;
+5;10.396072516758062;J1 02:30;S2;8.502;True;0.286;0.329;False;False;False;S1;;False;;
+6;12.396072516758059;J1 03:00;S2;8.497;True;0.27;0.334;False;False;False;S3;;False;;
+7;14.396072516758055;J1 03:30;S2;8.496;True;0.241;0.334;False;False;False;S7;;False;;
+8;16.396072516758053;J1 04:00;S2;8.522;True;0.23;0.336;False;False;False;S4;;False;;
+9;18.39607251675806;J1 04:30;S2;8.547;True;0.224;0.33;False;False;False;S7;;False;;
+10;20.396072516758068;J1 05:00;S2;8.483;True;0.247;0.345;False;False;False;S7;;False;;
+11;22.396072516758075;J1 05:30;S2;8.473;True;0.249;0.328;False;False;False;S1;;False;;
+12;24.396072516758082;J1 06:00;S2;8.499;True;0.243;0.336;False;False;False;S7;;False;;
+13;26.39607251675809;J1 06:30;S2;8.485;True;0.28;0.325;False;False;False;S7;;False;;
+14;28.396072516758096;J1 07:00;S2;8.515;True;0.269;0.332;False;False;False;S7;;False;;
+15;30.396072516758103;J1 07:30;S2;8.492;True;0.292;0.327;False;False;False;S7;;False;;
+16;32.39607251675811;J1 08:00;S2;8.467;True;0.276;0.332;False;False;False;S7;;False;;
+17;34.396072516758096;J1 08:30;S2;8.453;True;0.281;0.327;False;False;False;S7;;False;;
+18;36.39607251675808;J1 09:00;S2;8.473;True;0.27;0.33;False;False;False;S7;;False;;
+19;38.39607251675807;J1 09:30;S2;8.433;True;0.279;0.337;False;False;False;S4;;False;;
+20;40.39607251675805;J1 10:00;S2;8.487;True;0.271;0.346;False;False;False;S2;;False;;
+21;42.39607251675804;J1 10:30;S2;8.497;True;0.253;0.329;False;False;False;S3;;False;;
+22;44.41523918342469;J1 11:00;S2;8.503;True;0.257;0.33;False;False;False;S7;;False;;
+23;46.39607251675801;J1 11:30;S2;8.507;True;0.259;0.331;False;False;False;S7;;False;;
+24;48.396072516758;J1 12:00;S2;8.551;True;0.252;0.343;False;False;False;S5;;False;;
+25;50.39607251675798;J1 12:30;S2;8.514;True;0.247;0.337;False;False;False;S5;;False;;
+26;52.41523918342463;J1 13:00;S2;8.538;True;0.285;0.332;False;False;False;S5;;False;;
+27;54.396072516757954;J1 13:30;S2;8.546;True;0.291;0.33;False;False;False;S5;;False;;
+28;56.39607251675794;J1 14:00;S2;8.593;True;0.356;0.347;False;False;False;S5;;False;;
+29;58.396072516757926;J1 14:30;S2;8.602;True;0.351;0.338;False;False;False;S5;;False;;
+30;60.39607251675791;J1 15:00;S2;8.628;True;0.332;0.342;False;False;False;S5;;False;;
+31;62.3960725167579;J1 15:30;S2;8.602;True;0.365;0.34;False;False;False;S5;;False;;
+32;64.39607251675788;J1 16:00;S2;8.622;True;0.342;0.342;False;False;False;S5;;False;;
+33;66.41440585009127;J1 16:30;S2;8.573;True;0.382;0.345;False;False;False;S5;;False;;
+34;68.39523918342462;J1 17:00;S2;8.64;True;0.374;0.354;False;False;False;S5;;False;;
+35;70.396072516758;J1 17:30;S2;8.573;True;0.373;0.357;False;False;False;S5;;False;;
+36;72.39607251675804;J1 18:00;S2;8.619;True;0.346;0.342;False;False;False;S5;;False;;
+37;74.39607251675808;J1 18:30;S2;8.569;True;0.355;0.341;False;False;False;S5;;False;;
+38;76.39607251675812;J1 19:00;S2;8.602;True;0.378;0.335;False;False;False;S5;;False;;
+39;78.39607251675817;J1 19:30;S2;8.625;True;0.357;0.334;False;False;False;S5;;False;;
+40;80.39607251675821;J1 20:00;S2;8.607;True;0.333;0.333;False;False;False;S5;;False;;
+41;82.39607251675825;J1 20:30;S2;8.652;True;0.335;0.348;False;False;False;S5;;False;;
+42;84.3960725167583;J1 21:00;S2;8.602;True;0.363;0.344;False;False;False;S5;;False;;
+43;86.39607251675834;J1 21:30;S2;8.609;True;0.349;0.331;False;False;False;S5;;False;;
+44;88.39607251675838;J1 22:00;S2;8.555;True;0.322;0.342;False;False;False;S5;;False;;
+45;90.39607251675842;J1 22:30;S2;8.547;True;0.299;0.333;False;False;False;S5;;False;;
+46;92.39607251675847;J1 23:00;S2;8.569;True;0.339;0.331;False;False;False;S5;;False;;
+47;94.39607251675851;J1 23:30;S2;8.582;True;0.325;0.329;False;False;False;S5;;False;;
+48;96.39607251675855;J2 00:00;S2;8.525;True;0.291;0.344;False;False;False;S5;;False;;
+49;98.41523918342527;J2 00:30;S2;8.574;True;0.288;0.345;False;False;False;S5;;False;;
+50;100.39607251675864;J2 01:00;S2;8.532;True;0.285;0.338;False;False;False;S5;;False;;
+51;102.39607251675868;J2 01:30;S2;8.546;True;0.29;0.33;False;False;False;S5;;False;;
+52;104.39607251675872;J2 02:00;S2;8.523;True;0.288;0.332;False;False;False;S5;;False;;
+53;106.39607251675876;J2 02:30;S2;8.521;True;0.276;0.327;False;False;False;S5;;False;;
+54;108.3960725167588;J2 03:00;S2;8.486;True;0.288;0.331;False;False;False;S5;;False;;
+55;110.39607251675885;J2 03:30;S2;8.471;True;0.277;0.331;False;False;False;S5;;False;;
+56;112.39607251675889;J2 04:00;S2;8.552;True;0.287;0.378;False;False;False;S5;;False;;
+57;114.39607251675893;J2 04:30;S2;8.493;True;0.266;0.343;False;False;False;S5;;False;;
+58;116.39607251675898;J2 05:00;S2;8.483;True;0.265;0.331;False;False;False;S5;;False;;
+59;118.39607251675902;J2 05:30;S2;8.467;True;0.267;0.328;False;False;False;S5;;False;;
+60;120.41523918342574;J2 06:00;S2;8.466;True;0.266;0.327;False;False;False;S5;;False;;
+61;122.3960725167591;J2 06:30;S2;8.465;True;0.267;0.335;False;False;False;S5;;False;;
+62;124.39607251675915;J2 07:00;S2;8.497;True;0.277;0.334;False;False;False;S5;;False;;
+63;126.39607251675919;J2 07:30;S2;8.484;True;0.259;0.324;False;False;False;S5;;False;;
+64;128.39607251675923;J2 08:00;S2;8.502;True;0.279;0.328;False;False;False;S5;;False;;
+65;130.39607251675918;J2 08:30;S2;8.516;True;0.302;0.326;False;False;False;S5;;False;;
+66;132.39607251675912;J2 09:00;S2;8.487;True;0.292;0.328;False;False;False;S5;;False;;
+67;134.39607251675906;J2 09:30;S2;8.502;True;0.304;0.326;False;False;False;S5;;False;;
+68;136.396072516759;J2 10:00;S2;8.553;True;0.307;0.344;False;False;False;S5;;False;;
+69;138.39607251675895;J2 10:30;S2;8.519;True;0.291;0.336;False;False;False;S5;;False;;
+70;140.3960725167589;J2 11:00;S2;8.542;True;0.29;0.33;False;False;False;S5;;False;;
+71;142.39607251675884;J2 11:30;S2;8.542;True;0.285;0.327;False;False;False;S5;;False;;
+72;144.39607251675878;J2 12:00;S2;8.514;True;0.315;0.335;False;False;False;S5;;False;;
+73;146.39607251675872;J2 12:30;S2;8.549;True;0.305;0.331;False;False;False;S5;;False;;
+74;148.4152391834253;J2 13:00;S2;8.595;True;0.311;0.337;False;False;False;S5;;False;;
+75;150.3960725167586;J2 13:30;S2;8.556;True;0.28;0.337;False;False;False;S5;;False;;
+76;152.39607251675855;J2 14:00;S2;8.571;True;0.279;0.325;False;False;False;S5;;False;;
+77;154.3960725167585;J2 14:30;S2;8.639;True;0.269;0.354;False;False;False;S5;;False;;
+78;156.39607251675844;J2 15:00;S2;8.612;True;0.299;0.342;False;False;False;S5;;False;;
+79;158.39607251675838;J2 15:30;S2;8.486;True;0.258;0.43;False;False;False;S5;;False;;
+80;160.39607251675832;J2 16:00;S2;8.624;True;0.287;0.442;False;False;False;S5;;False;;
+81;162.39607251675827;J2 16:30;S2;8.555;True;0.253;0.36;False;False;False;S5;;False;;
+82;164.3960725167582;J2 17:00;S2;8.561;True;0.258;0.344;False;False;False;S5;;False;;
+83;166.39607251675815;J2 17:30;S2;8.578;True;0.241;0.35;False;False;False;S5;;False;;
+84;168.3960725167581;J2 18:00;S2;8.613;True;0.262;0.352;False;False;False;S5;;False;;
+85;170.39607251675804;J2 18:30;S2;8.609;True;0.291;0.343;False;False;False;S5;;False;;
+86;172.39607251675798;J2 19:00;S2;8.654;True;0.316;0.362;False;False;False;S5;;False;;
+87;174.39607251675793;J2 19:30;S2;8.547;True;0.338;0.39;False;False;False;S5;;False;;
+88;176.39607251675787;J2 20:00;S2;8.656;True;0.365;0.414;False;False;False;S5;;False;;
+89;178.3960725167578;J2 20:30;S2;8.648;True;0.389;0.362;False;False;False;S5;;False;;
+90;180.39607251675776;J2 21:00;S2;8.579;True;0.472;0.376;False;False;False;S5;;False;;
+91;182.3960725167577;J2 21:30;S2;8.641;True;0.365;0.368;False;False;False;S5;;False;;
+92;184.39607251675764;J2 22:00;S2;8.584;True;0.342;0.351;False;False;False;S5;;False;;
+93;186.39607251675758;J2 22:30;S2;8.613;True;0.331;0.34;False;False;False;S5;;False;;
+94;188.39607251675753;J2 23:00;S2;8.534;True;0.359;0.365;False;False;False;S5;;False;;
+95;190.39607251675747;J2 23:30;S2;8.551;True;0.357;0.341;False;False;False;S5;;False;;
+0;0.4552391834247411;J1 00:00;S3;8.392;True;0.236;0.335;False;False;False;S7;;False;;
+1;2.4560725167580744;J1 00:30;S3;7.811;True;0.295;0.379;False;False;False;S3;;False;;
+2;4.4560725167580735;J1 01:00;S3;8.419;True;0.251;0.376;False;False;False;S3;;False;;
+3;6.456072516758071;J1 01:30;S3;8.247;True;0.23;0.336;False;False;False;S4;;False;;
+4;8.475239183424732;J1 02:00;S3;8.253;True;0.243;0.333;False;False;False;S7;;False;;
+5;10.456072516758061;J1 02:30;S3;8.427;True;0.231;0.336;False;False;False;S1;;False;;
+6;12.456072516758057;J1 03:00;S3;7.882;True;0.292;0.369;False;False;False;S3;;False;;
+7;14.456072516758054;J1 03:30;S3;8.186;True;0.295;0.346;False;False;False;S7;;False;;
+8;16.456072516758063;J1 04:00;S3;8.204;True;0.283;0.338;False;False;False;S4;;False;;
+9;18.45607251675807;J1 04:30;S3;8.219;True;0.278;0.338;False;False;False;S7;;False;;
+10;20.456072516758077;J1 05:00;S3;7.997;True;0.291;0.338;False;False;False;S7;;False;;
+11;22.456072516758084;J1 05:30;S3;8.211;True;0.323;0.34;False;False;False;S1;;False;;
+12;24.45607251675809;J1 06:00;S3;8.454;True;0.298;0.344;False;False;False;S7;;False;;
+13;26.4560725167581;J1 06:30;S3;8.138;True;0.291;0.341;False;False;False;S7;;False;;
+14;28.456072516758105;J1 07:00;S3;8.374;True;0.257;0.335;False;False;False;S7;;False;;
+15;30.456072516758113;J1 07:30;S3;8.675;True;0.259;0.345;False;False;False;S7;;False;;
+16;32.4560725167581;J1 08:00;S3;8.338;True;0.248;0.347;False;False;False;S7;;False;;
+17;34.456072516758084;J1 08:30;S3;8.459;True;0.256;0.335;False;False;False;S7;;False;;
+18;36.45607251675807;J1 09:00;S3;8.345;True;0.233;0.33;False;False;False;S7;;False;;
+19;38.47607251675805;J1 09:30;S3;8.317;True;0.247;0.333;False;False;False;S4;;False;;
+20;40.45607251675804;J1 10:00;S3;8.568;True;0.242;0.337;False;False;False;S2;;False;;
+21;42.45607251675803;J1 10:30;S3;8.228;True;0.273;0.348;False;False;False;S3;;False;;
+22;44.45523918342468;J1 11:00;S3;8.367;True;0.231;0.332;False;False;False;S7;;False;;
+23;46.456072516758;J1 11:30;S3;8.26;True;0.259;0.331;False;False;False;S7;;False;;
+24;48.456072516757985;J1 12:00;S3;8.476;True;0.262;0.336;False;False;False;S5;;False;;
+25;50.45607251675797;J1 12:30;S3;8.188;True;0.261;0.339;False;False;False;S5;;False;;
+26;52.455239183424624;J1 13:00;S3;8.37;True;0.246;0.332;False;False;False;S5;;False;;
+27;54.45607251675794;J1 13:30;S3;8.613;True;0.264;0.336;False;False;False;S5;;False;;
+28;56.45607251675793;J1 14:00;S3;8.294;True;0.244;0.338;False;False;False;S5;;False;;
+29;58.456072516757914;J1 14:30;S3;8.574;True;0.273;0.338;False;False;False;S5;;False;;
+30;60.4560725167579;J1 15:00;S3;8.961;True;0.32;0.366;False;False;False;S5;;False;;
+31;62.47607251675788;J1 15:30;S3;8.594;True;0.245;0.351;False;False;False;S5;;False;;
+32;64.47607251675792;J1 16:00;S3;8.351;True;0.224;0.34;False;False;False;S5;;False;;
+33;66.45440585009129;J1 16:30;S3;8.676;True;0.238;0.35;False;False;False;S5;;False;;
+34;68.41523918342463;J1 17:00;S3;8.4;True;0.215;0.345;False;False;False;S5;;False;;
+35;70.45607251675803;J1 17:30;S3;8.419;True;0.214;0.341;False;False;False;S5;;False;;
+36;72.45607251675807;J1 18:00;S3;8.534;True;0.237;0.34;False;False;False;S5;;False;;
+37;74.45607251675811;J1 18:30;S3;8.33;True;0.214;0.336;False;False;False;S5;;False;;
+38;76.45607251675816;J1 19:00;S3;8.42;True;0.236;0.332;False;False;False;S5;;False;;
+39;78.4560725167582;J1 19:30;S3;8.461;True;0.237;0.329;False;False;False;S5;;False;;
+40;80.45607251675824;J1 20:00;S3;8.247;True;0.225;0.335;False;False;False;S5;;False;;
+41;82.45607251675828;J1 20:30;S3;8.27;True;0.234;0.332;False;False;False;S5;;False;;
+42;84.45607251675833;J1 21:00;S3;8.358;True;0.205;0.335;False;False;False;S5;;False;;
+43;86.45607251675837;J1 21:30;S3;8.526;True;0.244;0.335;False;False;False;S5;;False;;
+44;88.45607251675841;J1 22:00;S3;8.169;True;0.239;0.344;False;False;False;S5;;False;;
+45;90.45607251675845;J1 22:30;S3;8.249;True;0.227;0.336;False;False;False;S5;;False;;
+46;92.4560725167585;J1 23:00;S3;8.346;True;0.208;0.333;False;False;False;S5;;False;;
+47;94.45607251675854;J1 23:30;S3;8.15;True;0.231;0.334;False;False;False;S5;;False;;
+48;96.45607251675858;J2 00:00;S3;8.424;True;0.224;0.342;False;False;False;S5;;False;;
+49;98.45523918342529;J2 00:30;S3;8.459;True;0.215;0.329;False;False;False;S5;;False;;
+50;100.45607251675867;J2 01:00;S3;8.079;True;0.229;0.347;False;False;False;S5;;False;;
+51;102.47607251675872;J2 01:30;S3;8.029;True;0.247;0.331;False;False;False;S5;;False;;
+52;104.45607251675875;J2 02:00;S3;8.388;True;0.232;0.345;False;False;False;S5;;False;;
+53;106.4560725167588;J2 02:30;S3;8.538;True;0.237;0.333;False;False;False;S5;;False;;
+54;108.45607251675884;J2 03:00;S3;8.365;True;0.211;0.335;False;False;False;S5;;False;;
+55;110.45607251675888;J2 03:30;S3;8.447;True;0.214;0.33;False;False;False;S5;;False;;
+56;112.45607251675892;J2 04:00;S3;8.552;True;0.237;0.337;False;False;False;S5;;False;;
+57;114.45607251675897;J2 04:30;S3;8.321;True;0.217;0.336;False;False;False;S5;;False;;
+58;116.45607251675901;J2 05:00;S3;8.088;True;0.234;0.336;False;False;False;S5;;False;;
+59;118.45607251675905;J2 05:30;S3;8.267;True;0.25;0.336;False;False;False;S5;;False;;
+60;120.45523918342576;J2 06:00;S3;8.18;True;0.244;0.331;False;False;False;S5;;False;;
+61;122.45607251675914;J2 06:30;S3;8.391;True;0.221;0.336;False;False;False;S5;;False;;
+62;124.45607251675918;J2 07:00;S3;8.216;True;0.211;0.334;False;False;False;S5;;False;;
+63;126.47607251675923;J2 07:30;S3;8.318;True;0.217;0.329;False;False;False;S5;;False;;
+64;128.45607251675918;J2 08:00;S3;8.395;True;0.213;0.331;False;False;False;S5;;False;;
+65;130.4760725167591;J2 08:30;S3;8.567;True;0.24;0.334;False;False;False;S5;;False;;
+66;132.45607251675906;J2 09:00;S3;8.27;True;0.206;0.342;False;False;False;S5;;False;;
+67;134.456072516759;J2 09:30;S3;8.418;True;0.223;0.332;False;False;False;S5;;False;;
+68;136.45607251675895;J2 10:00;S3;8.46;True;0.227;0.325;False;False;False;S5;;False;;
+69;138.4560725167589;J2 10:30;S3;8.343;True;0.207;0.329;False;False;False;S5;;False;;
+70;140.45607251675884;J2 11:00;S3;8.233;True;0.236;0.33;False;False;False;S5;;False;;
+71;142.47607251675876;J2 11:30;S3;8.489;True;0.232;0.339;False;False;False;S5;;False;;
+72;144.45607251675872;J2 12:00;S3;8.68;True;0.237;0.34;False;False;False;S5;;False;;
+73;146.45607251675867;J2 12:30;S3;8.649;True;0.248;0.336;False;False;False;S5;;False;;
+74;148.45523918342528;J2 13:00;S3;8.46;True;0.234;0.336;False;False;False;S5;;False;;
+75;150.45607251675855;J2 13:30;S3;8.218;True;0.224;0.34;False;False;False;S5;;False;;
+76;152.4560725167585;J2 14:00;S3;8.328;True;0.218;0.33;False;False;False;S5;;False;;
+77;154.45607251675844;J2 14:30;S3;8.925;True;0.294;0.404;False;False;False;S5;;False;;
+78;156.45607251675838;J2 15:00;S3;8.475;True;0.24;0.355;False;False;False;S5;;False;;
+79;158.45607251675833;J2 15:30;S3;8.737;True;0.306;0.348;False;False;False;S5;;False;;
+80;160.45607251675827;J2 16:00;S3;8.884;True;0.342;0.367;False;False;False;S5;;False;;
+81;162.4560725167582;J2 16:30;S3;8.463;True;0.297;0.357;False;False;False;S5;;False;;
+82;164.45607251675816;J2 17:00;S3;8.459;True;0.306;0.335;False;False;False;S5;;False;;
+83;166.4560725167581;J2 17:30;S3;8.297;True;0.274;0.34;False;False;False;S5;;False;;
+84;168.45607251675804;J2 18:00;S3;8.363;True;0.251;0.338;False;False;False;S5;;False;;
+85;170.45607251675798;J2 18:30;S3;8.661;True;0.315;0.353;False;False;False;S5;;False;;
+86;172.45607251675793;J2 19:00;S3;8.68;True;0.346;0.341;False;False;False;S5;;False;;
+87;174.45607251675787;J2 19:30;S3;8.366;True;0.321;0.348;False;False;False;S5;;False;;
+88;176.4560725167578;J2 20:00;S3;8.809;True;0.354;0.361;False;False;False;S5;;False;;
+89;178.45607251675776;J2 20:30;S3;8.329;True;0.293;0.37;False;False;False;S5;;False;;
+90;180.4560725167577;J2 21:00;S3;8.548;True;0.329;0.342;False;False;False;S5;;False;;
+91;182.45607251675764;J2 21:30;S3;8.351;True;0.274;0.338;False;False;False;S5;;False;;
+92;184.4560725167576;J2 22:00;S3;8.346;True;0.259;0.334;False;False;False;S5;;False;;
+93;186.45607251675753;J2 22:30;S3;8.429;True;0.265;0.331;False;False;False;S5;;False;;
+94;188.45607251675747;J2 23:00;S3;8.14;True;0.256;0.339;False;False;False;S5;;False;;
+95;190.45607251675742;J2 23:30;S3;8.39;True;0.271;0.343;False;False;False;S5;;False;;
+0;0.39523918342474107;J1 00:00;S4;3.91;True;0.317;0.338;False;False;False;S7;;False;;
+1;2.416072516758075;J1 00:30;S4;3.995;True;0.309;0.335;False;False;False;S3;;False;;
+2;4.416072516758074;J1 01:00;S4;3.487;True;0.339;0.349;False;False;False;S3;;False;;
+3;6.416072516758072;J1 01:30;S4;3.902;True;0.34;0.348;False;False;False;S4;;False;;
+4;8.415239183424733;J1 02:00;S4;3.937;True;0.336;0.333;False;False;False;S7;;False;;
+5;10.416072516758062;J1 02:30;S4;3.759;True;0.311;0.333;False;False;False;S1;;False;;
+6;12.416072516758058;J1 03:00;S4;3.576;True;0.361;0.332;False;False;False;S3;;False;;
+7;14.416072516758055;J1 03:30;S4;3.749;True;0.29;0.336;False;False;False;S7;;False;;
+8;16.416072516758057;J1 04:00;S4;3.197;True;0.379;0.354;False;False;False;S4;;False;;
+9;18.416072516758064;J1 04:30;S4;3.387;True;0.321;0.33;False;False;False;S7;;False;;
+10;20.41607251675807;J1 05:00;S4;3.347;True;0.353;0.329;False;False;False;S7;;False;;
+11;22.416072516758078;J1 05:30;S4;3.742;True;0.335;0.342;False;False;False;S1;;False;;
+12;24.416072516758085;J1 06:00;S4;3.169;True;0.32;0.345;False;False;False;S7;;False;;
+13;26.416072516758092;J1 06:30;S4;3.018;True;0.346;0.328;False;False;False;S7;;False;;
+14;28.4160725167581;J1 07:00;S4;2.977;True;0.348;0.333;False;False;False;S7;;False;;
+15;30.416072516758106;J1 07:30;S4;3.202;True;0.317;0.331;False;False;False;S7;;False;;
+16;32.416072516758106;J1 08:00;S4;2.737;True;0.309;0.343;False;False;False;S7;;False;;
+17;34.41607251675809;J1 08:30;S4;2.905;True;0.336;0.333;False;False;False;S7;;False;;
+18;36.41607251675808;J1 09:00;S4;3.256;True;0.35;0.339;False;False;False;S7;;False;;
+19;38.416072516758064;J1 09:30;S4;3.003;True;0.397;0.329;False;False;False;S4;;False;;
+20;40.41607251675805;J1 10:00;S4;3.026;True;0.332;0.327;False;False;False;S2;;False;;
+21;42.416072516758035;J1 10:30;S4;3.099;True;0.337;0.326;False;False;False;S3;;False;;
+22;44.39523918342469;J1 11:00;S4;3.64;True;0.346;0.348;False;False;False;S7;;False;;
+23;46.41607251675801;J1 11:30;S4;3.124;True;0.268;0.347;False;False;False;S7;;False;;
+24;48.41607251675799;J1 12:00;S4;2.958;True;0.298;0.33;False;False;False;S5;;False;;
+25;50.41607251675798;J1 12:30;S4;3.026;True;0.277;0.329;False;False;False;S5;;False;;
+26;52.395239183424636;J1 13:00;S4;2.77;True;0.279;0.337;False;False;False;S5;;False;;
+27;54.41607251675795;J1 13:30;S4;3.056;True;0.297;0.336;False;False;False;S5;;False;;
+28;56.416072516757936;J1 14:00;S4;3.206;True;0.288;0.331;False;False;False;S5;;False;;
+29;58.41607251675792;J1 14:30;S4;3.725;True;0.335;0.343;False;False;False;S5;;False;;
+30;60.41607251675791;J1 15:00;S4;3.271;True;0.356;0.349;False;False;False;S5;;False;;
+31;62.41607251675789;J1 15:30;S4;3.859;True;0.325;0.36;False;False;False;S5;;False;;
+32;64.4160725167579;J1 16:00;S4;3.203;True;0.294;0.363;False;False;False;S5;;False;;
+33;66.39440585009126;J1 16:30;S4;3.4;True;0.311;0.34;False;False;False;S5;;False;;
+34;68.43523918342464;J1 17:00;S4;3.994;True;0.361;0.361;False;False;False;S5;;False;;
+35;70.416072516758;J1 17:30;S4;3.565;True;0.333;0.35;False;False;False;S5;;False;;
+36;72.41607251675805;J1 18:00;S4;4.105;True;0.399;0.355;False;False;False;S5;;False;;
+37;74.41607251675809;J1 18:30;S4;3.798;True;0.454;0.344;False;False;False;S5;;False;;
+38;76.41607251675813;J1 19:00;S4;3.791;True;0.413;0.334;False;False;False;S5;;False;;
+39;78.41607251675818;J1 19:30;S4;3.704;True;0.384;0.335;False;False;False;S5;;False;;
+40;80.41607251675822;J1 20:00;S4;3.793;True;0.388;0.336;False;False;False;S5;;False;;
+41;82.41607251675826;J1 20:30;S4;3.617;True;0.39;0.336;False;False;False;S5;;False;;
+42;84.4160725167583;J1 21:00;S4;3.593;True;0.33;0.339;False;False;False;S5;;False;;
+43;86.41607251675835;J1 21:30;S4;3.779;True;0.385;0.33;False;False;False;S5;;False;;
+44;88.41607251675839;J1 22:00;S4;4.024;True;0.377;0.34;False;False;False;S5;;False;;
+45;90.41607251675843;J1 22:30;S4;3.688;True;0.392;0.34;False;False;False;S5;;False;;
+46;92.41607251675848;J1 23:00;S4;4.061;True;0.41;0.343;False;False;False;S5;;False;;
+47;94.41607251675852;J1 23:30;S4;3.735;True;0.441;0.336;False;False;False;S5;;False;;
+48;96.41607251675856;J2 00:00;S4;3.855;True;0.418;0.328;False;False;False;S5;;False;;
+49;98.39523918342526;J2 00:30;S4;3.62;True;0.36;0.333;False;False;False;S5;;False;;
+50;100.41607251675865;J2 01:00;S4;3.486;True;0.361;0.326;False;False;False;S5;;False;;
+51;102.41607251675869;J2 01:30;S4;3.685;True;0.41;0.329;False;False;False;S5;;False;;
+52;104.41607251675873;J2 02:00;S4;3.652;True;0.368;0.326;False;False;False;S5;;False;;
+53;106.41607251675877;J2 02:30;S4;3.759;True;0.375;0.329;False;False;False;S5;;False;;
+54;108.41607251675882;J2 03:00;S4;3.279;True;0.301;0.342;False;False;False;S5;;False;;
+55;110.41607251675886;J2 03:30;S4;3.183;True;0.309;0.326;False;False;False;S5;;False;;
+56;112.4160725167589;J2 04:00;S4;3.639;True;0.304;0.345;False;False;False;S5;;False;;
+57;114.41607251675894;J2 04:30;S4;3.391;True;0.292;0.33;False;False;False;S5;;False;;
+58;116.41607251675899;J2 05:00;S4;3.579;True;0.29;0.33;False;False;False;S5;;False;;
+59;118.41607251675903;J2 05:30;S4;3.264;True;0.265;0.335;False;False;False;S5;;False;;
+60;120.39523918342573;J2 06:00;S4;3.04;True;0.238;0.331;False;False;False;S5;;False;;
+61;122.41607251675912;J2 06:30;S4;3.313;True;0.233;0.336;False;False;False;S5;;False;;
+62;124.41607251675916;J2 07:00;S4;3.139;True;0.247;0.329;False;False;False;S5;;False;;
+63;126.4160725167592;J2 07:30;S4;2.663;True;0.233;0.356;False;False;False;S5;;False;;
+64;128.41607251675921;J2 08:00;S4;2.842;True;0.231;0.343;False;False;False;S5;;False;;
+65;130.41607251675916;J2 08:30;S4;2.604;True;0.312;0.344;False;False;False;S5;;False;;
+66;132.4160725167591;J2 09:00;S4;2.753;True;0.303;0.341;False;False;False;S5;;False;;
+67;134.41607251675904;J2 09:30;S4;2.973;True;0.289;0.337;False;False;False;S5;;False;;
+68;136.416072516759;J2 10:00;S4;3.057;True;0.264;0.334;False;False;False;S5;;False;;
+69;138.41607251675893;J2 10:30;S4;2.811;True;0.309;0.34;False;False;False;S5;;False;;
+70;140.41607251675887;J2 11:00;S4;3.116;True;0.255;0.34;False;False;False;S5;;False;;
+71;142.41607251675882;J2 11:30;S4;3.246;True;0.265;0.335;False;False;False;S5;;False;;
+72;144.41607251675876;J2 12:00;S4;3.265;True;0.263;0.33;False;False;False;S5;;False;;
+73;146.4160725167587;J2 12:30;S4;3.161;True;0.286;0.332;False;False;False;S5;;False;;
+74;148.39523918342533;J2 13:00;S4;3.04;True;0.287;0.334;False;False;False;S5;;False;;
+75;150.4160725167586;J2 13:30;S4;3.286;True;0.298;0.336;False;False;False;S5;;False;;
+76;152.41607251675853;J2 14:00;S4;3.116;True;0.289;0.336;False;False;False;S5;;False;;
+77;154.41607251675848;J2 14:30;S4;3.013;True;0.308;0.334;False;False;False;S5;;False;;
+78;156.41607251675842;J2 15:00;S4;3.554;True;0.278;0.348;False;False;False;S5;;False;;
+79;158.41607251675836;J2 15:30;S4;3.722;True;0.295;0.335;False;False;False;S5;;False;;
+80;160.4160725167583;J2 16:00;S4;3.086;True;0.289;0.365;False;False;False;S5;;False;;
+81;162.41607251675825;J2 16:30;S4;3.762;True;0.295;0.366;False;False;False;S5;;False;;
+82;164.4160725167582;J2 17:00;S4;3.378;True;0.291;0.348;False;False;False;S5;;False;;
+83;166.41607251675813;J2 17:30;S4;3.862;True;0.333;0.351;False;False;False;S5;;False;;
+84;168.41607251675808;J2 18:00;S4;3.913;True;0.38;0.336;False;False;False;S5;;False;;
+85;170.41607251675802;J2 18:30;S4;3.759;True;0.428;0.335;False;False;False;S5;;False;;
+86;172.41607251675796;J2 19:00;S4;3.747;True;0.402;0.332;False;False;False;S5;;False;;
+87;174.4160725167579;J2 19:30;S4;3.934;True;0.354;0.344;False;False;False;S5;;False;;
+88;176.41607251675785;J2 20:00;S4;3.862;True;0.416;0.338;False;False;False;S5;;False;;
+89;178.4160725167578;J2 20:30;S4;3.719;True;0.367;0.332;False;False;False;S5;;False;;
+90;180.41607251675774;J2 21:00;S4;4.407;True;0.483;0.375;False;False;False;S5;;False;;
+91;182.41607251675768;J2 21:30;S4;4.189;True;0.527;0.346;False;False;False;S5;;False;;
+92;184.41607251675762;J2 22:00;S4;4.506;True;0.499;0.354;False;False;False;S5;;False;;
+93;186.41607251675757;J2 22:30;S4;4.208;True;0.512;0.351;False;False;False;S5;;False;;
+94;188.4160725167575;J2 23:00;S4;3.782;True;0.508;0.345;False;False;False;S5;;False;;
+95;190.41607251675745;J2 23:30;S4;4.034;True;0.471;0.339;False;False;False;S5;;False;;
+0;0.49523918342474116;J1 00:00;S5;93.828;True;0.234;0.341;False;False;False;S7;;False;;
+1;2.4960725167580735;J1 00:30;S5;93.623;True;0.263;0.333;False;False;False;S3;;False;;
+2;4.496072516758073;J1 01:00;S5;91.977;True;0.287;0.332;False;False;False;S3;;False;;
+3;6.49607251675807;J1 01:30;S5;95.119;True;0.279;0.344;False;False;False;S4;;False;;
+4;8.495239183424731;J1 02:00;S5;95.758;True;0.293;0.331;False;False;False;S7;;False;;
+5;10.49607251675806;J1 02:30;S5;93.992;True;0.261;0.335;False;False;False;S1;;False;;
+6;12.496072516758057;J1 03:00;S5;90.828;True;0.315;0.339;False;False;False;S3;;False;;
+7;14.496072516758053;J1 03:30;S5;94.137;True;0.291;0.347;False;False;False;S7;;False;;
+8;16.49607251675807;J1 04:00;S5;94.414;True;0.334;0.335;False;False;False;S4;;False;;
+9;18.496072516758076;J1 04:30;S5;92.323;True;0.254;0.332;False;False;False;S7;;False;;
+10;20.496072516758083;J1 05:00;S5;94.454;True;0.29;0.333;False;False;False;S7;;False;;
+11;22.49607251675809;J1 05:30;S5;95.137;True;0.292;0.328;False;False;False;S1;;False;;
+12;24.496072516758097;J1 06:00;S5;90.146;True;0.289;0.347;False;False;False;S7;;False;;
+13;26.496072516758105;J1 06:30;S5;90.146;True;0.293;0.328;False;False;False;S7;;False;;
+14;28.49607251675811;J1 07:00;S5;90.146;True;0.277;0.333;False;False;False;S7;;False;;
+15;30.49607251675812;J1 07:30;S5;90.146;True;0.278;0.331;False;False;False;S7;;False;;
+16;32.49607251675809;J1 08:00;S5;90.146;True;0.29;0.336;False;False;False;S7;;False;;
+17;34.496072516758076;J1 08:30;S5;90.146;True;0.289;0.33;False;False;False;S7;;False;;
+18;36.49607251675806;J1 09:00;S5;90.146;True;0.28;0.329;False;False;False;S7;;False;;
+19;38.49607251675805;J1 09:30;S5;90.146;True;0.297;0.333;False;False;False;S4;;False;;
+20;40.49607251675803;J1 10:00;S5;90.146;True;0.294;0.336;False;False;False;S2;;False;;
+21;42.49607251675802;J1 10:30;S5;90.146;True;0.286;0.332;False;False;False;S3;;False;;
+22;44.49523918342467;J1 11:00;S5;90.146;True;0.287;0.329;False;False;False;S7;;False;;
+23;46.49607251675799;J1 11:30;S5;90.146;True;0.385;0.336;False;False;False;S7;;False;;
+24;48.49607251675798;J1 12:00;S5;90.146;True;0.692;0.358;False;False;False;S5;;False;;
+25;50.49607251675796;J1 12:30;S5;90.146;True;0.921;0.358;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+26;52.495239183424616;J1 13:00;S5;90.146;True;0.915;0.36;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+27;54.496072516757934;J1 13:30;S5;90.146;True;0.953;0.358;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+28;56.49607251675792;J1 14:00;S5;90.146;True;0.959;0.359;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+29;58.496072516757906;J1 14:30;S5;90.146;True;0.993;0.364;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+30;60.49607251675789;J1 15:00;S5;90.146;True;0.979;0.369;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+31;62.49607251675788;J1 15:30;S5;90.146;True;0.99;0.365;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+32;64.49607251675793;J1 16:00;S5;90.146;True;0.992;0.364;True;False;True;S5;;False;blocage (100 %);"mesure anormalement lisse; mesure figee (ne varie presque plus); variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+33;66.49440585009131;J1 16:30;S5;90.146;True;0.986;0.364;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+34;68.49523918342467;J1 17:00;S5;90.146;True;0.973;0.373;True;False;True;S5;;False;blocage (99 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+35;70.49607251675805;J1 17:30;S5;90.146;True;0.99;0.369;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+36;72.49607251675809;J1 18:00;S5;90.146;True;0.979;0.368;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; coherence avec S4 rompue [SHAP]"
+37;74.49607251675813;J1 18:30;S5;90.146;True;0.97;0.362;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+38;76.49607251675818;J1 19:00;S5;90.146;True;0.978;0.354;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+39;78.49607251675822;J1 19:30;S5;90.146;True;0.977;0.353;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+40;80.49607251675826;J1 20:00;S5;90.146;True;0.977;0.355;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 2 jours [SHAP]"
+41;82.4960725167583;J1 20:30;S5;90.146;True;0.987;0.355;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+42;84.49607251675835;J1 21:00;S5;90.146;True;0.99;0.362;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 6 h [SHAP]"
+43;86.49607251675839;J1 21:30;S5;90.146;True;0.978;0.353;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 2 jours [SHAP]"
+44;88.49607251675843;J1 22:00;S5;90.146;True;0.968;0.365;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 2 jours [SHAP]"
+45;90.49607251675847;J1 22:30;S5;90.146;True;0.985;0.363;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 6 h [SHAP]"
+46;92.49607251675852;J1 23:00;S5;90.146;True;0.975;0.361;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 2 jours [SHAP]"
+47;94.49607251675856;J1 23:30;S5;90.146;True;0.981;0.355;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 6 h [SHAP]"
+48;96.4960725167586;J2 00:00;S5;90.146;True;0.969;0.354;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 6 h [SHAP]"
+49;98.49523918342531;J2 00:30;S5;90.146;True;0.986;0.355;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 6 h [SHAP]"
+50;100.49607251675869;J2 01:00;S5;90.146;True;0.992;0.354;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 6 h [SHAP]"
+51;102.49607251675873;J2 01:30;S5;90.146;True;0.984;0.353;True;False;True;S5;;False;blocage (99 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 2 jours [SHAP]"
+52;104.49607251675877;J2 02:00;S5;90.146;True;0.993;0.353;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 2 jours [SHAP]"
+53;106.49607251675882;J2 02:30;S5;90.146;True;0.991;0.353;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 2 jours [SHAP]"
+54;108.49607251675886;J2 03:00;S5;90.146;True;0.994;0.36;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 2 jours [SHAP]"
+55;110.4960725167589;J2 03:30;S5;90.146;True;0.995;0.356;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 2 jours [SHAP]"
+56;112.49607251675894;J2 04:00;S5;90.146;True;0.992;0.363;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 2 jours [SHAP]"
+57;114.49607251675899;J2 04:30;S5;90.146;True;0.991;0.361;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 2 jours [SHAP]"
+58;116.49607251675903;J2 05:00;S5;90.146;True;0.994;0.353;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 2 jours [SHAP]"
+59;118.49607251675907;J2 05:30;S5;90.146;True;0.995;0.354;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+60;120.49523918342578;J2 06:00;S5;90.146;True;0.995;0.355;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+61;122.49607251675916;J2 06:30;S5;90.146;True;0.997;0.362;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+62;124.4960725167592;J2 07:00;S5;90.146;True;0.995;0.358;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+63;126.49607251675924;J2 07:30;S5;90.146;True;0.992;0.356;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+64;128.49607251675914;J2 08:00;S5;90.146;True;0.988;0.36;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+65;130.49607251675909;J2 08:30;S5;90.146;True;0.984;0.357;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+66;132.49607251675903;J2 09:00;S5;90.146;True;0.982;0.36;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+67;134.49607251675897;J2 09:30;S5;90.146;True;0.98;0.359;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+68;136.49607251675891;J2 10:00;S5;90.146;True;0.978;0.358;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+69;138.49607251675886;J2 10:30;S5;90.146;True;0.959;0.361;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+70;140.4960725167588;J2 11:00;S5;90.146;True;0.973;0.364;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+71;142.49607251675874;J2 11:30;S5;90.146;True;0.972;0.359;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+72;144.4960725167587;J2 12:00;S5;90.146;True;0.972;0.359;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+73;146.49607251675863;J2 12:30;S5;90.146;True;0.973;0.364;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+74;148.49523918342524;J2 13:00;S5;90.146;True;0.97;0.365;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+75;150.49607251675852;J2 13:30;S5;90.146;True;0.977;0.362;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+76;152.49607251675846;J2 14:00;S5;90.146;True;0.977;0.358;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+77;154.4960725167584;J2 14:30;S5;90.146;True;0.979;0.36;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+78;156.49607251675835;J2 15:00;S5;90.146;True;0.983;0.37;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+79;158.4960725167583;J2 15:30;S5;90.146;True;0.998;0.36;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+80;160.49607251675823;J2 16:00;S5;90.146;True;0.992;0.387;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+81;162.49607251675818;J2 16:30;S5;90.146;True;0.995;0.375;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+82;164.49607251675812;J2 17:00;S5;90.146;True;0.989;0.355;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; variation qui ne suit pas la tendance des 6 dernieres heures [SHAP]"
+83;166.49607251675806;J2 17:30;S5;90.146;True;0.995;0.355;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+84;168.496072516758;J2 18:00;S5;90.146;True;0.991;0.359;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+85;170.49607251675795;J2 18:30;S5;90.146;True;0.995;0.355;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+86;172.4960725167579;J2 19:00;S5;90.146;True;0.996;0.355;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+87;174.49607251675783;J2 19:30;S5;90.146;True;0.99;0.364;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 2 jours [SHAP]"
+88;176.49607251675778;J2 20:00;S5;90.146;True;0.98;0.368;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+89;178.49607251675772;J2 20:30;S5;90.146;True;0.986;0.352;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+90;180.49607251675766;J2 21:00;S5;90.146;True;0.976;0.365;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+91;182.4960725167576;J2 21:30;S5;90.146;True;0.974;0.358;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+92;184.49607251675755;J2 22:00;S5;90.146;True;0.955;0.361;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+93;186.4960725167575;J2 22:30;S5;90.146;True;0.967;0.358;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; decalage sur CE capteur seulement [SHAP]"
+94;188.49607251675744;J2 23:00;S5;90.146;True;0.989;0.361;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 6 h [SHAP]"
+95;190.49607251675738;J2 23:30;S5;90.146;True;0.991;0.355;True;False;True;S5;;False;blocage (100 %);"mesure figee (ne varie presque plus); mesure anormalement lisse; ecart avec S4 qui s'accumule depuis 6 h [SHAP]"
+0;0.4352391834247411;J1 00:00;S7;20.7;True;0.286;0.356;False;False;False;S7;;False;;
+1;2.436072516758075;J1 00:30;S7;21.1;True;0.346;0.338;False;False;False;S3;;False;;
+2;4.436072516758074;J1 01:00;S7;21.2;True;0.317;0.333;False;False;False;S3;;False;;
+3;6.436072516758071;J1 01:30;S7;20.3;True;0.312;0.339;False;False;False;S4;;False;;
+4;8.435239183424732;J1 02:00;S7;21.9;True;0.323;0.368;False;False;False;S7;;False;;
+5;10.436072516758061;J1 02:30;S7;20.8;True;0.355;0.341;False;False;False;S1;;False;;
+6;12.436072516758058;J1 03:00;S7;21.3;True;0.395;0.337;False;False;False;S3;;False;;
+7;14.436072516758054;J1 03:30;S7;23.3;True;0.3;0.374;False;False;False;S7;;False;;
+8;16.43607251675806;J1 04:00;S7;24.0;True;0.309;0.338;False;False;False;S4;;False;;
+9;18.436072516758067;J1 04:30;S7;25.0;True;0.312;0.344;False;False;False;S7;;False;;
+10;20.436072516758074;J1 05:00;S7;26.1;True;0.311;0.345;False;False;False;S7;;False;;
+11;22.43607251675808;J1 05:30;S7;25.9;True;0.317;0.341;False;False;False;S1;;False;;
+12;24.436072516758088;J1 06:00;S7;27.8;True;0.337;0.365;False;False;False;S7;;False;;
+13;26.436072516758095;J1 06:30;S7;28.7;True;0.38;0.357;False;False;False;S7;;False;;
+14;28.436072516758102;J1 07:00;S7;28.3;True;0.34;0.364;False;False;False;S7;;False;;
+15;30.43607251675811;J1 07:30;S7;28.0;True;0.325;0.358;False;False;False;S7;;False;;
+16;32.4360725167581;J1 08:00;S7;26.9;True;0.328;0.357;False;False;False;S7;;False;;
+17;34.43607251675809;J1 08:30;S7;27.5;True;0.33;0.34;False;False;False;S7;;False;;
+18;36.436072516758074;J1 09:00;S7;26.5;True;0.331;0.35;False;False;False;S7;;False;;
+19;38.43607251675806;J1 09:30;S7;25.7;True;0.336;0.347;False;False;False;S4;;False;;
+20;40.436072516758045;J1 10:00;S7;26.8;True;0.314;0.344;False;False;False;S2;;False;;
+21;42.43607251675803;J1 10:30;S7;26.1;True;0.321;0.339;False;False;False;S3;;False;;
+22;44.435239183424684;J1 11:00;S7;24.2;True;0.375;0.372;False;False;False;S7;;False;;
+23;46.436072516758;J1 11:30;S7;23.6;True;0.392;0.333;False;False;False;S7;;False;;
+24;48.43607251675799;J1 12:00;S7;23.1;True;0.404;0.332;False;False;False;S5;;False;;
+25;50.436072516757974;J1 12:30;S7;22.4;True;0.424;0.333;False;False;False;S5;;False;;
+26;52.43523918342463;J1 13:00;S7;22.6;True;0.426;0.331;False;False;False;S5;;False;;
+27;54.436072516757946;J1 13:30;S7;22.7;True;0.392;0.329;False;False;False;S5;;False;;
+28;56.43607251675793;J1 14:00;S7;22.4;True;0.374;0.329;False;False;False;S5;;False;;
+29;58.43607251675792;J1 14:30;S7;23.5;True;0.308;0.347;False;False;False;S5;;False;;
+30;60.4360725167579;J1 15:00;S7;23.8;True;0.294;0.336;False;False;False;S5;;False;;
+31;62.43607251675789;J1 15:30;S7;23.8;True;0.321;0.332;False;False;False;S5;;False;;
+32;64.45607251675791;J1 16:00;S7;24.3;True;0.318;0.331;False;False;False;S5;;False;;
+33;66.43440585009128;J1 16:30;S7;24.7;True;0.296;0.332;False;False;False;S5;;False;;
+34;68.45523918342465;J1 17:00;S7;26.1;True;0.299;0.348;False;False;False;S5;;False;;
+35;70.43607251675802;J1 17:30;S7;26.1;True;0.328;0.337;False;False;False;S5;;False;;
+36;72.43607251675806;J1 18:00;S7;27.5;True;0.365;0.348;False;False;False;S5;;False;;
+37;74.4360725167581;J1 18:30;S7;26.3;True;0.339;0.346;False;False;False;S5;;False;;
+38;76.43607251675814;J1 19:00;S7;26.8;True;0.374;0.33;False;False;False;S5;;False;;
+39;78.43607251675819;J1 19:30;S7;28.8;True;0.426;0.373;False;False;False;S5;;False;;
+40;80.43607251675823;J1 20:00;S7;27.5;True;0.421;0.359;False;False;False;S5;;False;;
+41;82.43607251675827;J1 20:30;S7;27.4;True;0.41;0.337;False;False;False;S5;;False;;
+42;84.43607251675832;J1 21:00;S7;26.6;True;0.4;0.345;False;False;False;S5;;False;;
+43;86.43607251675836;J1 21:30;S7;26.0;True;0.385;0.338;False;False;False;S5;;False;;
+44;88.4360725167584;J1 22:00;S7;26.0;True;0.376;0.341;False;False;False;S5;;False;;
+45;90.43607251675844;J1 22:30;S7;24.9;True;0.381;0.35;False;False;False;S5;;False;;
+46;92.43607251675849;J1 23:00;S7;23.9;True;0.375;0.339;False;False;False;S5;;False;;
+47;94.43607251675853;J1 23:30;S7;23.5;True;0.381;0.332;False;False;False;S5;;False;;
+48;96.43607251675857;J2 00:00;S7;23.1;True;0.374;0.328;False;False;False;S5;;False;;
+49;98.43523918342528;J2 00:30;S7;22.6;True;0.38;0.33;False;False;False;S5;;False;;
+50;100.43607251675866;J2 01:00;S7;22.3;True;0.361;0.329;False;False;False;S5;;False;;
+51;102.4360725167587;J2 01:30;S7;22.1;True;0.316;0.335;False;False;False;S5;;False;;
+52;104.43607251675874;J2 02:00;S7;21.1;True;0.329;0.349;False;False;False;S5;;False;;
+53;106.43607251675878;J2 02:30;S7;21.1;True;0.312;0.34;False;False;False;S5;;False;;
+54;108.43607251675883;J2 03:00;S7;21.5;True;0.323;0.338;False;False;False;S5;;False;;
+55;110.43607251675887;J2 03:30;S7;22.6;True;0.318;0.349;False;False;False;S5;;False;;
+56;112.43607251675891;J2 04:00;S7;22.4;True;0.316;0.331;False;False;False;S5;;False;;
+57;114.43607251675895;J2 04:30;S7;23.6;True;0.282;0.342;False;False;False;S5;;False;;
+58;116.436072516759;J2 05:00;S7;25.4;True;0.297;0.358;False;False;False;S5;;False;;
+59;118.43607251675904;J2 05:30;S7;25.8;True;0.296;0.327;False;False;False;S5;;False;;
+60;120.43523918342575;J2 06:00;S7;25.9;True;0.322;0.325;False;False;False;S5;;False;;
+61;122.43607251675913;J2 06:30;S7;27.1;True;0.331;0.341;False;False;False;S5;;False;;
+62;124.43607251675917;J2 07:00;S7;27.8;True;0.325;0.343;False;False;False;S5;;False;;
+63;126.43607251675921;J2 07:30;S7;28.6;True;0.312;0.359;False;False;False;S5;;False;;
+64;128.4360725167592;J2 08:00;S7;28.6;True;0.349;0.358;False;False;False;S5;;False;;
+65;130.43607251675914;J2 08:30;S7;27.8;True;0.353;0.359;False;False;False;S5;;False;;
+66;132.43607251675908;J2 09:00;S7;27.4;True;0.365;0.343;False;False;False;S5;;False;;
+67;134.43607251675903;J2 09:30;S7;27.7;True;0.374;0.339;False;False;False;S5;;False;;
+68;136.43607251675897;J2 10:00;S7;27.1;True;0.46;0.346;False;False;False;S5;;False;;
+69;138.4360725167589;J2 10:30;S7;27.1;True;0.433;0.334;False;False;False;S5;;False;;
+70;140.43607251675886;J2 11:00;S7;25.6;True;0.398;0.357;False;False;False;S5;;False;;
+71;142.4360725167588;J2 11:30;S7;24.1;True;0.429;0.356;False;False;False;S5;;False;;
+72;144.43607251675874;J2 12:00;S7;24.3;True;0.385;0.332;False;False;False;S5;;False;;
+73;146.43607251675868;J2 12:30;S7;23.0;True;0.42;0.345;False;False;False;S5;;False;;
+74;148.4352391834253;J2 13:00;S7;23.1;True;0.414;0.334;False;False;False;S5;;False;;
+75;150.43607251675857;J2 13:30;S7;22.3;True;0.395;0.337;False;False;False;S5;;False;;
+76;152.43607251675851;J2 14:00;S7;22.7;True;0.384;0.336;False;False;False;S5;;False;;
+77;154.43607251675846;J2 14:30;S7;22.5;True;0.38;0.329;False;False;False;S5;;False;;
+78;156.4360725167584;J2 15:00;S7;23.8;True;0.356;0.347;False;False;False;S5;;False;;
+79;158.43607251675834;J2 15:30;S7;23.1;True;0.258;0.328;False;False;False;S5;;False;;
+80;160.4360725167583;J2 16:00;S7;22.0;True;0.271;0.347;False;False;False;S5;;False;;
+81;162.43607251675823;J2 16:30;S7;23.7;True;0.235;0.361;False;False;False;S5;;False;;
+82;164.43607251675817;J2 17:00;S7;24.5;True;0.222;0.344;False;False;False;S5;;False;;
+83;166.43607251675812;J2 17:30;S7;24.6;True;0.213;0.331;False;False;False;S5;;False;;
+84;168.43607251675806;J2 18:00;S7;26.2;True;0.251;0.354;False;False;False;S5;;False;;
+85;170.436072516758;J2 18:30;S7;26.7;True;0.32;0.329;False;False;False;S5;;False;;
+86;172.43607251675795;J2 19:00;S7;26.2;True;0.34;0.333;False;False;False;S5;;False;;
+87;174.4360725167579;J2 19:30;S7;27.9;True;0.367;0.353;False;False;False;S5;;False;;
+88;176.43607251675783;J2 20:00;S7;29.5;True;0.533;0.364;False;False;False;S5;;False;;
+89;178.43607251675778;J2 20:30;S7;29.0;True;0.488;0.354;False;False;False;S5;;False;;
+90;180.43607251675772;J2 21:00;S7;28.3;True;0.426;0.352;False;False;False;S5;;False;;
+91;182.43607251675766;J2 21:30;S7;28.0;True;0.484;0.343;False;False;False;S5;;False;;
+92;184.4360725167576;J2 22:00;S7;27.6;True;0.531;0.342;False;False;False;S5;;False;;
+93;186.43607251675755;J2 22:30;S7;27.2;True;0.506;0.34;False;False;False;S5;;False;;
+94;188.4360725167575;J2 23:00;S7;27.0;True;0.475;0.334;False;False;False;S5;;False;;
+95;190.43607251675743;J2 23:30;S7;25.0;True;0.491;0.375;False;False;False;S5;;False;;

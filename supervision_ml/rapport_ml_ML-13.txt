@@ -1,0 +1,23 @@
+==========================================================================
+ DETECTEUR ML SUR CUPCARBON - campagne ML-13
+==========================================================================
+ Mesures recues par S9 : 576 / 576  (doublons elimines : 0)
+ Modele : RF_adapte (seuil 0.605) + Isolation Forest
+ Verite terrain : panne derive sur S7 a partir du cycle 12 (t = 24 s)
+
+ Alarmes par capteur (cycle de la premiere alarme) :
+   S1 :  0 alarmes  
+   S2 :  0 alarmes  
+   S3 :  0 alarmes  
+   S4 :  0 alarmes  
+   S5 :  0 alarmes  
+   S7 : 27 alarmes  premiere au cycle 50 (t = 100.0 s)
+
+ RESULTAT : panne DETECTEE
+   delai : 38 cycles = 19.0 h reelles = 76 s simulees
+   detectee par : Random Forest
+   capteur designe par le modele : S7 (correct)
+   type probable a la 1re alerte : derive (73 %)  (correct)
+   type majoritaire sur les 27 alertes : derive (27/27)  (correct)
+   pourquoi : ecart avec S1 qui s'accumule depuis 6 h; pente anormale sur 2 jours; coherence avec S1 rompue [SHAP]
+   fausses alertes (autres capteurs ou avant la panne) : 0

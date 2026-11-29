@@ -1,0 +1,23 @@
+==========================================================================
+ DETECTEUR ML SUR CUPCARBON - campagne ML-09-v2
+==========================================================================
+ Mesures recues par S9 : 576 / 576  (doublons elimines : 0)
+ Modele : RF_adapte_v2 (seuil 0.605) + Isolation Forest
+ Verite terrain : panne biais sur S2 a partir du cycle 12 (t = 24 s)
+
+ Alarmes par capteur (cycle de la premiere alarme) :
+   S1 :  0 alarmes  
+   S2 : 25 alarmes  premiere au cycle 29 (t = 58.0 s)
+   S3 :  0 alarmes  
+   S4 :  0 alarmes  
+   S5 :  0 alarmes  
+   S7 :  0 alarmes  
+
+ RESULTAT : panne DETECTEE
+   delai : 17 cycles = 8.5 h reelles = 34 s simulees
+   detectee par : Random Forest
+   capteur designe par le modele : S2 (correct)
+   type probable a la 1re alerte : derive (90 %)  (reel : biais)
+   type majoritaire sur les 25 alertes : derive (25/25)  (reel : biais)
+   pourquoi : ecart avec S1 qui s'accumule depuis 6 h; pente anormale sur 2 jours; ecart avec S1 qui s'accumule depuis 2 jours [SHAP]
+   fausses alertes (autres capteurs ou avant la panne) : 0

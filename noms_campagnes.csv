@@ -1,0 +1,28 @@
+code_interne;nouveau_code;famille;nom_fr;nom_en
+ML-01;PM-01;capteurs;La sonde d'oxygène dérive lentement — canicule;The oxygen probe slowly drifts — heatwave
+ML-02;PM-02;capteurs;La sonde d'oxygène est décalée — canicule;The oxygen probe has an offset — heatwave
+ML-03;PM-03;capteurs;La sonde d'oxygène donne une valeur aberrante — canicule;The oxygen probe gives an outlier — heatwave
+ML-04;PM-04;capteurs;Le thermomètre reste bloqué — canicule;The thermometer is stuck — heatwave
+ML-05;PM-05;capteurs;La sonde de pH devient bruitée — canicule;The pH probe becomes noisy — heatwave
+ML-06;PM-06;capteurs;La sonde d'oxygène dérive lentement — hiver;The oxygen probe slowly drifts — winter
+ML-07;PM-07;capteurs;La sonde de conductivité est décalée — hiver;The conductivity probe has an offset — winter
+ML-08;PM-08;capteurs;La sonde de conductivité dérive — après la pluie;The conductivity probe drifts — after rain
+ML-09;PM-09;capteurs;La sonde de pH est décalée — après la pluie;The pH probe has an offset — after rain
+ML-10;PM-10;capteurs;La sonde redox reste bloquée — été;The redox probe is stuck — summer
+ML-11;PM-11;capteurs;Aucune panne (contrôle) — canicule;No fault (control) — heatwave
+ML-12;PM-12;capteurs;Le capteur de niveau donne une valeur aberrante — après la pluie;The water-level sensor gives an outlier — after rain
+ML-13;PM-13;capteurs;Le capteur de niveau dérive lentement — canicule;The water-level sensor slowly drifts — heatwave
+SC-0;DR-00;reseau;Fonctionnement normal du réseau (référence);Normal network operation (baseline)
+SC-0-T;DR-00T;reseau;Fonctionnement normal, avec la règle de tendance;Normal operation, with the trend rule
+SC-1;DR-01;reseau;Le capteur d'oxygène s'arrête;The oxygen sensor stops
+SC-1-PHYSIQUE;DR-01P;reseau;Réseau à deux sauts par le relais (modèle physique);Two-hop network through the relay (physical model)
+SC-2;DR-02;reseau;La batterie du thermomètre se vide;The thermometer's battery runs out
+SC-3;DR-03;reseau;La sonde de pH se coupe puis revient;The pH probe drops out, then returns
+SC-4A;DR-04;reseau;La passerelle est trop loin (portée réduite);The gateway is too far (reduced range)
+SC-4B;DR-05;reseau;Les messages radio entrent en collision;Radio messages collide
+SC-4C;DR-06;reseau;Collisions malgré des émissions décalées;Collisions despite offset transmissions
+SC-5;DR-07;reseau;Le pH dérive lentement (règles seules);The pH slowly drifts (rules only)
+SC-5-T;DR-07T;reseau;Le pH dérive lentement (avec règle de tendance);The pH slowly drifts (with trend rule)
+SC-6;DR-08;reseau;La sonde de conductivité se fige;The conductivity probe freezes
+SC-16;DR-09;reseau;L'oxygène chute rapidement;Oxygen drops quickly
+SC-17;DR-10;reseau;Toutes les mesures passent par le relais S6;All readings go through relay S6

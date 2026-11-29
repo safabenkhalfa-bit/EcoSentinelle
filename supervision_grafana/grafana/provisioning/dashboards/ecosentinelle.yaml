@@ -1,0 +1,13 @@
+# Tableaux de bord charges depuis les fichiers JSON du dossier grafana/dashboards
+# (versionnes dans le projet ; les modifications faites dans Grafana ne sont pas gardees).
+apiVersion: 1
+
+providers:
+  - name: ecosentinelle
+    folder: Éco-Sentinelle
+    type: file
+    disableDeletion: true
+    allowUiUpdates: false
+    updateIntervalSeconds: 30
+    options:
+      path: /etc/grafana/dashboards

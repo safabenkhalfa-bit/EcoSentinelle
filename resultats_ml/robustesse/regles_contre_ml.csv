@@ -1,0 +1,40 @@
+panne;detectee;delai_h;bon_capteur;couverture;fa_lignes;fa_episodes;campagne;methode
+True;1.0;16.5;1.0;0.012;123;10;ML-01-R;regles
+True;1.0;23.0;1.0;0.048;0;0;ML-01-R;ML v1
+True;1.0;23.0;1.0;0.048;0;0;ML-01-R;ML v2
+True;0.0;;;0.0;123;10;ML-02-R;regles
+True;0.0;;;0.0;2;1;ML-02-R;ML v1
+True;0.0;;;0.0;2;1;ML-02-R;ML v2
+True;1.0;16.5;1.0;0.012;123;10;ML-03-R;regles
+True;1.0;17.0;1.0;0.024;0;0;ML-03-R;ML v1
+True;1.0;17.0;1.0;0.024;0;0;ML-03-R;ML v2
+True;0.0;;;0.0;122;11;ML-04-R;regles
+True;1.0;6.5;1.0;0.845;0;0;ML-04-R;ML v1
+True;1.0;6.5;1.0;0.845;0;0;ML-04-R;ML v2
+True;0.0;;;0.0;206;11;ML-05-R;regles
+True;0.0;;;0.0;0;0;ML-05-R;ML v1
+True;0.0;;;0.0;0;0;ML-05-R;ML v2
+True;0.0;;;0.0;0;0;ML-06-R;regles
+True;0.0;;;0.0;3;2;ML-06-R;ML v1
+True;1.0;41.0;1.0;0.024;1;1;ML-06-R;ML v2
+True;1.0;0.0;1.0;0.095;0;0;ML-07-R;regles
+True;0.0;;;0.0;0;0;ML-07-R;ML v1
+True;0.0;;;0.0;0;0;ML-07-R;ML v2
+True;0.0;;;0.0;0;0;ML-08-R;regles
+True;0.0;;;0.0;0;0;ML-08-R;ML v1
+True;0.0;;;0.0;0;0;ML-08-R;ML v2
+True;0.0;;;0.0;0;0;ML-09-R;regles
+True;1.0;8.5;1.0;0.298;26;4;ML-09-R;ML v1
+True;1.0;8.5;1.0;0.298;0;0;ML-09-R;ML v2
+True;0.0;;;0.0;107;7;ML-10-R;regles
+True;1.0;6.5;1.0;0.845;0;0;ML-10-R;ML v1
+True;1.0;6.5;1.0;0.845;0;0;ML-10-R;ML v2
+False;;;;;206;11;ML-11-R;regles
+False;;;;;0;0;ML-11-R;ML v1
+False;;;;;0;0;ML-11-R;ML v2
+True;0.0;;;0.0;0;0;ML-12-R;regles
+True;1.0;8.5;1.0;0.048;30;6;ML-12-R;ML v1
+True;1.0;8.5;1.0;0.048;0;0;ML-12-R;ML v2
+True;0.0;;;0.0;206;11;ML-13-R;regles
+True;1.0;19.0;1.0;0.321;0;0;ML-13-R;ML v1
+True;1.0;19.0;1.0;0.321;0;0;ML-13-R;ML v2

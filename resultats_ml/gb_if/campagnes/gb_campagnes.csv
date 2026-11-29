@@ -1,0 +1,79 @@
+panne;detectee;delai_h;bon_capteur;couverture;fa_lignes;fa_episodes;campagne;version;panne_injectee
+True;1.0;23.0;1.0;0.048;0;0;ML-01;v1;derive S4
+True;1.0;23.0;1.0;0.048;0;0;ML-01;v2;derive S4
+True;1.0;22.5;1.0;0.119;0;0;ML-01;RF+IF (K1);derive S4
+True;1.0;12.0;1.0;0.321;0;0;ML-01;GB+IF (K1);derive S4
+True;1.0;22.5;1.0;0.119;0;0;ML-01;RF+IF (K1) v2;derive S4
+True;1.0;12.0;1.0;0.321;0;0;ML-01;GB+IF (K1) v2;derive S4
+True;0.0;;;0.0;2;1;ML-02;v1;biais S4
+True;0.0;;;0.0;2;1;ML-02;v2;biais S4
+True;1.0;36.0;1.0;0.048;6;3;ML-02;RF+IF (K1);biais S4
+True;1.0;1.0;1.0;0.143;6;2;ML-02;GB+IF (K1);biais S4
+True;1.0;36.0;1.0;0.048;6;3;ML-02;RF+IF (K1) v2;biais S4
+True;1.0;1.0;1.0;0.143;6;2;ML-02;GB+IF (K1) v2;biais S4
+True;1.0;17.0;1.0;0.024;0;0;ML-03;v1;pic S4
+True;1.0;17.0;1.0;0.024;0;0;ML-03;v2;pic S4
+True;1.0;8.5;1.0;0.095;0;0;ML-03;RF+IF (K1);pic S4
+True;1.0;8.5;1.0;0.214;0;0;ML-03;GB+IF (K1);pic S4
+True;1.0;8.5;1.0;0.095;0;0;ML-03;RF+IF (K1) v2;pic S4
+True;1.0;8.5;1.0;0.214;0;0;ML-03;GB+IF (K1) v2;pic S4
+True;1.0;6.5;1.0;0.845;0;0;ML-04;v1;blocage S1
+True;1.0;6.5;1.0;0.845;0;0;ML-04;v2;blocage S1
+True;1.0;6.5;1.0;0.845;0;0;ML-04;RF+IF (K1);blocage S1
+True;1.0;6.0;1.0;0.857;0;0;ML-04;GB+IF (K1);blocage S1
+True;1.0;6.5;1.0;0.845;0;0;ML-04;RF+IF (K1) v2;blocage S1
+True;1.0;6.0;1.0;0.857;0;0;ML-04;GB+IF (K1) v2;blocage S1
+True;0.0;;;0.0;0;0;ML-05;v1;bruit S2
+True;0.0;;;0.0;0;0;ML-05;v2;bruit S2
+True;1.0;12.0;1.0;0.048;0;0;ML-05;RF+IF (K1);bruit S2
+True;1.0;12.0;1.0;0.048;0;0;ML-05;GB+IF (K1);bruit S2
+True;1.0;12.0;1.0;0.048;0;0;ML-05;RF+IF (K1) v2;bruit S2
+True;1.0;12.0;1.0;0.048;0;0;ML-05;GB+IF (K1) v2;bruit S2
+True;0.0;;;0.0;3;2;ML-06;v1;derive S4
+True;1.0;41.0;1.0;0.024;1;1;ML-06;v2;derive S4
+True;1.0;38.5;1.0;0.083;1;1;ML-06;RF+IF (K1);derive S4
+True;1.0;35.0;1.0;0.107;2;1;ML-06;GB+IF (K1);derive S4
+True;1.0;38.5;1.0;0.083;1;1;ML-06;RF+IF (K1) v2;derive S4
+True;1.0;35.0;1.0;0.107;2;1;ML-06;GB+IF (K1) v2;derive S4
+True;0.0;;;0.0;0;0;ML-07;v1;biais S3
+True;0.0;;;0.0;0;0;ML-07;v2;biais S3
+True;1.0;0.5;1.0;0.524;0;0;ML-07;RF+IF (K1);biais S3
+True;1.0;0.5;1.0;0.381;0;0;ML-07;GB+IF (K1);biais S3
+True;1.0;0.5;1.0;0.512;0;0;ML-07;RF+IF (K1) v2;biais S3
+True;1.0;0.5;1.0;0.333;0;0;ML-07;GB+IF (K1) v2;biais S3
+True;0.0;;;0.0;0;0;ML-08;v1;derive S3
+True;0.0;;;0.0;0;0;ML-08;v2;derive S3
+True;1.0;33.0;1.0;0.179;0;0;ML-08;RF+IF (K1);derive S3
+True;1.0;18.5;1.0;0.31;0;0;ML-08;GB+IF (K1);derive S3
+True;1.0;33.0;1.0;0.179;0;0;ML-08;RF+IF (K1) v2;derive S3
+True;1.0;33.0;1.0;0.179;0;0;ML-08;GB+IF (K1) v2;derive S3
+True;1.0;8.5;1.0;0.298;26;4;ML-09;v1;biais S2
+True;1.0;8.5;1.0;0.298;0;0;ML-09;v2;biais S2
+True;1.0;3.5;1.0;0.155;27;4;ML-09;RF+IF (K1);biais S2
+True;1.0;2.0;1.0;0.155;18;3;ML-09;GB+IF (K1);biais S2
+True;1.0;3.5;1.0;0.155;3;1;ML-09;RF+IF (K1) v2;biais S2
+True;1.0;2.0;1.0;0.155;5;2;ML-09;GB+IF (K1) v2;biais S2
+True;1.0;6.5;1.0;0.845;0;0;ML-10;v1;blocage S5
+True;1.0;6.5;1.0;0.845;0;0;ML-10;v2;blocage S5
+True;1.0;6.5;1.0;0.845;2;1;ML-10;RF+IF (K1);blocage S5
+True;1.0;6.0;1.0;0.857;2;1;ML-10;GB+IF (K1);blocage S5
+True;1.0;6.5;1.0;0.845;2;1;ML-10;RF+IF (K1) v2;blocage S5
+True;1.0;6.0;1.0;0.857;2;1;ML-10;GB+IF (K1) v2;blocage S5
+False;;;;;0;0;ML-11;v1;temoin 
+False;;;;;0;0;ML-11;v2;temoin 
+False;;;;;0;0;ML-11;RF+IF (K1);temoin 
+False;;;;;0;0;ML-11;GB+IF (K1);temoin 
+False;;;;;0;0;ML-11;RF+IF (K1) v2;temoin 
+False;;;;;0;0;ML-11;GB+IF (K1) v2;temoin 
+True;1.0;8.5;1.0;0.048;30;6;ML-12;v1;pic S7
+True;1.0;8.5;1.0;0.048;0;0;ML-12;v2;pic S7
+True;1.0;8.5;1.0;0.226;29;5;ML-12;RF+IF (K1);pic S7
+True;1.0;8.5;1.0;0.369;19;3;ML-12;GB+IF (K1);pic S7
+True;1.0;8.5;1.0;0.226;9;2;ML-12;RF+IF (K1) v2;pic S7
+True;1.0;8.5;1.0;0.226;9;2;ML-12;GB+IF (K1) v2;pic S7
+True;1.0;19.0;1.0;0.321;0;0;ML-13;v1;derive S7
+True;1.0;19.0;1.0;0.321;0;0;ML-13;v2;derive S7
+True;1.0;20.0;1.0;0.167;0;0;ML-13;RF+IF (K1);derive S7
+True;1.0;30.5;1.0;0.083;0;0;ML-13;GB+IF (K1);derive S7
+True;1.0;20.0;1.0;0.167;0;0;ML-13;RF+IF (K1) v2;derive S7
+True;1.0;30.5;1.0;0.083;0;0;ML-13;GB+IF (K1) v2;derive S7

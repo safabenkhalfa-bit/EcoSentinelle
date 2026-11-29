@@ -1,0 +1,36 @@
+==============================================================================
+ ECO-SENTINELLE - ETUDES COMPLEMENTAIRES (2026-11-17 01:14)
+==============================================================================
+ Campagnes : ML-01 ML-02 ML-03 ML-04 ML-05 ML-06 ML-07 ML-08 ML-09 ML-10 ML-11 ML-12 ML-13
+ Detecteurs : v1, v2
+
+==============================================================================
+ 1. METRIQUES PAR EVENEMENT (Tatbul et al. 2018)
+==============================================================================
+                        couverture        delai_h       detectee      fa_episodes   
+version                         v1     v2      v1    v2       v1   v2          v1 v2
+campagne panne_injectee                                                             
+ML-01    derive S4           0.048  0.048    23.0  23.0      1.0  1.0           0  0
+ML-02    biais S4            0.000  0.000     NaN   NaN      0.0  0.0           1  1
+ML-03    pic S4              0.024  0.024    17.0  17.0      1.0  1.0           0  0
+ML-04    blocage S1          0.845  0.845     6.5   6.5      1.0  1.0           0  0
+ML-05    bruit S2            0.000  0.000     NaN   NaN      0.0  0.0           0  0
+ML-06    derive S4           0.000  0.024     NaN  41.0      0.0  1.0           2  1
+ML-07    biais S3            0.000  0.000     NaN   NaN      0.0  0.0           0  0
+ML-08    derive S3           0.000  0.000     NaN   NaN      0.0  0.0           0  0
+ML-09    biais S2            0.298  0.298     8.5   8.5      1.0  1.0           4  0
+ML-10    blocage S5          0.845  0.845     6.5   6.5      1.0  1.0           0  0
+ML-11    temoin                NaN    NaN     NaN   NaN      NaN  NaN           0  0
+ML-12    pic S7              0.048  0.048     8.5   8.5      1.0  1.0           6  0
+ML-13    derive S7           0.321  0.321    19.0  19.0      1.0  1.0           0  0
+
+ Synthese :
+         detection_%  delai_median_h  couverture_%  fa_lignes  fa_episodes
+version                                                                   
+v1              58.3             8.5          20.2         61           13
+v2              66.7            12.8          20.4          3            2
+
+ couverture = part des cycles en panne ou le BON capteur est en alerte
+ fa_episodes = alertes consecutives regroupees (1 episode = 1 intervention de technicien)
+
+ Duree : 0 min

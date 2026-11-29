@@ -1,0 +1,50 @@
+==============================================================================
+ ECO-SENTINELLE - RAPPORT DE SESSION DE SUPERVISION
+ Station K1, lagune de Korba
+==============================================================================
+
+ Debut de session   : 2026-08-12 16:02:05
+ Duree              : 305 s
+ Messages recus     : 188
+ Alertes levees     : 157
+
+------------------------------------------------------------------------------
+ ETAT FINAL DES NOEUDS
+------------------------------------------------------------------------------
+NOEUD  PARAMETRE              DERNIERE   BATTERIE   MESSAGES
+------------------------------------------------------------------------------
+S1     Temperature         31.193 degC      93.0%         20
+S2     pH                      8.557 -      89.5%         30
+S3     Conductivite        8.322 mS/cm      90.9%         26
+S4     Oxygene dissous      2.811 mg/L      92.7%         21
+S5     Potentiel redox       70.928 mV      89.9%         29
+------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------
+ REPARTITION DES ALERTES PAR TYPE
+------------------------------------------------------------------------------
+   SEUIL         124  (79.0 %)
+   SILENCE        18  (11.5 %)
+   RETOUR         13  (8.3 %)
+   VARIATION       2  (1.3 %)
+
+------------------------------------------------------------------------------
+ DIX DERNIERES ALERTES
+------------------------------------------------------------------------------
+   16:05:01  ALERTE    S5   Potentiel redox 70.928 mV < (seuil 80.0)
+   16:05:01  ALERTE    S5   Potentiel redox 70.928 mV < (seuil 80.0)
+   16:05:02  INFO      S3   Reprise des emissions du noeud S3
+   16:05:03  CRITIQUE  S4   Oxygene dissous 2.811 mg/L < (seuil 3.0)
+   16:05:03  CRITIQUE  S4   Oxygene dissous 2.811 mg/L < (seuil 3.0)
+   16:05:11  CRITIQUE  S2   Noeud S2 silencieux depuis 15 s - panne prob
+   16:05:17  CRITIQUE  S1   Noeud S1 silencieux depuis 18 s - panne prob
+   16:05:17  CRITIQUE  S5   Noeud S5 silencieux depuis 16 s - panne prob
+   16:05:20  CRITIQUE  S4   Noeud S4 silencieux depuis 17 s - panne prob
+   16:05:23  CRITIQUE  S3   Noeud S3 silencieux depuis 17 s - panne prob
+------------------------------------------------------------------------------
+
+ Journaux detailles :
+   supervision\journal_temps_reel.csv
+   supervision\alertes_temps_reel.csv
+
+==============================================================================

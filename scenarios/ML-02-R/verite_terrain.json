@@ -1,0 +1,14 @@
+{
+  "campagne": "ML-02-R",
+  "condition": "canicule",
+  "debut_journee": "2026-07-20 00:00:00",
+  "capteur": "S4",
+  "colonne": "S4_oxygene_dissous",
+  "panne": "biais",
+  "cycle_debut_panne": 12,
+  "t_sim_debut_panne_s": 24.0,
+  "nb_cycles": 96,
+  "pas_reel_min": 30,
+  "delai_ms": 2000,
+  "topologie": "deux sauts via le relais S6"
+}

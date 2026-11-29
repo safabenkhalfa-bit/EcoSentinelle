@@ -1,0 +1,7 @@
+{
+  "broker": "broker.hivemq.com",
+  "port_mqtt": 1883,
+  "port_websocket": 8884,
+  "protocole_web": "wss",
+  "prefixe": "ecosentinelle/k1-640508"
+}

@@ -1,0 +1,56 @@
+# Mots de passe et secrets : NE JAMAIS publier
+.env
+*.env
+supervision_grafana/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Application compilée et installateur (publiés dans "Releases", pas dans le code)
+build/
+dist/
+dist_pro/
+installateur/sortie/
+*.spec
+!EcoSentinelle.spec
+
+# Sauvegardes locales et fichiers de travail
+sauvegarde_*/
+*.py.avant_*
+build_log.txt
+build_pro_log.txt
+sortie.txt
+resultats_direct.txt
+
+# Données réelles téléchargées (licences propres à chaque source : voir README)
+donnees_reelles/
+lexplore_etiquettes.csv
+ponds_etiquettes.csv
+resultats_ml/avance/cache_donnees.pkl
+readme_lro.txt
+apercu_lro.txt
+tailles_lro.txt
+*.zip
+
+# Modèles entraînés : trop lourds pour le dépôt, publiés dans la Release (modeles_v1.0.zip)
+*.joblib
+
+# Données internes de Grafana / InfluxDB (recréées au lancement)
+supervision_grafana/data/
+supervision_grafana/influxdb_data/
+supervision_grafana/grafana_data/
+
+# Journal CupCarbon en cours (les journaux archivés dans campagnes/ restent publiés)
+/logs/
+*.tmp
+pg_tmp/
+memo_x/
+
+# Fichiers personnels / Windows
+desktop.ini
+Thumbs.db
+.vscode/
+.claude/

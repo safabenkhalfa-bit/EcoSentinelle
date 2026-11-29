@@ -1,0 +1,14 @@
+{
+  "campagne": "ML-07",
+  "condition": "hiver",
+  "debut_journee": "2026-01-25 00:00:00",
+  "capteur": "S3",
+  "colonne": "S3_conductivite",
+  "panne": "biais",
+  "cycle_debut_panne": 12,
+  "t_sim_debut_panne_s": 24.0,
+  "nb_cycles": 96,
+  "pas_reel_min": 30,
+  "delai_ms": 2000,
+  "topologie": "directe"
+}

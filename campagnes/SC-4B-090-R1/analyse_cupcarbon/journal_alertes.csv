@@ -1,0 +1,21 @@
+t_simulation_s;action;passerelle;noeud_source;parametre;valeur;unite;seuil;etat;changement_etat
+0.3861;MARK;S9;S4;Oxygene dissous;2.906;mg/L;3.0;ALERTE;OUI
+2.3861;MARK;S9;S4;Oxygene dissous;2.718;mg/L;3.0;ALERTE;NON
+7.3566;MARK;S9;S4;Oxygene dissous;2.712;mg/L;3.0;ALERTE;NON
+9.3566;MARK;S9;S4;Oxygene dissous;2.782;mg/L;3.0;ALERTE;NON
+13.5993;MARK;S9;S4;Oxygene dissous;2.634;mg/L;3.0;ALERTE;NON
+15.5993;MARK;S9;S4;Oxygene dissous;2.464;mg/L;3.0;ALERTE;NON
+22.1946;MARK;S9;S4;Oxygene dissous;2.451;mg/L;3.0;ALERTE;NON
+29.0041;MARK;S9;S4;Oxygene dissous;2.419;mg/L;3.0;ALERTE;NON
+31.0041;UNMARK;S9;S4;Oxygene dissous;3.251;mg/L;3.0;RETOUR NORMAL;OUI
+33.0041;MARK;S9;S4;Oxygene dissous;2.913;mg/L;3.0;ALERTE;OUI
+35.0041;MARK;S9;S4;Oxygene dissous;2.969;mg/L;3.0;ALERTE;NON
+39.9282;UNMARK;S9;S4;Oxygene dissous;3.46;mg/L;3.0;RETOUR NORMAL;OUI
+56.0674;UNMARK;S9;S4;Oxygene dissous;3.823;mg/L;3.0;RETOUR NORMAL;NON
+60.7575;UNMARK;S9;S4;Oxygene dissous;3.776;mg/L;3.0;RETOUR NORMAL;NON
+62.7575;UNMARK;S9;S4;Oxygene dissous;4.158;mg/L;3.0;RETOUR NORMAL;NON
+64.7575;UNMARK;S9;S4;Oxygene dissous;3.877;mg/L;3.0;RETOUR NORMAL;NON
+66.7575;UNMARK;S9;S4;Oxygene dissous;3.806;mg/L;3.0;RETOUR NORMAL;NON
+71.9701;UNMARK;S9;S4;Oxygene dissous;3.809;mg/L;3.0;RETOUR NORMAL;NON
+83.6392;UNMARK;S9;S4;Oxygene dissous;3.711;mg/L;3.0;RETOUR NORMAL;NON
+89.0067;UNMARK;S9;S4;Oxygene dissous;3.58;mg/L;3.0;RETOUR NORMAL;NON

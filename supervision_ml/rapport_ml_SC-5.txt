@@ -1,0 +1,12 @@
+==========================================================================
+ DETECTEUR ML SUR CUPCARBON - campagne SC-5
+==========================================================================
+ Mesures recues par S9 : 240 / 240  (doublons elimines : 0)
+ Modele : RF_adapte (seuil 0.605) + Isolation Forest
+
+ Alarmes par capteur (cycle de la premiere alarme) :
+   S1 :  0 alarmes  
+   S2 :  0 alarmes  
+   S3 :  0 alarmes  
+   S4 :  0 alarmes  
+   S5 :  8 alarmes  premiere au cycle 36 (t = 72.0 s)

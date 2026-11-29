@@ -1,0 +1,90 @@
+==============================================================================
+ ECO-SENTINELLE - RAPPORT DE VALIDATION - MODELE B (version 3)
+ Station K1, lagune de Korba (secteur nord)
+==============================================================================
+
+ Modele                : temperature et salinite generees, oxygene/conductivite/redox/pH calcules
+ Periode simulee       : 2026-01-01, 365 jours
+ Pas d'echantillonnage : 30 minutes
+ Points par serie      : 17520
+ Graine aleatoire      : 42  (resultats reproductibles)
+
+------------------------------------------------------------------------------
+ 0. VERIFICATION DE L'EQUATION DE SOLUBILITE (Benson & Krause 1984)
+------------------------------------------------------------------------------
+CONDITION              CALCULE        PUBLIE         ECART     
+  T= 10.0C S= 35.0g/kg       274.6         274.6     0.00%
+  T= 20.0C S= 35.0g/kg       225.5         225.0     0.24%
+  T= 20.0C S=  0.0g/kg       284.7         284.0     0.23%
+------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------
+ 1. STATISTIQUES DESCRIPTIVES
+------------------------------------------------------------------------------
+NOEUD  PARAMETRE                MIN   MOYENNE       MAX   ECART-T  UNITE
+------------------------------------------------------------------------------
+S1     Temperature            18.28     22.00     25.82      2.14  degC
+S2     pH                      7.84      8.10      8.36      0.10  -
+S3     Conductivite           47.07     54.82     60.27      3.09  mS/cm
+S4     Oxygene dissous         4.43      6.02      7.60      0.52  mg/L
+S5     Potentiel redox        90.29     97.98    105.64      1.97  mV
+------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------
+ 2. MATRICE DE CORRELATION DE PEARSON
+------------------------------------------------------------------------------
+ Ces correlations ne sont pas imposees : elles sortent du calcul
+ physico-chimique (Benson & Krause, Nernst, compensation thermique).
+
+                           S1       S2       S3       S4       S5
+Temperature              1.00     0.88     0.89    -0.78    -0.50
+pH                       0.88     1.00     0.79    -0.52    -0.33
+Conductivite             0.89     0.79     1.00    -0.72    -0.46
+Oxygene dissous         -0.78    -0.52    -0.72     1.00     0.64
+Potentiel redox         -0.50    -0.33    -0.46     0.64     1.00
+
+ Correlations physiques remarquables :
+   Temperature <-> Oxygene dissous : r = -0.780 (forte negative)
+      La solubilite de l'oxygene decroit avec la temperature (Benson & Krause) ; l'hypoxie estivale en decoule.
+   Temperature <-> Conductivite : r = +0.891 (tres forte positive)
+      Compensation thermique standard (ISO 7888) : la conductivite croit avec la temperature.
+   Temperature <-> pH : r = +0.883 (tres forte positive)
+      L'activite photosynthetique croit avec la temperature.
+   Oxygene dissous <-> Potentiel redox : r = +0.643 (forte positive)
+      Un milieu bien oxygene presente un potentiel redox eleve (forme de Nernst).
+
+------------------------------------------------------------------------------
+ 3. EMERGENCE DE L'HYPOXIE ESTIVALE (non programmee)
+------------------------------------------------------------------------------
+ Mesures sous 4.5 mg/L : 1 (0.0% du temps)
+   Juillet    : 1
+   OD min = 4.43 mg/L   OD max = 7.60 mg/L
+
+------------------------------------------------------------------------------
+ 4. SELECTION DE LA FENETRE DE SIMULATION
+------------------------------------------------------------------------------
+ Minimum annuel d'oxygene trouve le : 31/07/2026
+   Temperature : 24.4 a 25.5 degC
+   Oxygene     : 4.43 a 6.06 mg/L
+   Redox       : 91.5 a 100.6 mV
+
+------------------------------------------------------------------------------
+ 5. VALIDATION AUTOMATIQUE
+------------------------------------------------------------------------------
+ETAT   TEST                               OBTENU                 ATTENDU
+------------------------------------------------------------------------------
+[OK]   Temperature (S1)                   19.04 - 24.96 degC     15.0 - 27.0 degC
+[OK]   pH (S2)                            7.98 - 8.22 -          7.8 - 8.6 -
+[OK]   Conductivite (S3)                  49.38 - 57.60 mS/cm    50.0 - 65.0 mS/cm
+[OK]   Oxygene dissous (S4)               5.49 - 6.63 mg/L       4.0 - 8.0 mg/L
+[OK]   Potentiel redox (S5)               96.69 - 99.43 mV       85.0 - 115.0 mV
+[OK]   Temperature <-> Oxygene dissous    r = -0.780 (forte neg  negatif, |r| >= 0.60
+[OK]   Temperature <-> Conductivite       r = +0.891 (tres fort  positif, |r| >= 0.40
+[OK]   Temperature <-> pH                 r = +0.883 (tres fort  positif, |r| >= 0.60
+[OK]   Oxygene dissous <-> Potentiel red  r = +0.643 (forte pos  positif, |r| >= 0.50
+------------------------------------------------------------------------------
+
+ RESULTAT : 9 / 9 tests reussis
+ VERDICT  : MODELE VALIDE
+
+==============================================================================

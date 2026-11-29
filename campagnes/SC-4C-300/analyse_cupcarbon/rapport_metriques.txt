@@ -1,0 +1,73 @@
+==============================================================================
+ ECO-SENTINELLE - METRIQUES DE SIMULATION
+ Station K1, lagune de Korba - resultats issus de CupCarbon
+==============================================================================
+
+ Source : journal d'evenements et fichier d'energie produits par le
+          simulateur (options Log et Results activees).
+
+ Duree de simulation analysee : 104.24 s
+
+------------------------------------------------------------------------------
+ 1. PERFORMANCES RESEAU
+------------------------------------------------------------------------------
+ Messages emis par les capteurs      : 232
+ Messages recus par la passerelle    : 126
+ Messages lus (traites par le Fog)   : 126
+
+ Taux de livraison (PDR)             : 54.31 %
+ Taux de perte                       : 45.69 %
+
+ Latence de transmission (emission -> reception passerelle)
+   moyenne : 0.000000 s
+   minimum : 0.000000 s
+   maximum : 0.000000 s
+
+------------------------------------------------------------------------------
+ 2. DETAIL PAR NOEUD
+------------------------------------------------------------------------------
+NOEUD PARAMETRE             EMIS   RECUS     PDR       MIN       MOY       MAX
+------------------------------------------------------------------------------
+S1    Temperature             45      20   44.4%     30.70     31.32     32.36
+S2    pH                      48      30   62.5%      8.52      8.61      8.73
+S3    Conductivite            45      26   57.8%      8.07      8.35      8.52
+S4    Oxygene dissous         46      21   45.7%      2.21      3.06      4.26
+S5    Potentiel redox         48      29   60.4%     64.81     69.49     76.05
+------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------
+ 3. DETECTION D'ANOMALIES AU NIVEAU FOG
+------------------------------------------------------------------------------
+ La passerelle applique une regle de seuil sur l'oxygene dissous et
+ signale l'anomalie par un marquage (commande MARK / UNMARK).
+
+ Marquages d'alerte                  : 13
+ Changements d'etat (alerte <-> normal) : 5
+ Premiere alerte levee a             : t = 3.2861 s
+
+ Changements d'etat releves :
+t_sim (s)    ACTION    NOEUD  PARAMETRE            VALEUR     ETAT
+------------------------------------------------------------------------------
+3.2861       MARK      S4     Oxygene dissous      2.718      ALERTE
+53.7740      UNMARK    S4     Oxygene dissous      3.676      RETOUR NORMAL
+98.8105      MARK      S4     Oxygene dissous      2.917      ALERTE
+100.8105     UNMARK    S4     Oxygene dissous      3.136      RETOUR NORMAL
+102.8105     MARK      S4     Oxygene dissous      2.811      ALERTE
+------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------
+ 4. CONSOMMATION ENERGETIQUE
+------------------------------------------------------------------------------
+NOEUD        INITIALE         FINALE      CONSOMMEE  AUTONOMIE (h)
+------------------------------------------------------------------------------
+S9         19160.0000     19160.0000       0.000000      illimitee
+S1         19160.0000     19158.4687       1.531290          362.9
+S2         19160.0000     19158.4599       1.540147          360.8
+S3         19160.0000     19158.4980       1.502003          370.0
+S4         19160.0000     19158.4609       1.539123          361.1
+S5         19160.0000     19158.4818       1.518182          366.1
+------------------------------------------------------------------------------
+ L'autonomie est extrapolee a partir du taux de consommation
+ observe sur la duree simulee, a periode d'emission constante.
+
+==============================================================================

@@ -1,0 +1,143 @@
+reception;timestamp_sim;node_id;parametre;valeur;unite;seuil;gravite;type;description
+2026-08-11T14:55:07;0.0033;S4;oxygene_dissous;2.906;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.906 mg/L < (seuil 3.0)
+2026-08-11T14:55:07;0.0033;S4;oxygene_dissous;2.906;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.906 mg/L < (seuil 3.0)
+2026-08-11T14:55:18;9.0903;S1;temperature;30.739;degC;30.0;ALERTE;SEUIL;Temperature 30.739 degC > (seuil 30.0)
+2026-08-11T14:55:18;9.0903;S1;temperature;30.739;degC;30.0;ALERTE;SEUIL;Temperature 30.739 degC > (seuil 30.0)
+2026-08-11T14:55:24;;S4;oxygene_dissous;;mg/L;15 s;CRITIQUE;SILENCE;Noeud S4 silencieux depuis 18 s - panne probable
+2026-08-11T14:55:26;13.6637;S4;oxygene_dissous;2.738;mg/L;;INFO;RETOUR;Reprise des emissions du noeud S4
+2026-08-11T14:55:26;13.6637;S4;oxygene_dissous;2.738;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.738 mg/L < (seuil 3.0)
+2026-08-11T14:55:26;13.6637;S4;oxygene_dissous;2.738;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.738 mg/L < (seuil 3.0)
+2026-08-11T14:55:26;14.0865;S5;redox;66.681;mV;80.0;ALERTE;SEUIL;Potentiel redox 66.681 mV < (seuil 80.0)
+2026-08-11T14:55:26;14.0865;S5;redox;66.681;mV;80.0;ALERTE;SEUIL;Potentiel redox 66.681 mV < (seuil 80.0)
+2026-08-11T14:55:29;15.1228;S1;temperature;30.64;degC;30.0;ALERTE;SEUIL;Temperature 30.64 degC > (seuil 30.0)
+2026-08-11T14:55:29;15.1228;S1;temperature;30.64;degC;30.0;ALERTE;SEUIL;Temperature 30.64 degC > (seuil 30.0)
+2026-08-11T14:55:29;15.6637;S4;oxygene_dissous;2.634;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.634 mg/L < (seuil 3.0)
+2026-08-11T14:55:29;15.6637;S4;oxygene_dissous;2.634;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.634 mg/L < (seuil 3.0)
+2026-08-11T14:55:30;16.0865;S5;redox;66.364;mV;80.0;ALERTE;SEUIL;Potentiel redox 66.364 mV < (seuil 80.0)
+2026-08-11T14:55:30;16.0865;S5;redox;66.364;mV;80.0;ALERTE;SEUIL;Potentiel redox 66.364 mV < (seuil 80.0)
+2026-08-11T14:55:33;17.656;S1;temperature;31.202;degC;30.0;ALERTE;SEUIL;Temperature 31.202 degC > (seuil 30.0)
+2026-08-11T14:55:33;17.656;S1;temperature;31.202;degC;30.0;ALERTE;SEUIL;Temperature 31.202 degC > (seuil 30.0)
+2026-08-11T14:55:34;18.0865;S5;redox;66.313;mV;80.0;ALERTE;SEUIL;Potentiel redox 66.313 mV < (seuil 80.0)
+2026-08-11T14:55:34;18.0865;S5;redox;66.313;mV;80.0;ALERTE;SEUIL;Potentiel redox 66.313 mV < (seuil 80.0)
+2026-08-11T14:55:37;19.656;S1;temperature;30.821;degC;30.0;ALERTE;SEUIL;Temperature 30.821 degC > (seuil 30.0)
+2026-08-11T14:55:37;19.656;S1;temperature;30.821;degC;30.0;ALERTE;SEUIL;Temperature 30.821 degC > (seuil 30.0)
+2026-08-11T14:55:37;20.0865;S5;redox;64.83;mV;80.0;ALERTE;SEUIL;Potentiel redox 64.83 mV < (seuil 80.0)
+2026-08-11T14:55:37;20.0865;S5;redox;64.83;mV;80.0;ALERTE;SEUIL;Potentiel redox 64.83 mV < (seuil 80.0)
+2026-08-11T14:55:39;;S2;ph;;-;15 s;CRITIQUE;SILENCE;Noeud S2 silencieux depuis 17 s - panne probable
+2026-08-11T14:55:40;21.656;S1;temperature;31.007;degC;30.0;ALERTE;SEUIL;Temperature 31.007 degC > (seuil 30.0)
+2026-08-11T14:55:40;21.656;S1;temperature;31.007;degC;30.0;ALERTE;SEUIL;Temperature 31.007 degC > (seuil 30.0)
+2026-08-11T14:55:42;23.3386;S5;redox;65.287;mV;80.0;ALERTE;SEUIL;Potentiel redox 65.287 mV < (seuil 80.0)
+2026-08-11T14:55:42;23.3386;S5;redox;65.287;mV;80.0;ALERTE;SEUIL;Potentiel redox 65.287 mV < (seuil 80.0)
+2026-08-11T14:55:43;23.8127;S2;ph;8.583;-;;INFO;RETOUR;Reprise des emissions du noeud S2
+2026-08-11T14:55:44;24.4209;S1;temperature;30.985;degC;30.0;ALERTE;SEUIL;Temperature 30.985 degC > (seuil 30.0)
+2026-08-11T14:55:44;24.4209;S1;temperature;30.985;degC;30.0;ALERTE;SEUIL;Temperature 30.985 degC > (seuil 30.0)
+2026-08-11T14:55:45;25.3386;S5;redox;66.323;mV;80.0;ALERTE;SEUIL;Potentiel redox 66.323 mV < (seuil 80.0)
+2026-08-11T14:55:45;25.3386;S5;redox;66.323;mV;80.0;ALERTE;SEUIL;Potentiel redox 66.323 mV < (seuil 80.0)
+2026-08-11T14:55:45;;S4;oxygene_dissous;;mg/L;15 s;CRITIQUE;SILENCE;Noeud S4 silencieux depuis 16 s - panne probable
+2026-08-11T14:55:47;26.4209;S1;temperature;30.966;degC;30.0;ALERTE;SEUIL;Temperature 30.966 degC > (seuil 30.0)
+2026-08-11T14:55:47;26.4209;S1;temperature;30.966;degC;30.0;ALERTE;SEUIL;Temperature 30.966 degC > (seuil 30.0)
+2026-08-11T14:55:49;27.6637;S4;oxygene_dissous;2.677;mg/L;;INFO;RETOUR;Reprise des emissions du noeud S4
+2026-08-11T14:55:49;27.6637;S4;oxygene_dissous;2.677;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.677 mg/L < (seuil 3.0)
+2026-08-11T14:55:49;27.6637;S4;oxygene_dissous;2.677;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.677 mg/L < (seuil 3.0)
+2026-08-11T14:55:53;29.6637;S4;oxygene_dissous;2.419;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.419 mg/L < (seuil 3.0)
+2026-08-11T14:55:53;29.6637;S4;oxygene_dissous;2.419;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.419 mg/L < (seuil 3.0)
+2026-08-11T14:55:56;31.6942;S4;oxygene_dissous;3.251;mg/L;20 %;ALERTE;VARIATION;Variation de 34.4 % sur Oxygene dissous
+2026-08-11T14:55:57;32.1864;S1;temperature;30.957;degC;30.0;ALERTE;SEUIL;Temperature 30.957 degC > (seuil 30.0)
+2026-08-11T14:55:57;32.1864;S1;temperature;30.957;degC;30.0;ALERTE;SEUIL;Temperature 30.957 degC > (seuil 30.0)
+2026-08-11T14:56:00;33.8156;S4;oxygene_dissous;2.913;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.913 mg/L < (seuil 3.0)
+2026-08-11T14:56:00;33.8156;S4;oxygene_dissous;2.913;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.913 mg/L < (seuil 3.0)
+2026-08-11T14:56:00;;S5;redox;;mV;15 s;CRITIQUE;SILENCE;Noeud S5 silencieux depuis 15 s - panne probable
+2026-08-11T14:56:03;35.4948;S5;redox;71.168;mV;;INFO;RETOUR;Reprise des emissions du noeud S5
+2026-08-11T14:56:03;35.4948;S5;redox;71.168;mV;80.0;ALERTE;SEUIL;Potentiel redox 71.168 mV < (seuil 80.0)
+2026-08-11T14:56:03;35.4948;S5;redox;71.168;mV;80.0;ALERTE;SEUIL;Potentiel redox 71.168 mV < (seuil 80.0)
+2026-08-11T14:56:04;36.0563;S4;oxygene_dissous;2.969;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.969 mg/L < (seuil 3.0)
+2026-08-11T14:56:04;36.0563;S4;oxygene_dissous;2.969;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.969 mg/L < (seuil 3.0)
+2026-08-11T14:56:05;36.8022;S1;temperature;31.175;degC;30.0;ALERTE;SEUIL;Temperature 31.175 degC > (seuil 30.0)
+2026-08-11T14:56:05;36.8022;S1;temperature;31.175;degC;30.0;ALERTE;SEUIL;Temperature 31.175 degC > (seuil 30.0)
+2026-08-11T14:56:09;38.8022;S1;temperature;31.168;degC;30.0;ALERTE;SEUIL;Temperature 31.168 degC > (seuil 30.0)
+2026-08-11T14:56:09;38.8022;S1;temperature;31.168;degC;30.0;ALERTE;SEUIL;Temperature 31.168 degC > (seuil 30.0)
+2026-08-11T14:56:12;40.8022;S1;temperature;31.416;degC;30.0;ALERTE;SEUIL;Temperature 31.416 degC > (seuil 30.0)
+2026-08-11T14:56:12;40.8022;S1;temperature;31.416;degC;30.0;ALERTE;SEUIL;Temperature 31.416 degC > (seuil 30.0)
+2026-08-11T14:56:16;42.8022;S1;temperature;31.379;degC;30.0;ALERTE;SEUIL;Temperature 31.379 degC > (seuil 30.0)
+2026-08-11T14:56:16;42.8022;S1;temperature;31.379;degC;30.0;ALERTE;SEUIL;Temperature 31.379 degC > (seuil 30.0)
+2026-08-11T14:56:18;;S5;redox;;mV;15 s;CRITIQUE;SILENCE;Noeud S5 silencieux depuis 15 s - panne probable
+2026-08-11T14:56:19;44.8022;S1;temperature;31.544;degC;30.0;ALERTE;SEUIL;Temperature 31.544 degC > (seuil 30.0)
+2026-08-11T14:56:19;44.8022;S1;temperature;31.544;degC;30.0;ALERTE;SEUIL;Temperature 31.544 degC > (seuil 30.0)
+2026-08-11T14:56:22;46.8022;S1;temperature;31.373;degC;30.0;ALERTE;SEUIL;Temperature 31.373 degC > (seuil 30.0)
+2026-08-11T14:56:22;46.8022;S1;temperature;31.373;degC;30.0;ALERTE;SEUIL;Temperature 31.373 degC > (seuil 30.0)
+2026-08-11T14:56:26;48.8022;S1;temperature;31.262;degC;30.0;ALERTE;SEUIL;Temperature 31.262 degC > (seuil 30.0)
+2026-08-11T14:56:26;48.8022;S1;temperature;31.262;degC;30.0;ALERTE;SEUIL;Temperature 31.262 degC > (seuil 30.0)
+2026-08-11T14:56:30;51.3082;S5;redox;69.527;mV;;INFO;RETOUR;Reprise des emissions du noeud S5
+2026-08-11T14:56:30;51.3082;S5;redox;69.527;mV;80.0;ALERTE;SEUIL;Potentiel redox 69.527 mV < (seuil 80.0)
+2026-08-11T14:56:30;51.3082;S5;redox;69.527;mV;80.0;ALERTE;SEUIL;Potentiel redox 69.527 mV < (seuil 80.0)
+2026-08-11T14:56:33;53.3082;S5;redox;70.737;mV;80.0;ALERTE;SEUIL;Potentiel redox 70.737 mV < (seuil 80.0)
+2026-08-11T14:56:33;53.3082;S5;redox;70.737;mV;80.0;ALERTE;SEUIL;Potentiel redox 70.737 mV < (seuil 80.0)
+2026-08-11T14:56:33;;S2;ph;;-;15 s;CRITIQUE;SILENCE;Noeud S2 silencieux depuis 17 s - panne probable
+2026-08-11T14:56:37;55.3082;S5;redox;71.959;mV;80.0;ALERTE;SEUIL;Potentiel redox 71.959 mV < (seuil 80.0)
+2026-08-11T14:56:37;55.3082;S5;redox;71.959;mV;80.0;ALERTE;SEUIL;Potentiel redox 71.959 mV < (seuil 80.0)
+2026-08-11T14:56:40;57.3082;S5;redox;71.169;mV;80.0;ALERTE;SEUIL;Potentiel redox 71.169 mV < (seuil 80.0)
+2026-08-11T14:56:40;57.3082;S5;redox;71.169;mV;80.0;ALERTE;SEUIL;Potentiel redox 71.169 mV < (seuil 80.0)
+2026-08-11T14:56:42;;S1;temperature;;degC;15 s;CRITIQUE;SILENCE;Noeud S1 silencieux depuis 17 s - panne probable
+2026-08-11T14:56:44;59.3082;S5;redox;69.467;mV;80.0;ALERTE;SEUIL;Potentiel redox 69.467 mV < (seuil 80.0)
+2026-08-11T14:56:44;59.3082;S5;redox;69.467;mV;80.0;ALERTE;SEUIL;Potentiel redox 69.467 mV < (seuil 80.0)
+2026-08-11T14:56:46;60.5097;S1;temperature;31.906;degC;;INFO;RETOUR;Reprise des emissions du noeud S1
+2026-08-11T14:56:46;60.5097;S1;temperature;31.906;degC;30.0;ALERTE;SEUIL;Temperature 31.906 degC > (seuil 30.0)
+2026-08-11T14:56:46;60.5097;S1;temperature;31.906;degC;30.0;ALERTE;SEUIL;Temperature 31.906 degC > (seuil 30.0)
+2026-08-11T14:56:48;61.3082;S5;redox;69.905;mV;80.0;ALERTE;SEUIL;Potentiel redox 69.905 mV < (seuil 80.0)
+2026-08-11T14:56:48;61.3082;S5;redox;69.905;mV;80.0;ALERTE;SEUIL;Potentiel redox 69.905 mV < (seuil 80.0)
+2026-08-11T14:56:50;62.5097;S1;temperature;32.036;degC;30.0;ALERTE;SEUIL;Temperature 32.036 degC > (seuil 30.0)
+2026-08-11T14:56:50;62.5097;S1;temperature;32.036;degC;30.0;ALERTE;SEUIL;Temperature 32.036 degC > (seuil 30.0)
+2026-08-11T14:56:51;63.3439;S2;ph;8.651;-;;INFO;RETOUR;Reprise des emissions du noeud S2
+2026-08-11T14:56:53;64.261;S5;redox;74.07;mV;80.0;ALERTE;SEUIL;Potentiel redox 74.07 mV < (seuil 80.0)
+2026-08-11T14:56:53;64.261;S5;redox;74.07;mV;80.0;ALERTE;SEUIL;Potentiel redox 74.07 mV < (seuil 80.0)
+2026-08-11T14:56:56;66.261;S5;redox;67.548;mV;80.0;ALERTE;SEUIL;Potentiel redox 67.548 mV < (seuil 80.0)
+2026-08-11T14:56:56;66.261;S5;redox;67.548;mV;80.0;ALERTE;SEUIL;Potentiel redox 67.548 mV < (seuil 80.0)
+2026-08-11T14:57:01;69.4992;S5;redox;76.046;mV;80.0;ALERTE;SEUIL;Potentiel redox 76.046 mV < (seuil 80.0)
+2026-08-11T14:57:01;69.4992;S5;redox;76.046;mV;80.0;ALERTE;SEUIL;Potentiel redox 76.046 mV < (seuil 80.0)
+2026-08-11T14:57:06;;S3;conductivite;;mS/cm;15 s;CRITIQUE;SILENCE;Noeud S3 silencieux depuis 16 s - panne probable
+2026-08-11T14:57:06;;S1;temperature;;degC;15 s;CRITIQUE;SILENCE;Noeud S1 silencieux depuis 17 s - panne probable
+2026-08-11T14:57:08;73.2787;S3;conductivite;8.817;mS/cm;;INFO;RETOUR;Reprise des emissions du noeud S3
+2026-08-11T14:57:09;73.6933;S5;redox;71.304;mV;80.0;ALERTE;SEUIL;Potentiel redox 71.304 mV < (seuil 80.0)
+2026-08-11T14:57:09;73.6933;S5;redox;71.304;mV;80.0;ALERTE;SEUIL;Potentiel redox 71.304 mV < (seuil 80.0)
+2026-08-11T14:57:12;75.6933;S5;redox;69.681;mV;80.0;ALERTE;SEUIL;Potentiel redox 69.681 mV < (seuil 80.0)
+2026-08-11T14:57:12;75.6933;S5;redox;69.681;mV;80.0;ALERTE;SEUIL;Potentiel redox 69.681 mV < (seuil 80.0)
+2026-08-11T14:57:14;76.5097;S1;temperature;31.958;degC;;INFO;RETOUR;Reprise des emissions du noeud S1
+2026-08-11T14:57:14;76.5097;S1;temperature;31.958;degC;30.0;ALERTE;SEUIL;Temperature 31.958 degC > (seuil 30.0)
+2026-08-11T14:57:14;76.5097;S1;temperature;31.958;degC;30.0;ALERTE;SEUIL;Temperature 31.958 degC > (seuil 30.0)
+2026-08-11T14:57:16;77.6933;S5;redox;68.945;mV;80.0;ALERTE;SEUIL;Potentiel redox 68.945 mV < (seuil 80.0)
+2026-08-11T14:57:16;77.6933;S5;redox;68.945;mV;80.0;ALERTE;SEUIL;Potentiel redox 68.945 mV < (seuil 80.0)
+2026-08-11T14:57:20;79.6933;S5;redox;69.545;mV;80.0;ALERTE;SEUIL;Potentiel redox 69.545 mV < (seuil 80.0)
+2026-08-11T14:57:20;79.6933;S5;redox;69.545;mV;80.0;ALERTE;SEUIL;Potentiel redox 69.545 mV < (seuil 80.0)
+2026-08-11T14:57:21;80.8311;S1;temperature;31.698;degC;30.0;ALERTE;SEUIL;Temperature 31.698 degC > (seuil 30.0)
+2026-08-11T14:57:21;80.8311;S1;temperature;31.698;degC;30.0;ALERTE;SEUIL;Temperature 31.698 degC > (seuil 30.0)
+2026-08-11T14:57:28;84.8311;S1;temperature;31.372;degC;30.0;ALERTE;SEUIL;Temperature 31.372 degC > (seuil 30.0)
+2026-08-11T14:57:28;84.8311;S1;temperature;31.372;degC;30.0;ALERTE;SEUIL;Temperature 31.372 degC > (seuil 30.0)
+2026-08-11T14:57:32;87.7414;S1;temperature;31.709;degC;30.0;ALERTE;SEUIL;Temperature 31.709 degC > (seuil 30.0)
+2026-08-11T14:57:32;87.7414;S1;temperature;31.709;degC;30.0;ALERTE;SEUIL;Temperature 31.709 degC > (seuil 30.0)
+2026-08-11T14:57:35;89.7414;S1;temperature;31.693;degC;30.0;ALERTE;SEUIL;Temperature 31.693 degC > (seuil 30.0)
+2026-08-11T14:57:35;89.7414;S1;temperature;31.693;degC;30.0;ALERTE;SEUIL;Temperature 31.693 degC > (seuil 30.0)
+2026-08-11T14:57:36;;S5;redox;;mV;15 s;CRITIQUE;SILENCE;Noeud S5 silencieux depuis 17 s - panne probable
+2026-08-11T14:57:38;91.7414;S1;temperature;31.452;degC;30.0;ALERTE;SEUIL;Temperature 31.452 degC > (seuil 30.0)
+2026-08-11T14:57:38;91.7414;S1;temperature;31.452;degC;30.0;ALERTE;SEUIL;Temperature 31.452 degC > (seuil 30.0)
+2026-08-11T14:57:43;94.3296;S5;redox;65.638;mV;;INFO;RETOUR;Reprise des emissions du noeud S5
+2026-08-11T14:57:43;94.3296;S5;redox;65.638;mV;80.0;ALERTE;SEUIL;Potentiel redox 65.638 mV < (seuil 80.0)
+2026-08-11T14:57:43;94.3296;S5;redox;65.638;mV;80.0;ALERTE;SEUIL;Potentiel redox 65.638 mV < (seuil 80.0)
+2026-08-11T14:57:46;95.7414;S1;temperature;31.321;degC;30.0;ALERTE;SEUIL;Temperature 31.321 degC > (seuil 30.0)
+2026-08-11T14:57:46;95.7414;S1;temperature;31.321;degC;30.0;ALERTE;SEUIL;Temperature 31.321 degC > (seuil 30.0)
+2026-08-11T14:57:47;96.3296;S5;redox;70.266;mV;80.0;ALERTE;SEUIL;Potentiel redox 70.266 mV < (seuil 80.0)
+2026-08-11T14:57:47;96.3296;S5;redox;70.266;mV;80.0;ALERTE;SEUIL;Potentiel redox 70.266 mV < (seuil 80.0)
+2026-08-11T14:57:48;97.1054;S4;oxygene_dissous;2.917;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.917 mg/L < (seuil 3.0)
+2026-08-11T14:57:48;97.1054;S4;oxygene_dissous;2.917;mg/L;3.0;CRITIQUE;SEUIL;Oxygene dissous 2.917 mg/L < (seuil 3.0)
+2026-08-11T14:57:49;97.7414;S1;temperature;31.413;degC;30.0;ALERTE;SEUIL;Temperature 31.413 degC > (seuil 30.0)
+2026-08-11T14:57:49;97.7414;S1;temperature;31.413;degC;30.0;ALERTE;SEUIL;Temperature 31.413 degC > (seuil 30.0)
+2026-08-11T14:57:50;98.3296;S5;redox;72.221;mV;80.0;ALERTE;SEUIL;Potentiel redox 72.221 mV < (seuil 80.0)
+2026-08-11T14:57:50;98.3296;S5;redox;72.221;mV;80.0;ALERTE;SEUIL;Potentiel redox 72.221 mV < (seuil 80.0)
+2026-08-11T14:57:53;100.2108;S1;temperature;31.169;degC;30.0;ALERTE;SEUIL;Temperature 31.169 degC > (seuil 30.0)
+2026-08-11T14:57:53;100.2108;S1;temperature;31.169;degC;30.0;ALERTE;SEUIL;Temperature 31.169 degC > (seuil 30.0)
+2026-08-11T14:57:54;101.2313;S5;redox;69.715;mV;80.0;ALERTE;SEUIL;Potentiel redox 69.715 mV < (seuil 80.0)
+2026-08-11T14:57:54;101.2313;S5;redox;69.715;mV;80.0;ALERTE;SEUIL;Potentiel redox 69.715 mV < (seuil 80.0)
+2026-08-11T14:57:57;;S2;ph;;-;15 s;CRITIQUE;SILENCE;Noeud S2 silencieux depuis 17 s - panne probable
+2026-08-11T14:58:09;;S4;oxygene_dissous;;mg/L;15 s;CRITIQUE;SILENCE;Noeud S4 silencieux depuis 16 s - panne probable
+2026-08-11T14:58:09;;S1;temperature;;degC;15 s;CRITIQUE;SILENCE;Noeud S1 silencieux depuis 17 s - panne probable
+2026-08-11T14:58:09;;S5;redox;;mV;15 s;CRITIQUE;SILENCE;Noeud S5 silencieux depuis 15 s - panne probable
+2026-08-11T14:58:12;;S3;conductivite;;mS/cm;15 s;CRITIQUE;SILENCE;Noeud S3 silencieux depuis 17 s - panne probable

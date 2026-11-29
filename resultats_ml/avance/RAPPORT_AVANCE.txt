@@ -1,0 +1,223 @@
+
+==============================================================================
+ ECO-SENTINELLE - ETUDE AVANCEE DU DETECTEUR DE PANNES
+==============================================================================
+ Protocole K1 : 4 conditions x 6 capteurs x 5 pannes x 10 repetitions
+ Seuil de CHAQUE methode : quantile 99.5 % sur K1 normal jamais vu (calibration)
+ Donnees lues depuis le cache (resultats_ml\avance\cache_donnees.pkl)
+ Entrainement : 462147 lignes (48067 en panne) ; calibration K1 normale : 28158 lignes
+
+==============================================================================
+ A. OPTIMISATION DES HYPERPARAMETRES DU RANDOM FOREST
+==============================================================================
+ RandomizedSearchCV, 15 combinaisons, validation croisee GroupKFold (3 plis) :
+ les groupes (sondes Ponds, sites Leigh, Agua Hedionda, reference K1) ne sont
+ jamais coupes entre entrainement et validation -> pas de fuite de donnees.
+ Critere : precision moyenne (average precision, adaptee aux classes rares).
+ Duree : 917 s
+ 5 meilleures combinaisons (AP moyenne +- ecart-type entre plis) :
+   n_estimators=100, max_depth=8, min_samples_leaf=20, max_features=sqrt, max_samples=0.2  ->  AP 0.267 +- 0.025
+   n_estimators=100, max_depth=18, min_samples_leaf=20, max_features=sqrt, max_samples=0.3  ->  AP 0.260 +- 0.022
+   n_estimators=100, max_depth=14, min_samples_leaf=20, max_features=sqrt, max_samples=0.3  ->  AP 0.258 +- 0.024
+   n_estimators=300, max_depth=10, min_samples_leaf=20, max_features=0.5, max_samples=0.3  ->  AP 0.250 +- 0.029
+   n_estimators=300, max_depth=None, min_samples_leaf=20, max_features=None, max_samples=0.3  ->  AP 0.250 +- 0.024
+ Parametres retenus : {'n_estimators': 100, 'min_samples_leaf': 20, 'max_samples': 0.2, 'max_features': 'sqrt', 'max_depth': 8}
+
+==============================================================================
+ B. COMPARAISON D'ALGORITHMES (meme donnees, meme seuil, meme protocole)
+==============================================================================
+   RF               entraine en   23 s  seuil 0.592
+   RF_optimise      entraine en    9 s  seuil 0.646
+   GradientBoosting entraine en    8 s  seuil 0.733
+   ExtraTrees       entraine en    9 s  seuil 0.559
+   IsolationForest  entraine en    3 s  (414080 lignes normales)
+   OneClassSVM      entraine en    1 s  (20000 lignes normales)
+   LOF              entraine en    9 s  (20000 lignes normales)
+   LSTM_AE          entraine en    6 s  (fenetres de 12 h, K1 normal seulement)
+
+ Evaluation sur le protocole K1 (10 repetitions)...
+
+ Taux de detection (%) par type de panne :
+panne             derive  biais   pic  bruit  blocage  MOYENNE
+methode                                                       
+RF                  65.0   70.0  72.0   46.0    100.0     71.0
+RF_optimise         48.0   68.0   8.0   21.0    100.0     49.0
+GradientBoosting    80.0   82.0  90.0   60.0    100.0     82.0
+ExtraTrees          62.0   54.0  75.0   24.0     20.0     47.0
+IsolationForest     66.0   64.0  99.0   70.0     26.0     65.0
+OneClassSVM         41.0   39.0  97.0   51.0     36.0     53.0
+LOF                 74.0   68.0  96.0   62.0     23.0     65.0
+LSTM_AE             92.0   95.0  95.0   54.0     18.0     71.0
+RF+IF               90.0   89.0  99.0   72.0    100.0     90.0
+RF_optimise+IF      85.0   82.0  99.0   71.0    100.0     87.0
+Regle_seuil         11.0   10.0  20.0   17.0      0.0     12.0
+Regle_tendance       0.0   12.0   0.0    0.0      0.0      2.0
+
+ Fausses alertes (% du temps, sans panne) par condition :
+condition         ete_normal  canicule  pluie  hiver
+methode                                             
+RF                      0.00      0.00   1.99   0.26
+RF_optimise             0.00      0.00   0.35   0.00
+GradientBoosting        0.00      0.00   0.95   0.17
+ExtraTrees              0.00      0.00   0.00   0.00
+IsolationForest         0.00      0.17   0.52   0.00
+OneClassSVM             0.00      0.00   0.17   0.00
+LOF                     0.00      0.00   1.30   0.00
+LSTM_AE                 0.26     41.80   0.00   0.00
+RF+IF                   0.00      0.17   2.50   0.26
+RF_optimise+IF          0.00      0.17   0.86   0.00
+Regle_seuil            19.17     34.54   0.00   0.00
+Regle_tendance          0.00      0.00   0.00   0.00
+
+ Synthese :
+                               famille  detection_moy_pct  FA_canicule_pct  FA_max_pct  bon_capteur_pct  delai_median_h
+RF                           supervise               70.8              0.0         2.0             96.1            10.0
+RF_optimise                  supervise               48.8              0.0         0.3             99.0             6.5
+GradientBoosting             supervise               82.4              0.0         0.9             98.4            10.0
+ExtraTrees                   supervise               46.9              0.0         0.0             99.1            10.0
+IsolationForest          non supervise               65.1              0.2         0.5             99.0            10.0
+OneClassSVM              non supervise               52.7              0.0         0.2             99.1            10.0
+LOF                      non supervise               64.6              0.0         1.3             96.6            10.0
+LSTM_AE           deep (non supervise)               70.9             41.8        41.8             78.3            18.0
+RF+IF                              NaN               90.2              0.2         2.5             96.2             9.5
+RF_optimise+IF                     NaN               87.3              0.2         0.9             98.0             9.0
+Regle_seuil                        NaN               11.8             34.5        34.5              NaN            10.0
+Regle_tendance                     NaN                2.4              0.0         0.0              NaN             4.5
+
+==============================================================================
+ C. INTERVALLES DE CONFIANCE (bootstrap 95 %) ET TEST DE McNEMAR
+==============================================================================
+ Chaque taux est donne avec son intervalle de confiance a 95 % (240 cas par panne).
+   derive   RF_optimise+IF 85 % [80-90]   RF+IF 90 % [86-94]   Regle_seuil 11 % [8-15]   Regle_tendance 0 % [0-0]
+   biais    RF_optimise+IF 82 % [77-87]   RF+IF 89 % [85-93]   Regle_seuil 10 % [6-14]   Regle_tendance 12 % [8-16]
+   pic      RF_optimise+IF 99 % [98-100]   RF+IF 99 % [98-100]   Regle_seuil 20 % [15-25]   Regle_tendance 0 % [0-0]
+   bruit    RF_optimise+IF 71 % [65-77]   RF+IF 72 % [67-78]   Regle_seuil 17 % [12-22]   Regle_tendance 0 % [0-0]
+   blocage  RF_optimise+IF 100 % [100-100]   RF+IF 100 % [100-100]   Regle_seuil 0 % [0-1]   Regle_tendance 0 % [0-0]
+
+ McNemar (memes cas) : RF_optimise+IF contre Regle_seuil
+   derive   ML seul 179 cas, regle seule   2 cas  ->  p = 1.1e-50 (difference significative)
+   biais    ML seul 174 cas, regle seule   2 cas  ->  p = 3.3e-49 (difference significative)
+   pic      ML seul 189 cas, regle seule   0 cas  ->  p = 2.5e-57 (difference significative)
+   bruit    ML seul 139 cas, regle seule  10 cas  ->  p = 3.3e-30 (difference significative)
+   blocage  ML seul 239 cas, regle seule   0 cas  ->  p = 2.3e-72 (difference significative)
+
+==============================================================================
+ D. ETUDE D'ABLATION : apport de chaque groupe de caracteristiques
+==============================================================================
+   RF[6 univariees] entraine en   17 s  seuil 0.683
+   RF[+ isolement (9)] entraine en   22 s  seuil 0.589
+   RF[+ coherence (10)] entraine en   22 s  seuil 0.680
+   RF[13 completes] entraine en   23 s  seuil 0.592
+ Detection (%) :
+methode  RF[6 univariees]  RF[+ isolement (9)]  RF[+ coherence (10)]  RF[13 completes]
+panne                                                                                 
+derive               61.0                 65.0                  56.0              68.0
+biais                33.0                 38.0                  51.0              61.0
+pic                  50.0                 82.0                  28.0              60.0
+bruit                39.0                 61.0                  18.0              47.0
+blocage             100.0                100.0                 100.0             100.0
+MOYENNE              57.0                 69.0                  51.0              67.0
+ Fausses alertes (% du temps) :
+methode     RF[6 univariees]  RF[+ isolement (9)]  RF[+ coherence (10)]  RF[13 completes]
+condition                                                                                
+ete_normal              0.00                 0.00                  0.00              0.00
+canicule                1.04                 1.47                  0.00              0.00
+pluie                   2.42                 2.42                  1.81              1.99
+hiver                   0.60                 0.09                  0.35              0.26
+  Lecture : si la colonne '+ coherence' baisse les fausses alertes en canicule
+  et en pluie, ce sont les relations ENTRE capteurs qui separent une panne
+  d'un vrai evenement de la lagune.
+
+==============================================================================
+ E. SENSIBILITE : detection selon l'amplitude de la panne
+==============================================================================
+ Amplitude en multiple de l'amplitude de reference de Ghinea et al. (1 = protocole)
+methode           ML (RF+IF)  Regle_seuil
+panne  amplitude                         
+biais  0.25             19.0          3.0
+       0.50             42.0          3.0
+       0.75             58.0          6.0
+       1.00             85.0          6.0
+       1.50             99.0         11.0
+       2.00            100.0         18.0
+       3.00            100.0         28.0
+bruit  0.25             21.0          7.0
+       0.50             44.0         11.0
+       0.75             60.0         12.0
+       1.00             75.0         24.0
+       1.50             90.0         25.0
+       2.00             96.0         26.0
+       3.00             99.0         32.0
+derive 0.25             17.0          3.0
+       0.50             32.0          3.0
+       0.75             61.0          4.0
+       1.00             85.0          7.0
+       1.50             96.0         12.0
+       2.00             97.0         19.0
+       3.00            100.0         38.0
+pic    0.25             56.0         10.0
+       0.50             89.0         19.0
+       0.75             99.0         19.0
+       1.00            100.0         19.0
+       1.50            100.0         19.0
+       2.00            100.0         19.0
+       3.00            100.0         19.0
+  Lecture : amplitude a partir de laquelle la detection depasse 80 %% = limite
+  pratique du detecteur (ex. bruit trop faible = indiscernable du bruit naturel).
+
+==============================================================================
+ F. EXPLICABILITE : quelles caracteristiques font sonner le modele ?
+==============================================================================
+ Importance par permutation (baisse de la precision moyenne si la
+ caracteristique est melangee), sur les cas K1 (60000 lignes, 5 s) :
+   variab_rel     0.033  ######
+   croise_med     0.017  ###
+   croise_best    0.015  ###
+   croise_moy_W   0.015  ##
+   bruit_rel      0.006  #
+   croise_moy_L   0.005  #
+   pente_long     0.000  
+   iso_ecart      0.000  
+   iso_residu     0.000  
+   residu         0.000  
+   saut           0.000  
+   ecart_long     -0.000  
+   iso_pente      -0.001  
+
+ SHAP : part de chaque caracteristique dans la decision 'panne', par type
+ (400 alertes expliquees, 1 s) :
+panne         biais  blocage  bruit  derive   pic
+saut            1.0      1.0    1.0     1.0   3.0
+residu          1.0      1.0    1.0     1.0   2.0
+bruit_rel       3.0     37.0    6.0     3.0  12.0
+variab_rel      6.0     45.0    4.0     5.0   4.0
+ecart_long      3.0      0.0    2.0     4.0   2.0
+pente_long      8.0      1.0    6.0     8.0   5.0
+iso_residu      1.0      0.0    1.0     1.0   6.0
+iso_ecart       7.0      1.0    4.0     6.0   3.0
+iso_pente      10.0      1.0    5.0     9.0   3.0
+croise_best    19.0      4.0   20.0    20.0  28.0
+croise_med     18.0      3.0   14.0    15.0  22.0
+croise_moy_W   17.0      4.0   23.0    20.0   8.0
+croise_moy_L    7.0      2.0   12.0     7.0   4.0
+
+==============================================================================
+ G. COUT EMBARQUE : peut-on l'executer sur une passerelle (Fog) ?
+==============================================================================
+ Calcul des 13 caracteristiques sur l'historique (673 cycles, 6 capteurs) : 99 ms, 1.9 Mo
+ Memoire totale du programme (RSS, tous modeles charges) : 1686 Mo
+         methode  taille_Mo  RAM_modele_Mo  RAM_decision_Mo  decision_ms_par_cycle
+              RF      32.69          33.51             0.38                  42.74
+     RF_optimise       2.16           2.73             0.33                  40.24
+GradientBoosting       1.11           2.07             0.00                  10.50
+      ExtraTrees       6.01           6.89             0.33                  52.41
+ IsolationForest       4.97           6.21             0.16                  34.77
+     OneClassSVM       0.03           0.06             0.01                   0.78
+             LOF       6.49           6.61             0.17                   2.43
+         LSTM_AE       0.06           0.18             0.06                   2.08
+  RAM_modele = memoire du modele charge ; RAM_decision = pic pendant une decision.
+  Lecture : un cycle dure 30 min. Une decision en quelques dizaines de ms
+  est compatible avec une passerelle de type Raspberry Pi (ordre de grandeur,
+  mesure faite sur ce PC).
+
+ Duree totale : 49 min

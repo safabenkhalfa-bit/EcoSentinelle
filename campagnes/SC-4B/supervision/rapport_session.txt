@@ -1,0 +1,44 @@
+==============================================================================
+ ECO-SENTINELLE - RAPPORT DE SESSION DE SUPERVISION
+ Station K1, lagune de Korba
+==============================================================================
+
+ Debut de session   : 2026-08-10 21:14:18
+ Duree              : 1456 s
+ Messages recus     : 104
+ Alertes levees     : 105
+
+------------------------------------------------------------------------------
+ ETAT FINAL DES NOEUDS
+------------------------------------------------------------------------------
+NOEUD  PARAMETRE              DERNIERE   BATTERIE   MESSAGES
+------------------------------------------------------------------------------
+S1     Temperature         30.966 degC      81.8%         52
+------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------
+ REPARTITION DES ALERTES PAR TYPE
+------------------------------------------------------------------------------
+   SEUIL         104  (99.0 %)
+   SILENCE         1  (1.0 %)
+
+------------------------------------------------------------------------------
+ DIX DERNIERES ALERTES
+------------------------------------------------------------------------------
+   21:17:30  ALERTE    S1   Temperature 30.609 degC > (seuil 30.0)
+   21:17:34  ALERTE    S1   Temperature 30.697 degC > (seuil 30.0)
+   21:17:34  ALERTE    S1   Temperature 30.697 degC > (seuil 30.0)
+   21:17:37  ALERTE    S1   Temperature 30.727 degC > (seuil 30.0)
+   21:17:37  ALERTE    S1   Temperature 30.727 degC > (seuil 30.0)
+   21:17:41  ALERTE    S1   Temperature 31.065 degC > (seuil 30.0)
+   21:17:41  ALERTE    S1   Temperature 31.065 degC > (seuil 30.0)
+   21:17:45  ALERTE    S1   Temperature 30.966 degC > (seuil 30.0)
+   21:17:45  ALERTE    S1   Temperature 30.966 degC > (seuil 30.0)
+   21:18:01  CRITIQUE  S1   Noeud S1 silencieux depuis 16 s - panne prob
+------------------------------------------------------------------------------
+
+ Journaux detailles :
+   supervision\journal_temps_reel.csv
+   supervision\alertes_temps_reel.csv
+
+==============================================================================

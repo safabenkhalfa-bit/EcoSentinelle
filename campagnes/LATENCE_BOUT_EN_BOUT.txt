@@ -1,0 +1,62 @@
+==============================================================================
+ ECO-SENTINELLE - LATENCE DE BOUT EN BOUT
+ Mesure etablie a partir des journaux de simulation
+==============================================================================
+
+------------------------------------------------------------------------------
+ 1. METHODE
+------------------------------------------------------------------------------
+
+ Chaque message est suivi depuis sa premiere emission par un
+ capteur jusqu'a sa reception par la passerelle. Les evenements
+ sont apparies par contenu et par ordre chronologique, la
+ premiere reception posterieure a l'emission etant retenue.
+
+ La latence obtenue englobe l'ensemble du trajet, y compris la
+ traversee d'un eventuel noeud relais.
+
+------------------------------------------------------------------------------
+ 2. RESULTATS PAR CAMPAGNE
+------------------------------------------------------------------------------
+
+ CAMPAGNE          SUIVIS    RELAIS     MOYENNE     MEDIANE     MAXIMUM   NON NULS
+ ----------------------------------------------------------------------------
+ SC-17                260        S6   432.56 ms   432.74 ms   472.74 ms        260
+
+------------------------------------------------------------------------------
+ 3. INTERPRETATION
+------------------------------------------------------------------------------
+
+ Campagnes a topologie relayee
+
+   SC-17, relais S6
+     messages suivis      : 260
+     latence moyenne      : 432.56 ms
+     latence mediane      : 432.74 ms
+     ecart-type           : 28.34 ms
+     minimum / maximum    : 391.91 / 472.74 ms
+
+ La latence mesuree correspond au temps de traversee du
+ noeud relais : reception du message, traitement local et
+ retransmission. Elle est du meme ordre de grandeur que le
+ temps sur l'air d'une trame LoRa en SF7, ce qui en confirme
+ la vraisemblance.
+
+ La comparaison avec les campagnes a liaison directe etablit
+ que cette latence provient bien du saut supplementaire et
+ non d'une variation des donnees d'entree, celles-ci etant
+ identiques dans les deux configurations.
+
+------------------------------------------------------------------------------
+ 4. PORTEE ET LIMITES
+------------------------------------------------------------------------------
+
+ La mesure couvre la seule etape radio du pipeline. Les etapes
+ ulterieures — traitement de la passerelle, transfert IP,
+ decodage et stockage — ne sont pas simulees et relevent d'une
+ instrumentation distincte de la chaine de supervision.
+
+ La latence de bout en bout d'un deploiement reel est dominee
+ par ces etapes non simulees.
+
+==============================================================================

@@ -1,0 +1,46 @@
+{
+  "_description": "Parametres propres a la station K1 (lagune de Korba). Lu par site_config.charger_site('K1'). Les cles commencant par '_' sont des commentaires. Ne pas modifier : ce fichier reproduit exactement les valeurs historiquement ecrites dans les scripts.",
+
+  "nom": "K1",
+  "lagune": "Lagune de Korba",
+  "description": "Station K1, lagune de Korba (Tunisie)",
+  "latitude": 36.642059,
+  "longitude": 10.909187,
+  "carte": {
+    "centre": [36.62, 10.90],
+    "zoom": 12
+  },
+
+  "fichier_config_generateur": "config_K1_v3.json",
+  "dossier_series": "series_config_K1_v3",
+  "fichier_evenements_pluie": "series_v3/evenements_pluie_K1.json",
+  "fichier_anomalies_air": "series_v3/anomalies_air_K1.json",
+  "fichier_air_brut": "series_v3/air_brut_K1.json",
+
+  "seuil_pluie_mm": 10.0,
+  "duree_masque_pluie_j": 9,
+
+  "validation": {
+    "source": "Rahmouni et al., 2016",
+    "salinite_g_L": {"valeur": 4.06, "nature": "mesure ponctuelle K1"},
+    "temperature_degC": {"plage": [21.0, 32.0], "nature": "plage K1"},
+    "ph": {"plage": [8.0, 8.5], "nature": "plage K1 estimee"}
+  },
+
+  "prefixe_mqtt": "ecosentinelle/k1-640508",
+
+  "journees_scenarios": {
+    "ete_normal": "2026-06-23",
+    "canicule": "2026-07-20",
+    "pluie": "2026-10-17",
+    "hiver": "2026-01-25"
+  },
+
+  "sorties": {
+    "scenarios": "scenarios",
+    "supervision": "supervision_ml",
+    "validation": "resultats_ml/validation_generateur",
+    "dashboard": "dashboard_cloud/index.html",
+    "calibration": "resultats_ml/sites/K1"
+  }
+}

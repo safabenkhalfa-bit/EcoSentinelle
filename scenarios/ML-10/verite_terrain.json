@@ -1,0 +1,14 @@
+{
+  "campagne": "ML-10",
+  "condition": "ete_normal",
+  "debut_journee": "2026-06-23 00:00:00",
+  "capteur": "S5",
+  "colonne": "S5_redox",
+  "panne": "blocage",
+  "cycle_debut_panne": 12,
+  "t_sim_debut_panne_s": 24.0,
+  "nb_cycles": 96,
+  "pas_reel_min": 30,
+  "delai_ms": 2000,
+  "topologie": "directe"
+}

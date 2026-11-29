@@ -1,0 +1,64 @@
+# =============================================================================
+#  ECO-SENTINELLE - SUPERVISION INFLUXDB + GRAFANA (station K1, lagune de Korba)
+# -----------------------------------------------------------------------------
+#  Demarrage : demarrer_grafana.bat  (ou : docker compose up -d, dans ce dossier)
+#  Arret     : arreter_grafana.bat   (docker compose down : les donnees restent)
+#  Identifiants : fichier .env de ce dossier (jamais dans ce fichier).
+#  Donnees    : ./donnees (InfluxDB et Grafana), conservees entre les demarrages.
+#  Ports limites a cette machine (127.0.0.1) : 8086 InfluxDB, 3000 Grafana.
+# =============================================================================
+name: ecosentinelle
+
+services:
+  influxdb:
+    image: influxdb:2.8.0
+    container_name: ecosentinelle-influxdb
+    ports:
+      - "127.0.0.1:8086:8086"
+    environment:
+      # initialisation automatique au PREMIER demarrage seulement
+      DOCKER_INFLUXDB_INIT_MODE: setup
+      DOCKER_INFLUXDB_INIT_USERNAME: ${INFLUX_USER}
+      DOCKER_INFLUXDB_INIT_PASSWORD: ${INFLUX_PASSWORD}
+      DOCKER_INFLUXDB_INIT_ORG: ${INFLUX_ORG}
+      DOCKER_INFLUXDB_INIT_BUCKET: ${INFLUX_BUCKET}
+      DOCKER_INFLUXDB_INIT_ADMIN_TOKEN: ${INFLUX_TOKEN}
+      INFLUXD_REPORTING_DISABLED: "true"
+    volumes:
+      - ./donnees/influxdb:/var/lib/influxdb2
+      - ./donnees/influxdb-config:/etc/influxdb2
+    healthcheck:
+      test: ["CMD", "influx", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+
+  grafana:
+    image: grafana/grafana:13.3.1
+    container_name: ecosentinelle-grafana
+    depends_on:
+      influxdb:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_ADMIN_USER}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD}
+      # consultation sans mot de passe (lecture seule), pour la presentation
+      GF_AUTH_ANONYMOUS_ENABLED: "true"
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_USERS_DEFAULT_LANGUAGE: fr-FR
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /etc/grafana/dashboards/ecosentinelle_k1.json
+      # fonctionnement hors ligne : pas d'appel vers Internet
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+      GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES: "false"
+      GF_NEWS_NEWS_FEED_ENABLED: "false"
+      # lus par le fichier de provisioning de la source de donnees
+      INFLUX_ORG: ${INFLUX_ORG}
+      INFLUX_BUCKET: ${INFLUX_BUCKET}
+      INFLUX_TOKEN: ${INFLUX_TOKEN}
+    volumes:
+      - ./donnees/grafana:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./grafana/dashboards:/etc/grafana/dashboards:ro

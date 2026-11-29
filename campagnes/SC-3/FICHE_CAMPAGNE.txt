@@ -1,0 +1,98 @@
+==============================================================================
+ FICHE DE CAMPAGNE - SC-3
+ Eco-Sentinelle, station K1, lagune de Korba
+==============================================================================
+
+ Scenario      : Indisponibilite temporaire de S2 (pH)
+ Archive le    : 2026-08-10 13:01:22
+ Note          : indisponibilite S2 de t=34 a t=58 s
+
+------------------------------------------------------------------------------
+ SENSCRIPTS ATTACHES AUX NOEUDS
+------------------------------------------------------------------------------
+   GW_passerelle.csc
+   S1_temperature.csc
+   S2_ph.csc
+   S3_conductivite.csc
+   S4_oxygene.csc
+   S5_potentiel.csc
+   S5_redox.csc
+
+------------------------------------------------------------------------------
+ VOLUMETRIE
+------------------------------------------------------------------------------
+   Journal de simulation : 6699 lignes
+   Mesures supervisees   : 378
+   Alertes journalisees  : 269
+
+------------------------------------------------------------------------------
+ A REMPLIR APRES LECTURE DU RAPPORT DE METRIQUES
+------------------------------------------------------------------------------
+   Instant reel de la panne (t_panne)  : ......... s
+   Instant de la premiere alerte       : ......... s
+   Delai de detection                  : ......... s
+   Interpretation de l'ecart avec SC-0 :
+     ....................................................
+     ....................................................
+
+   Instant reel de la panne (t_panne)  : 34 s
+   Instant de la premiere alerte       : 50 s (SILENCE, 32 s + 18 s)
+   Instant de la reprise               : 58 s
+   Delai de detection                  : 16 s
+
+   METRIQUES OBSERVEES
+     Duree analysee       : 102.39 s
+     Messages S2          : 40  (contre 52 en SC-0, soit 12 cycles perdus)
+     Messages S1,S3,S4,S5 : 52  (identiques a SC-0)
+     Energie S2           : 2.114 J  -  autonomie 257.7 h
+     Energie des autres   : 2.208 a 2.216 J  -  autonomie 245.9 a 246.7 h
+     PDR                  : 100.00 %
+     Alertes SILENCE      : 1 sur S2 (hors alertes de fin de campagne)
+     Message INFO         : "Reprise des emissions du noeud S2"
+
+   INTERPRETATION
+     1. Cycle de detection complet
+        SC-3 est la seule campagne du lot ou le systeme constate
+        successivement la perte et le retablissement d'un noeud.
+        L'alerte SILENCE est levee a t = 50 s, puis le message INFO
+        de reprise a t = 58 s. Le systeme ne se contente donc pas de
+        signaler une degradation : il en signale aussi la fin, ce qui
+        est indispensable pour eviter qu'un operateur reste mobilise
+        sur une panne deja resolue.
+
+     2. Sous-estimation de la duree d'indisponibilite
+        L'interruption reelle dure 24 s, de t = 34 s a t = 58 s. Le
+        systeme ne la percoit que de t = 50 s a t = 58 s, soit 8 s.
+        La duree mesuree represente donc 33 % de la duree reelle :
+        le systeme sous-estime l'indisponibilite de 16 s, exactement
+        la valeur du seuil de tolerance au silence. Toute statistique
+        de disponibilite etablie a partir des alertes serait donc
+        optimiste, ce qui doit etre corrige en ajoutant le seuil de
+        tolerance a chaque duree mesuree.
+
+     3. Comparaison des trois delais de detection
+        SC-2 : -8 s   epuisement progressif, detection preventive
+        SC-1 : +13 s  arret brutal definitif, detection reactive
+        SC-3 : +16 s  interruption temporaire, detection reactive
+        Les deux pannes brutales presentent un delai proche du seuil
+        de 15 s, ce qui confirme que ce seuil determine entierement
+        la reactivite du systeme face a une defaillance sans signe
+        precurseur. Seule une degradation progressive, comme la
+        decharge d'une batterie, autorise une alerte anticipee.
+
+     4. Faux positif d'origine environnementale
+        Une alerte de variation de 22.8 % a ete levee sur S4, noeud
+        non concerne par la panne. Elle resulte de la variabilite
+        naturelle de l'oxygene dissous en periode estivale et non
+        d'une defaillance. Ce faux positif montre que le seuil de
+        variation de 20 % est trop sensible pour un parametre aussi
+        dynamique, et qu'il devrait etre differencie par parametre
+        plutot qu'uniforme.
+
+     5. Confirmation de la limite du PDR
+        Le PDR reste a 100.00 % pour la troisieme fois consecutive,
+        sur trois modes de defaillance differents. La metrique est
+        donc structurellement incapable de rendre compte d'une
+        defaillance d'emetteur, quelle qu'en soit la nature.
+
+==============================================================================

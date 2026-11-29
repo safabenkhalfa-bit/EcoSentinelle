@@ -1,0 +1,2766 @@
+{
+  "uid": "ecosentinelle-k1",
+  "title": "Éco-Sentinelle — Supervision K1 / K1 monitoring",
+  "description": "Campagnes CupCarbon de la station K1 (lagune de Korba) / CupCarbon campaigns of station K1 (Korba lagoon). Données exportées par exporter_influxdb.py.",
+  "tags": [
+    "eco-sentinelle",
+    "K1",
+    "korba"
+  ],
+  "timezone": "utc",
+  "editable": false,
+  "graphTooltip": 1,
+  "refresh": "",
+  "schemaVersion": 39,
+  "version": 3,
+  "time": {
+    "from": "2026-07-20T00:00:00.000Z",
+    "to": "2026-07-22T00:00:00.000Z"
+  },
+  "timepicker": {
+    "refresh_intervals": []
+  },
+  "templating": {
+    "list": [
+      {
+        "name": "campagne",
+        "label": "Campagne / Campaign",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "refresh": 1,
+        "sort": 1,
+        "current": {
+          "text": "ML-01",
+          "value": "ML-01"
+        },
+        "includeAll": false,
+        "multi": false,
+        "definition": "campagnes (code interne)",
+        "query": "import \"influxdata/influxdb/schema\" schema.tagValues(bucket: v.defaultBucket, tag: \"campagne\", predicate: (r) => r._measurement == \"resultat\", start: 2000-01-01T00:00:00Z, stop: 2100-01-01T00:00:00Z)"
+      },
+      {
+        "name": "langue",
+        "label": "Langue / Language",
+        "type": "custom",
+        "query": "FR : fr, EN : en",
+        "current": {
+          "text": "FR",
+          "value": "fr"
+        },
+        "includeAll": false,
+        "multi": false,
+        "options": [
+          {
+            "text": "FR",
+            "value": "fr",
+            "selected": true
+          },
+          {
+            "text": "EN",
+            "value": "en",
+            "selected": false
+          }
+        ]
+      },
+      {
+        "name": "nom",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "nom clair",
+        "query": "from(bucket: v.defaultBucket) |> range(start: 2000-01-01T00:00:00Z, stop: 2100-01-01T00:00:00Z) |> filter(fn: (r) => r._measurement == \"resultat\" and r.campagne == \"${campagne}\" and (r._field == \"nouveau_code\" or r._field == \"nom_${langue}\" or r._field == \"options_${langue}\")) |> last() |> pivot(rowKey: [\"_time\"], columnKey: [\"_field\"], valueColumn: \"_value\") |> map(fn: (r) => ({_value: r.nouveau_code + \" · \" + r[\"nom_${langue}\"] + (if r[\"options_${langue}\"] == \"—\" then \"\" else \" · \" + r[\"options_${langue}\"])})) |> keep(columns: [\"_value\"])"
+      },
+      {
+        "name": "famille",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "famille",
+        "query": "from(bucket: v.defaultBucket) |> range(start: 2000-01-01T00:00:00Z, stop: 2100-01-01T00:00:00Z) |> filter(fn: (r) => r._measurement == \"resultat\" and r.campagne == \"${campagne}\" and r._field == \"famille_${langue}\") |> last() |> keep(columns: [\"_value\"])"
+      },
+      {
+        "name": "t_titre",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "titre_page",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Éco-Sentinelle — K1 station monitoring\" else \"Éco-Sentinelle — Supervision de la station K1\"}])"
+      },
+      {
+        "name": "t_campagnes",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_campagnes",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Archived campaigns — click a campaign name to show it (campaign + period)\" else \"Campagnes archivées — cliquer le nom d'une campagne pour l'afficher (campagne + période)\"}])"
+      },
+      {
+        "name": "t_aide",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_aide",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Click a campaign name in the table below: the campaign AND its real period (1 cycle = 30 min) are selected. The “Campaign” selector at the top uses the internal code.\" else \"Cliquer le nom d'une campagne dans le tableau ci-dessous : la campagne ET la période réelle (1 cycle = 30 min) sont sélectionnées. Le sélecteur « Campagne » en haut utilise le code interne.\"}])"
+      },
+      {
+        "name": "t_code_interne",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_code",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Internal code\" else \"Code interne\"}])"
+      },
+      {
+        "name": "t_code",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_nouveau_code",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Code\" else \"Code\"}])"
+      },
+      {
+        "name": "t_nom",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_nom",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Name\" else \"Nom\"}])"
+      },
+      {
+        "name": "t_famille",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_famille",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Family\" else \"Famille\"}])"
+      },
+      {
+        "name": "t_options",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_options",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Options\" else \"Options\"}])"
+      },
+      {
+        "name": "t_condition",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "col_condition",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Condition\" else \"Condition\"}])"
+      },
+      {
+        "name": "t_panne",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "col_panne_injectee",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Injected fault\" else \"Panne injectée\"}])"
+      },
+      {
+        "name": "t_resultat",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "col_resultat",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Result\" else \"Résultat\"}])"
+      },
+      {
+        "name": "t_delai_h",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_delai_h",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Delay (h)\" else \"Délai (h)\"}])"
+      },
+      {
+        "name": "t_capteur_designe",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "col_capteur_designe",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Identified sensor\" else \"Capteur désigné\"}])"
+      },
+      {
+        "name": "t_fausses",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "col_fausses",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"False alarms\" else \"Fausses alertes\"}])"
+      },
+      {
+        "name": "t_recues_pct",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_recues_pct",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Readings received (%)\" else \"Mesures reçues (%)\"}])"
+      },
+      {
+        "name": "t_debut",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_debut",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Start (real date)\" else \"Début (date réelle)\"}])"
+      },
+      {
+        "name": "t_delai_det",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_delai_det",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Detection delay\" else \"Délai de détection\"}])"
+      },
+      {
+        "name": "t_recues",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "fi_recues",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Readings received\" else \"Mesures reçues\"}])"
+      },
+      {
+        "name": "t_etat",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_etat",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Sensor status at the end of the campaign\" else \"État des capteurs en fin de campagne\"}])"
+      },
+      {
+        "name": "t_proba",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_proba",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Fault probability of each sensor (Random Forest) and decision threshold\" else \"Probabilité de panne de chaque capteur (Random Forest) et seuil de décision\"}])"
+      },
+      {
+        "name": "t_seuil_rf",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_seuil_rf",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"RF threshold\" else \"Seuil RF\"}])"
+      },
+      {
+        "name": "t_mesure",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_mesure",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Transmitted reading\" else \"Mesure transmise\"}])"
+      },
+      {
+        "name": "t_sans_panne",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_sans_panne",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Value without fault\" else \"Valeur sans panne\"}])"
+      },
+      {
+        "name": "t_seuil_regle",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_seuil_regle",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Rule threshold\" else \"Seuil de la règle\"}])"
+      },
+      {
+        "name": "t_alertes",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_alertes",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Campaign alarms (ML and threshold rules)\" else \"Alertes de la campagne (ML et règles de seuil)\"}])"
+      },
+      {
+        "name": "t_date",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_date",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Date and time\" else \"Date et heure\"}])"
+      },
+      {
+        "name": "t_heure_sim",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_heure_sim",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Simulated time\" else \"Heure simulée\"}])"
+      },
+      {
+        "name": "t_capteur",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "col_capteur",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Sensor\" else \"Capteur\"}])"
+      },
+      {
+        "name": "t_source",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_source",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Source\" else \"Source\"}])"
+      },
+      {
+        "name": "t_type",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "col_type_probable",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Probable type\" else \"Type probable\"}])"
+      },
+      {
+        "name": "t_cause",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_cause",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Cause (why)\" else \"Cause (pourquoi)\"}])"
+      },
+      {
+        "name": "t_ppanne",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "col_ppanne",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"P(fault)\" else \"P(panne)\"}])"
+      },
+      {
+        "name": "t_fausse",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_fausse",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"False alarm\" else \"Fausse alerte\"}])"
+      },
+      {
+        "name": "t_alerte_ml",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_alerte_ml",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"ML alarm\" else \"Alerte ML\"}])"
+      },
+      {
+        "name": "t_debut_panne",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "fi_debut",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Fault start\" else \"Début de la panne\"}])"
+      },
+      {
+        "name": "t_cap_S1",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "capteur_S1",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Temperature\" else \"Température\"}])"
+      },
+      {
+        "name": "t_cap_S2",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "capteur_S2",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"pH\" else \"pH\"}])"
+      },
+      {
+        "name": "t_cap_S3",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "capteur_S3",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Conductivity\" else \"Conductivité\"}])"
+      },
+      {
+        "name": "t_cap_S4",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "capteur_S4",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Dissolved oxygen\" else \"Oxygène dissous\"}])"
+      },
+      {
+        "name": "t_cap_S5",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "capteur_S5",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Redox\" else \"Redox\"}])"
+      },
+      {
+        "name": "t_cap_S7",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "capteur_S7",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"Water level\" else \"Niveau d'eau\"}])"
+      },
+      {
+        "name": "t_regle_S1",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_regle_S1",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"alarm if > 30 °C\" else \"alerte si > 30 °C\"}])"
+      },
+      {
+        "name": "t_regle_S2",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_regle_S2",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"alarm if > 9\" else \"alerte si > 9\"}])"
+      },
+      {
+        "name": "t_regle_S3",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_regle_S3",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"alarm if the change between two readings exceeds 20 % (no fixed line)\" else \"alerte si variation > 20 % entre deux mesures (pas de ligne fixe)\"}])"
+      },
+      {
+        "name": "t_regle_S4",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_regle_S4",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"alarm if < 3 mg/L (hypoxia)\" else \"alerte si < 3 mg/L (hypoxie)\"}])"
+      },
+      {
+        "name": "t_regle_S5",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_regle_S5",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"alarm if < 80 mV\" else \"alerte si < 80 mV\"}])"
+      },
+      {
+        "name": "t_regle_S7",
+        "type": "query",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "hide": 2,
+        "refresh": 1,
+        "definition": "gf_regle_S7",
+        "query": "import \"array\" array.from(rows: [{_value: if \"${langue}\" == \"en\" then \"alarm if > 45 cm\" else \"alerte si > 45 cm\"}])"
+      }
+    ]
+  },
+  "annotations": {
+    "list": [
+      {
+        "builtIn": 1,
+        "datasource": {
+          "type": "grafana",
+          "uid": "-- Grafana --"
+        },
+        "enable": true,
+        "hide": true,
+        "iconColor": "rgba(0, 211, 255, 1)",
+        "name": "Annotations & Alerts",
+        "type": "dashboard"
+      },
+      {
+        "name": "Alertes ML / ML alarms",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "enable": true,
+        "iconColor": "#7d3c98",
+        "target": {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "Anno",
+          "query": "from(bucket: v.defaultBucket) |> range(start: v.timeRangeStart, stop: v.timeRangeStop) |> filter(fn: (r) => r._measurement == \"alerte\" and r.campagne == \"${campagne}\" and r.source != \"REGLE\" and r._field == \"type_${langue}\") |> map(fn: (r) => ({_time: r._time, text: \"${t_alerte_ml} \" + r.capteur + \" : \" + r._value})) |> group()"
+        }
+      },
+      {
+        "name": "Début de la panne / Fault start",
+        "datasource": {
+          "type": "influxdb",
+          "uid": "influxdb-k1"
+        },
+        "enable": true,
+        "iconColor": "#c0392b",
+        "target": {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "Panne",
+          "query": "from(bucket: v.defaultBucket) |> range(start: v.timeRangeStart, stop: v.timeRangeStop) |> filter(fn: (r) => r._measurement == \"evenement\" and r.campagne == \"${campagne}\" and r._field == \"texte\") |> map(fn: (r) => ({_time: r._time, text: \"${t_debut_panne} · \" + r.capteur})) |> group()"
+        }
+      }
+    ]
+  },
+  "links": [],
+  "panels": [
+    {
+      "type": "text",
+      "title": "",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 3
+      },
+      "targets": [],
+      "options": {
+        "mode": "html",
+        "content": "<div style=\"display:flex;align-items:center;gap:14px;height:100%\"><div style=\"width:6px;align-self:stretch;background:#1f7a8c;border-radius:3px\"></div><div><div style=\"font-size:13px;opacity:.75\">${t_titre} · <b>${famille}</b></div><div style=\"font-size:22px;font-weight:600\">${nom} <span style=\"font-size:13px;font-weight:400;opacity:.6;font-family:monospace\">${campagne}</span></div><div style=\"font-size:12px;opacity:.7\">${t_aide}</div></div></div>"
+      },
+      "transparent": true
+    },
+    {
+      "type": "table",
+      "title": "${t_campagnes}",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 3,
+        "w": 24,
+        "h": 9
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: 2000-01-01T00:00:00Z, stop: 2100-01-01T00:00:00Z) |> filter(fn: (r) => r._measurement == \"resultat\") |> pivot(rowKey: [\"_time\"], columnKey: [\"_field\"], valueColumn: \"_value\") |> group() |> map(fn: (r) => ({code: r.nouveau_code, famille: r[\"famille_${langue}\"], nom: r[\"nom_${langue}\"], options: r[\"options_${langue}\"], condition: r[\"condition_${langue}\"], panne: r[\"panne_${langue}\"], resultat: r[\"statut_${langue}\"], delai_h: r.delai_h, capteur_designe: r.capteur_designe, fausses: r.fausses, recues_pct: r.recues_pct, debut: r.debut, campagne: r.campagne, debut_ms: r.debut_ms, fin_ms: r.fin_ms})) |> sort(columns: [\"code\", \"campagne\"])"
+        }
+      ],
+      "transformations": [
+        {
+          "id": "organize",
+          "options": {
+            "indexByName": {
+              "code": 0,
+              "famille": 1,
+              "nom": 2,
+              "options": 3,
+              "condition": 4,
+              "panne": 5,
+              "resultat": 6,
+              "delai_h": 7,
+              "capteur_designe": 8,
+              "fausses": 9,
+              "recues_pct": 10,
+              "debut": 11,
+              "campagne": 12,
+              "debut_ms": 13,
+              "fin_ms": 14
+            }
+          }
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto",
+            "filterable": true
+          },
+          "noValue": "—"
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "nom"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_nom}"
+              },
+              {
+                "id": "custom.width",
+                "value": 420
+              },
+              {
+                "id": "links",
+                "value": [
+                  {
+                    "title": "${__value.text}",
+                    "url": "/d/ecosentinelle-k1/?var-campagne=${__data.fields.campagne}&var-langue=${langue}&from=${__data.fields.debut_ms}&to=${__data.fields.fin_ms}"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "debut_ms"
+            },
+            "properties": [
+              {
+                "id": "custom.hidden",
+                "value": true
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "fin_ms"
+            },
+            "properties": [
+              {
+                "id": "custom.hidden",
+                "value": true
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "resultat"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_resultat}"
+              },
+              {
+                "id": "mappings",
+                "value": [
+                  {
+                    "type": "value",
+                    "options": {
+                      "Détectée": {
+                        "color": "#2e8b57",
+                        "index": 0
+                      },
+                      "Detected": {
+                        "color": "#2e8b57",
+                        "index": 1
+                      },
+                      "Non détectée": {
+                        "color": "#c0392b",
+                        "index": 2
+                      },
+                      "Not detected": {
+                        "color": "#c0392b",
+                        "index": 3
+                      },
+                      "Témoin": {
+                        "color": "#8a8a85",
+                        "index": 4
+                      },
+                      "Control": {
+                        "color": "#8a8a85",
+                        "index": 5
+                      },
+                      "sans vérité terrain": {
+                        "color": "#8a8a85",
+                        "index": 6
+                      },
+                      "no ground truth": {
+                        "color": "#8a8a85",
+                        "index": 7
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "custom.cellOptions",
+                "value": {
+                  "type": "color-text"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "fausses"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_fausses}"
+              },
+              {
+                "id": "custom.cellOptions",
+                "value": {
+                  "type": "color-text"
+                }
+              },
+              {
+                "id": "thresholds",
+                "value": {
+                  "mode": "absolute",
+                  "steps": [
+                    {
+                      "color": "#2e8b57",
+                      "value": null
+                    },
+                    {
+                      "color": "#c0392b",
+                      "value": 1
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "thresholds"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "delai_h"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_delai_h}"
+              },
+              {
+                "id": "decimals",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "recues_pct"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_recues_pct}"
+              },
+              {
+                "id": "decimals",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "code"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 80
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "famille"
+            },
+            "properties": [
+              {
+                "id": "custom.width",
+                "value": 230
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "famille"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_famille}"
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "options"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_options}"
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "condition"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_condition}"
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "panne"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_panne}"
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "capteur_designe"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_capteur_designe}"
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "debut"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_debut}"
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "campagne"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_code_interne}"
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "code"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_code}"
+              }
+            ]
+          }
+        ]
+      },
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm",
+        "footer": {
+          "show": false
+        },
+        "sortBy": [
+          {
+            "displayName": "${t_code}",
+            "desc": false
+          }
+        ]
+      }
+    },
+    {
+      "type": "stat",
+      "title": "${t_resultat}",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 12,
+        "w": 4,
+        "h": 4
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: 2000-01-01T00:00:00Z, stop: 2100-01-01T00:00:00Z) |> filter(fn: (r) => r._measurement == \"resultat\" and r.campagne == \"${campagne}\" and r._field == \"statut_${langue}\") |> keep(columns: [\"_value\"])"
+        }
+      ],
+      "description": "",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "thresholds"
+          },
+          "noValue": "—",
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "Détectée": {
+                  "color": "#2e8b57",
+                  "index": 0
+                },
+                "Detected": {
+                  "color": "#2e8b57",
+                  "index": 1
+                },
+                "Non détectée": {
+                  "color": "#c0392b",
+                  "index": 2
+                },
+                "Not detected": {
+                  "color": "#c0392b",
+                  "index": 3
+                },
+                "Témoin": {
+                  "color": "#8a8a85",
+                  "index": 4
+                },
+                "Control": {
+                  "color": "#8a8a85",
+                  "index": 5
+                },
+                "sans vérité terrain": {
+                  "color": "#8a8a85",
+                  "index": 6
+                },
+                "no ground truth": {
+                  "color": "#8a8a85",
+                  "index": 7
+                }
+              }
+            }
+          ]
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/.*/",
+          "values": false
+        },
+        "colorMode": "value",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center",
+        "wideLayout": true
+      }
+    },
+    {
+      "type": "stat",
+      "title": "${t_panne}",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 4,
+        "y": 12,
+        "w": 5,
+        "h": 4
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: 2000-01-01T00:00:00Z, stop: 2100-01-01T00:00:00Z) |> filter(fn: (r) => r._measurement == \"resultat\" and r.campagne == \"${campagne}\" and r._field == \"panne_${langue}\") |> keep(columns: [\"_value\"])"
+        }
+      ],
+      "description": "",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "text"
+          },
+          "noValue": "—",
+          "mappings": []
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/.*/",
+          "values": false
+        },
+        "colorMode": "value",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center",
+        "wideLayout": true
+      }
+    },
+    {
+      "type": "stat",
+      "title": "${t_delai_det}",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 9,
+        "y": 12,
+        "w": 3,
+        "h": 4
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: 2000-01-01T00:00:00Z, stop: 2100-01-01T00:00:00Z) |> filter(fn: (r) => r._measurement == \"resultat\" and r.campagne == \"${campagne}\" and r._field == \"delai_h\") |> keep(columns: [\"_value\"])"
+        }
+      ],
+      "description": "",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "text"
+          },
+          "noValue": "—",
+          "mappings": [],
+          "unit": "suffix: h",
+          "decimals": 1
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/.*/",
+          "values": false
+        },
+        "colorMode": "value",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center",
+        "wideLayout": true
+      }
+    },
+    {
+      "type": "stat",
+      "title": "${t_capteur_designe}",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 12,
+        "y": 12,
+        "w": 4,
+        "h": 4
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: 2000-01-01T00:00:00Z, stop: 2100-01-01T00:00:00Z) |> filter(fn: (r) => r._measurement == \"resultat\" and r.campagne == \"${campagne}\" and r._field == \"capteur_designe\") |> keep(columns: [\"_value\"])"
+        }
+      ],
+      "description": "",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "text"
+          },
+          "noValue": "—",
+          "mappings": []
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/.*/",
+          "values": false
+        },
+        "colorMode": "value",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center",
+        "wideLayout": true
+      }
+    },
+    {
+      "type": "stat",
+      "title": "${t_fausses}",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 16,
+        "y": 12,
+        "w": 4,
+        "h": 4
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: 2000-01-01T00:00:00Z, stop: 2100-01-01T00:00:00Z) |> filter(fn: (r) => r._measurement == \"resultat\" and r.campagne == \"${campagne}\" and r._field == \"fausses\") |> keep(columns: [\"_value\"])"
+        }
+      ],
+      "description": "",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "thresholds"
+          },
+          "noValue": "—",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "#2e8b57",
+                "value": null
+              },
+              {
+                "color": "#c0392b",
+                "value": 1
+              }
+            ]
+          },
+          "decimals": 0
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/.*/",
+          "values": false
+        },
+        "colorMode": "value",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center",
+        "wideLayout": true
+      }
+    },
+    {
+      "type": "stat",
+      "title": "${t_recues}",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 20,
+        "y": 12,
+        "w": 4,
+        "h": 4
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: 2000-01-01T00:00:00Z, stop: 2100-01-01T00:00:00Z) |> filter(fn: (r) => r._measurement == \"resultat\" and r.campagne == \"${campagne}\" and r._field == \"recues_pct\") |> keep(columns: [\"_value\"])"
+        }
+      ],
+      "description": "",
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "text"
+          },
+          "noValue": "—",
+          "mappings": [],
+          "unit": "percent",
+          "decimals": 1
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/.*/",
+          "values": false
+        },
+        "colorMode": "value",
+        "graphMode": "none",
+        "textMode": "value",
+        "justifyMode": "center",
+        "wideLayout": true
+      }
+    },
+    {
+      "type": "stat",
+      "title": "${t_etat}",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 16,
+        "w": 24,
+        "h": 4
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: 2000-01-01T00:00:00Z, stop: 2100-01-01T00:00:00Z) |> filter(fn: (r) => r._measurement == \"etat_capteur\" and r.campagne == \"${campagne}\" and r._field == \"etat_${langue}\") |> keep(columns: [\"capteur\", \"_field\", \"_value\"]) |> group() |> pivot(rowKey: [\"_field\"], columnKey: [\"capteur\"], valueColumn: \"_value\") |> drop(columns: [\"_field\"])"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "color": {
+            "mode": "fixed",
+            "fixedColor": "#8a8a85"
+          },
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "panne détectée": {
+                  "color": "#7d3c98",
+                  "index": 0
+                },
+                "fault detected": {
+                  "color": "#7d3c98",
+                  "index": 1
+                },
+                "seuil dépassé": {
+                  "color": "#c0392b",
+                  "index": 2
+                },
+                "threshold exceeded": {
+                  "color": "#c0392b",
+                  "index": 3
+                },
+                "normal": {
+                  "color": "#2e8b57",
+                  "index": 4
+                }
+              }
+            }
+          ]
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": "/.*/",
+          "values": false
+        },
+        "colorMode": "background",
+        "graphMode": "none",
+        "textMode": "value_and_name",
+        "justifyMode": "center",
+        "orientation": "vertical",
+        "wideLayout": true
+      }
+    },
+    {
+      "type": "timeseries",
+      "title": "${t_proba}",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 20,
+        "w": 24,
+        "h": 9
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: v.timeRangeStart, stop: v.timeRangeStop) |> filter(fn: (r) => r._measurement == \"score\" and r.campagne == \"${campagne}\" and r._field == \"proba_rf\") |> keep(columns: [\"_time\", \"_value\", \"capteur\"]) |> group() |> pivot(rowKey: [\"_time\"], columnKey: [\"capteur\"], valueColumn: \"_value\")"
+        },
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "B",
+          "query": "from(bucket: v.defaultBucket) |> range(start: v.timeRangeStart, stop: v.timeRangeStop) |> filter(fn: (r) => r._measurement == \"score\" and r.campagne == \"${campagne}\" and r._field == \"seuil_rf\" and r.capteur == \"S1\") |> keep(columns: [\"_time\", \"_value\"]) |> rename(columns: {_value: \"seuil_rf\"})"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "min": 0,
+          "max": 1,
+          "decimals": 2,
+          "custom": {
+            "lineWidth": 2,
+            "showPoints": "never",
+            "spanNulls": true
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "S1"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#2a78d6"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "S2"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#eb6834"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "S3"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#1baf7a"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "S4"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#eda100"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "S5"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#e87ba4"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "S7"
+            },
+            "properties": [
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#008300"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "seuil_rf"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_seuil_rf}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#52514e"
+                }
+              },
+              {
+                "id": "custom.lineStyle",
+                "value": {
+                  "fill": "dash",
+                  "dash": [
+                    8,
+                    6
+                  ]
+                }
+              },
+              {
+                "id": "custom.lineWidth",
+                "value": 2
+              }
+            ]
+          }
+        ]
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "tooltip": {
+          "mode": "multi",
+          "sort": "desc"
+        }
+      }
+    },
+    {
+      "type": "timeseries",
+      "title": "S1 · ${t_cap_S1} (°C)",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 29,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: v.timeRangeStart, stop: v.timeRangeStop) |> filter(fn: (r) => r._measurement == \"mesure\" and r.campagne == \"${campagne}\" and r.capteur == \"S1\" and (r._field == \"valeur\" or r._field == \"valeur_sans_panne\" or r._field == \"seuil\")) |> keep(columns: [\"_time\", \"_field\", \"_value\"]) |> pivot(rowKey: [\"_time\"], columnKey: [\"_field\"], valueColumn: \"_value\")"
+        }
+      ],
+      "description": "${t_regle_S1}",
+      "fieldConfig": {
+        "defaults": {
+          "unit": "°C",
+          "decimals": 2,
+          "custom": {
+            "lineWidth": 2,
+            "showPoints": "never",
+            "spanNulls": false
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "valeur"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_mesure}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#2a78d6"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "valeur_sans_panne"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_sans_panne}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#8a8a85"
+                }
+              },
+              {
+                "id": "custom.lineWidth",
+                "value": 1
+              },
+              {
+                "id": "custom.lineStyle",
+                "value": {
+                  "fill": "dash",
+                  "dash": [
+                    4,
+                    4
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "seuil"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_seuil_regle}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#c0392b"
+                }
+              },
+              {
+                "id": "custom.lineWidth",
+                "value": 1
+              },
+              {
+                "id": "custom.lineStyle",
+                "value": {
+                  "fill": "dash",
+                  "dash": [
+                    10,
+                    6
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "type": "timeseries",
+      "title": "S2 · ${t_cap_S2}",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 8,
+        "y": 29,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: v.timeRangeStart, stop: v.timeRangeStop) |> filter(fn: (r) => r._measurement == \"mesure\" and r.campagne == \"${campagne}\" and r.capteur == \"S2\" and (r._field == \"valeur\" or r._field == \"valeur_sans_panne\" or r._field == \"seuil\")) |> keep(columns: [\"_time\", \"_field\", \"_value\"]) |> pivot(rowKey: [\"_time\"], columnKey: [\"_field\"], valueColumn: \"_value\")"
+        }
+      ],
+      "description": "${t_regle_S2}",
+      "fieldConfig": {
+        "defaults": {
+          "unit": "none",
+          "decimals": 2,
+          "custom": {
+            "lineWidth": 2,
+            "showPoints": "never",
+            "spanNulls": false
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "valeur"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_mesure}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#eb6834"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "valeur_sans_panne"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_sans_panne}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#8a8a85"
+                }
+              },
+              {
+                "id": "custom.lineWidth",
+                "value": 1
+              },
+              {
+                "id": "custom.lineStyle",
+                "value": {
+                  "fill": "dash",
+                  "dash": [
+                    4,
+                    4
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "seuil"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_seuil_regle}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#c0392b"
+                }
+              },
+              {
+                "id": "custom.lineWidth",
+                "value": 1
+              },
+              {
+                "id": "custom.lineStyle",
+                "value": {
+                  "fill": "dash",
+                  "dash": [
+                    10,
+                    6
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "type": "timeseries",
+      "title": "S3 · ${t_cap_S3} (mS/cm)",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 16,
+        "y": 29,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: v.timeRangeStart, stop: v.timeRangeStop) |> filter(fn: (r) => r._measurement == \"mesure\" and r.campagne == \"${campagne}\" and r.capteur == \"S3\" and (r._field == \"valeur\" or r._field == \"valeur_sans_panne\" or r._field == \"seuil\")) |> keep(columns: [\"_time\", \"_field\", \"_value\"]) |> pivot(rowKey: [\"_time\"], columnKey: [\"_field\"], valueColumn: \"_value\")"
+        }
+      ],
+      "description": "${t_regle_S3}",
+      "fieldConfig": {
+        "defaults": {
+          "unit": "mS/cm",
+          "decimals": 2,
+          "custom": {
+            "lineWidth": 2,
+            "showPoints": "never",
+            "spanNulls": false
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "valeur"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_mesure}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#1baf7a"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "valeur_sans_panne"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_sans_panne}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#8a8a85"
+                }
+              },
+              {
+                "id": "custom.lineWidth",
+                "value": 1
+              },
+              {
+                "id": "custom.lineStyle",
+                "value": {
+                  "fill": "dash",
+                  "dash": [
+                    4,
+                    4
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "seuil"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_seuil_regle}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#c0392b"
+                }
+              },
+              {
+                "id": "custom.lineWidth",
+                "value": 1
+              },
+              {
+                "id": "custom.lineStyle",
+                "value": {
+                  "fill": "dash",
+                  "dash": [
+                    10,
+                    6
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "type": "timeseries",
+      "title": "S4 · ${t_cap_S4} (mg/L)",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 37,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: v.timeRangeStart, stop: v.timeRangeStop) |> filter(fn: (r) => r._measurement == \"mesure\" and r.campagne == \"${campagne}\" and r.capteur == \"S4\" and (r._field == \"valeur\" or r._field == \"valeur_sans_panne\" or r._field == \"seuil\")) |> keep(columns: [\"_time\", \"_field\", \"_value\"]) |> pivot(rowKey: [\"_time\"], columnKey: [\"_field\"], valueColumn: \"_value\")"
+        }
+      ],
+      "description": "${t_regle_S4}",
+      "fieldConfig": {
+        "defaults": {
+          "unit": "mg/L",
+          "decimals": 2,
+          "custom": {
+            "lineWidth": 2,
+            "showPoints": "never",
+            "spanNulls": false
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "valeur"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_mesure}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#eda100"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "valeur_sans_panne"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_sans_panne}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#8a8a85"
+                }
+              },
+              {
+                "id": "custom.lineWidth",
+                "value": 1
+              },
+              {
+                "id": "custom.lineStyle",
+                "value": {
+                  "fill": "dash",
+                  "dash": [
+                    4,
+                    4
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "seuil"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_seuil_regle}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#c0392b"
+                }
+              },
+              {
+                "id": "custom.lineWidth",
+                "value": 1
+              },
+              {
+                "id": "custom.lineStyle",
+                "value": {
+                  "fill": "dash",
+                  "dash": [
+                    10,
+                    6
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "type": "timeseries",
+      "title": "S5 · ${t_cap_S5} (mV)",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 8,
+        "y": 37,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: v.timeRangeStart, stop: v.timeRangeStop) |> filter(fn: (r) => r._measurement == \"mesure\" and r.campagne == \"${campagne}\" and r.capteur == \"S5\" and (r._field == \"valeur\" or r._field == \"valeur_sans_panne\" or r._field == \"seuil\")) |> keep(columns: [\"_time\", \"_field\", \"_value\"]) |> pivot(rowKey: [\"_time\"], columnKey: [\"_field\"], valueColumn: \"_value\")"
+        }
+      ],
+      "description": "${t_regle_S5}",
+      "fieldConfig": {
+        "defaults": {
+          "unit": "mV",
+          "decimals": 2,
+          "custom": {
+            "lineWidth": 2,
+            "showPoints": "never",
+            "spanNulls": false
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "valeur"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_mesure}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#e87ba4"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "valeur_sans_panne"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_sans_panne}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#8a8a85"
+                }
+              },
+              {
+                "id": "custom.lineWidth",
+                "value": 1
+              },
+              {
+                "id": "custom.lineStyle",
+                "value": {
+                  "fill": "dash",
+                  "dash": [
+                    4,
+                    4
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "seuil"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_seuil_regle}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#c0392b"
+                }
+              },
+              {
+                "id": "custom.lineWidth",
+                "value": 1
+              },
+              {
+                "id": "custom.lineStyle",
+                "value": {
+                  "fill": "dash",
+                  "dash": [
+                    10,
+                    6
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "type": "timeseries",
+      "title": "S7 · ${t_cap_S7} (cm)",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 16,
+        "y": 37,
+        "w": 8,
+        "h": 8
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: v.timeRangeStart, stop: v.timeRangeStop) |> filter(fn: (r) => r._measurement == \"mesure\" and r.campagne == \"${campagne}\" and r.capteur == \"S7\" and (r._field == \"valeur\" or r._field == \"valeur_sans_panne\" or r._field == \"seuil\")) |> keep(columns: [\"_time\", \"_field\", \"_value\"]) |> pivot(rowKey: [\"_time\"], columnKey: [\"_field\"], valueColumn: \"_value\")"
+        }
+      ],
+      "description": "${t_regle_S7}",
+      "fieldConfig": {
+        "defaults": {
+          "unit": "cm",
+          "decimals": 2,
+          "custom": {
+            "lineWidth": 2,
+            "showPoints": "never",
+            "spanNulls": false
+          }
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "valeur"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_mesure}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#008300"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "valeur_sans_panne"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_sans_panne}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#8a8a85"
+                }
+              },
+              {
+                "id": "custom.lineWidth",
+                "value": 1
+              },
+              {
+                "id": "custom.lineStyle",
+                "value": {
+                  "fill": "dash",
+                  "dash": [
+                    4,
+                    4
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "seuil"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_seuil_regle}"
+              },
+              {
+                "id": "color",
+                "value": {
+                  "mode": "fixed",
+                  "fixedColor": "#c0392b"
+                }
+              },
+              {
+                "id": "custom.lineWidth",
+                "value": 1
+              },
+              {
+                "id": "custom.lineStyle",
+                "value": {
+                  "fill": "dash",
+                  "dash": [
+                    10,
+                    6
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "options": {
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom"
+        },
+        "tooltip": {
+          "mode": "multi"
+        }
+      }
+    },
+    {
+      "type": "table",
+      "title": "${t_alertes} — ${nom}",
+      "datasource": {
+        "type": "influxdb",
+        "uid": "influxdb-k1"
+      },
+      "gridPos": {
+        "x": 0,
+        "y": 45,
+        "w": 24,
+        "h": 12
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "influxdb",
+            "uid": "influxdb-k1"
+          },
+          "refId": "A",
+          "query": "from(bucket: v.defaultBucket) |> range(start: 2000-01-01T00:00:00Z, stop: 2100-01-01T00:00:00Z) |> filter(fn: (r) => r._measurement == \"alerte\" and r.campagne == \"${campagne}\") |> pivot(rowKey: [\"_time\"], columnKey: [\"_field\"], valueColumn: \"_value\") |> group() |> map(fn: (r) => ({_time: r._time, heure: if \"${langue}\" == \"en\" then r.heure_en else r.heure, capteur: r.capteur, source: r[\"source_${langue}\"], type: r[\"type_${langue}\"], cause: r[\"cause_${langue}\"], proba: r.proba, fausse: r[\"fausse_${langue}\"]})) |> sort(columns: [\"_time\", \"capteur\"])"
+        }
+      ],
+      "transformations": [
+        {
+          "id": "organize",
+          "options": {
+            "indexByName": {
+              "_time": 0,
+              "heure": 1,
+              "capteur": 2,
+              "source": 3,
+              "type": 4,
+              "cause": 5,
+              "proba": 6,
+              "fausse": 7
+            }
+          }
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "custom": {
+            "align": "auto",
+            "filterable": true
+          },
+          "noValue": "—"
+        },
+        "overrides": [
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "_time"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_date}"
+              },
+              {
+                "id": "unit",
+                "value": "time:YYYY-MM-DD HH:mm"
+              },
+              {
+                "id": "custom.width",
+                "value": 150
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "heure"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_heure_sim}"
+              },
+              {
+                "id": "custom.width",
+                "value": 110
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "capteur"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_capteur}"
+              },
+              {
+                "id": "custom.width",
+                "value": 80
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "source"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_source}"
+              },
+              {
+                "id": "custom.width",
+                "value": 170
+              },
+              {
+                "id": "mappings",
+                "value": [
+                  {
+                    "type": "value",
+                    "options": {
+                      "ML · Random Forest": {
+                        "color": "#7d3c98",
+                        "index": 0
+                      },
+                      "ML · Isolation Forest": {
+                        "color": "#7d3c98",
+                        "index": 1
+                      },
+                      "Règle de seuil": {
+                        "color": "#c0392b",
+                        "index": 2
+                      },
+                      "Threshold rule": {
+                        "color": "#c0392b",
+                        "index": 3
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "custom.cellOptions",
+                "value": {
+                  "type": "color-text"
+                }
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "type"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_type}"
+              },
+              {
+                "id": "custom.width",
+                "value": 150
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "cause"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_cause}"
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "proba"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_ppanne}"
+              },
+              {
+                "id": "decimals",
+                "value": 2
+              },
+              {
+                "id": "custom.width",
+                "value": 90
+              }
+            ]
+          },
+          {
+            "matcher": {
+              "id": "byName",
+              "options": "fausse"
+            },
+            "properties": [
+              {
+                "id": "displayName",
+                "value": "${t_fausse}"
+              },
+              {
+                "id": "custom.width",
+                "value": 110
+              },
+              {
+                "id": "mappings",
+                "value": [
+                  {
+                    "type": "value",
+                    "options": {
+                      "oui": {
+                        "color": "#c0392b",
+                        "index": 0
+                      },
+                      "yes": {
+                        "color": "#c0392b",
+                        "index": 1
+                      },
+                      "non": {
+                        "color": "#2e8b57",
+                        "index": 2
+                      },
+                      "no": {
+                        "color": "#2e8b57",
+                        "index": 3
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "custom.cellOptions",
+                "value": {
+                  "type": "color-text"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "options": {
+        "showHeader": true,
+        "cellHeight": "sm",
+        "footer": {
+          "show": true,
+          "reducer": [
+            "count"
+          ],
+          "fields": [
+            "capteur"
+          ],
+          "countRows": true
+        }
+      }
+    }
+  ]
+}

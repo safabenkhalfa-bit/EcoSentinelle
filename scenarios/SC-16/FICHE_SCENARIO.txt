@@ -1,0 +1,57 @@
+==============================================================================
+ FICHE DE SCENARIO - SC-16
+ Derive exponentielle acceleree (S4)
+==============================================================================
+
+ Classe             : A. Perception
+ Nature de la faute : valeur
+ Support technique  : senscript
+ Niveau de priorite : recommande
+ Verite terrain     : detection tardive
+
+------------------------------------------------------------------------------
+ REALITE MODELISEE
+------------------------------------------------------------------------------
+ Encrassement rapide de la membrane d'oxygene dissous en periode de bloom
+ algal. Contrairement a SC-5, la derive s'accelere et finit par franchir le
+ seuil.
+
+------------------------------------------------------------------------------
+ COMPORTEMENT ATTENDU DU SYSTEME DE DETECTION
+------------------------------------------------------------------------------
+ Alerte CRITIQUE levee, mais tardivement. La comparaison du delai de
+ detection entre SC-5 et SC-16 quantifie la dependance de la detection par
+ seuils a la vitesse de la derive : c'est un resultat majeur du memoire.
+
+------------------------------------------------------------------------------
+ MISE EN OEUVRE
+------------------------------------------------------------------------------
+ Attacher aux capteurs les scripts du dossier scenarios/SC-16/.
+ Ne modifier aucun autre parametre.
+
+------------------------------------------------------------------------------
+ PARAMETRES EFFECTIFS DE L'INJECTION
+------------------------------------------------------------------------------
+   S4   transformation : derive_exp
+        emissions                : 48
+        profil                   : puissance 2.4
+        valeur_finale            : 0.6
+
+------------------------------------------------------------------------------
+ RESULTAT OBSERVE  (a completer apres execution)
+------------------------------------------------------------------------------
+   Instant reel de la panne t_panne      : ......... s
+   Instant de la premiere alerte         : ......... s
+   Delai de detection                    : ......... s
+   Type d'alerte levee                   : ..................
+   PDR observe                           : ......... %
+   Energie moyenne consommee             : ......... J
+   Classement dans la matrice de confusion :
+     [ ] vrai positif   [ ] faux negatif
+     [ ] faux positif   [ ] vrai negatif
+   Interpretation (ecart, cause mecanique, consequence terrain) :
+     ........................................................
+     ........................................................
+     ........................................................
+
+==============================================================================

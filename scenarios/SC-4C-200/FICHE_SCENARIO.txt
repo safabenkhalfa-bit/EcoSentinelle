@@ -1,0 +1,49 @@
+==============================================================================
+ FICHE DE SCENARIO - SC-4C-200
+ Decalage d'emission entre capteurs, pas de 200 ms
+==============================================================================
+
+ Classe             : C. Reseau
+ Nature de la faute : contention par synchronisation des emissions
+ Support technique  : senscript
+ Verite terrain     : degradation par collision
+
+------------------------------------------------------------------------------
+ REALITE MODELISEE
+------------------------------------------------------------------------------
+ Les cinq capteurs d'une station emettent selon la meme periode.
+ Lorsque leurs horloges sont synchronisees, par exemple apres une
+ remise sous tension simultanee, leurs trames se superposent a
+ chaque cycle et entrent en collision a la passerelle. Le decalage
+ des instants d'emission est le moyen usuel d'y remedier.
+
+------------------------------------------------------------------------------
+ MISE EN OEUVRE
+------------------------------------------------------------------------------
+ Decalages appliques : S1 = 0 ms, S2 = 200 ms, S3 = 400 ms, S4 = 600 ms, S5 = 800 ms
+ Etalement total     : 800 ms sur une periode de 2000 ms
+ Taux d'occupation   : 40 % de la periode
+
+ La temporisation est placee avant l'instruction loop du SenScript :
+ elle ne s'execute donc qu'une fois et decale l'ensemble du cycle
+ du noeud, sans modifier sa periode d'emission.
+
+------------------------------------------------------------------------------
+ COMPORTEMENT ATTENDU
+------------------------------------------------------------------------------
+ Etalement partiel. Le taux de livraison doit croitre avec le
+ pas de decalage, la probabilite de recouvrement de deux trames
+ diminuant a mesure que les emissions se repartissent.
+
+------------------------------------------------------------------------------
+ RESULTAT OBSERVE  (a completer apres execution)
+------------------------------------------------------------------------------
+   PDR global                          : ......... %
+   Messages emis / recus               : ......... / .........
+   Energie moyenne consommee           : ......... J
+   Alertes de silence                  : .........
+   Interpretation :
+     ........................................................
+     ........................................................
+
+==============================================================================

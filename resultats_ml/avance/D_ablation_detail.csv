@@ -1,0 +1,1441 @@
+condition;capteur;panne;repetition;amplitude;methode;detectee;delai_h;capteur_identifie;fausses_alertes_pct
+ete_normal;S1_temperature;derive;0;1.0;RF[6 univariees];True;29.5;True;0.0
+ete_normal;S1_temperature;derive;0;1.0;RF[+ isolement (9)];True;17.5;True;0.0
+ete_normal;S1_temperature;derive;0;1.0;RF[+ coherence (10)];True;28.5;True;0.0
+ete_normal;S1_temperature;derive;0;1.0;RF[13 completes];True;29.5;True;0.0
+ete_normal;S1_temperature;derive;1;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S1_temperature;derive;1;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S1_temperature;derive;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S1_temperature;derive;1;1.0;RF[13 completes];False;;;0.0
+ete_normal;S1_temperature;derive;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S1_temperature;derive;2;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S1_temperature;derive;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S1_temperature;derive;2;1.0;RF[13 completes];False;;;0.0
+ete_normal;S1_temperature;biais;0;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S1_temperature;biais;0;1.0;RF[+ isolement (9)];True;10.5;True;0.0
+ete_normal;S1_temperature;biais;0;1.0;RF[+ coherence (10)];True;45.5;True;0.0
+ete_normal;S1_temperature;biais;0;1.0;RF[13 completes];True;46.5;True;0.0
+ete_normal;S1_temperature;biais;1;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S1_temperature;biais;1;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S1_temperature;biais;1;1.0;RF[+ coherence (10)];True;42.0;True;0.0
+ete_normal;S1_temperature;biais;1;1.0;RF[13 completes];True;43.5;True;0.0
+ete_normal;S1_temperature;biais;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S1_temperature;biais;2;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S1_temperature;biais;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S1_temperature;biais;2;1.0;RF[13 completes];False;;;0.0
+ete_normal;S1_temperature;pic;0;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S1_temperature;pic;0;1.0;RF[+ isolement (9)];True;20.0;True;0.0
+ete_normal;S1_temperature;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S1_temperature;pic;0;1.0;RF[13 completes];False;;;0.0
+ete_normal;S1_temperature;pic;1;1.0;RF[6 univariees];True;11.0;True;0.0
+ete_normal;S1_temperature;pic;1;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+ete_normal;S1_temperature;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S1_temperature;pic;1;1.0;RF[13 completes];False;;;0.0
+ete_normal;S1_temperature;pic;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S1_temperature;pic;2;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+ete_normal;S1_temperature;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S1_temperature;pic;2;1.0;RF[13 completes];False;;;0.0
+ete_normal;S1_temperature;bruit;0;1.0;RF[6 univariees];True;4.5;True;0.0
+ete_normal;S1_temperature;bruit;0;1.0;RF[+ isolement (9)];True;2.0;True;0.0
+ete_normal;S1_temperature;bruit;0;1.0;RF[+ coherence (10)];True;36.5;True;0.0
+ete_normal;S1_temperature;bruit;0;1.0;RF[13 completes];True;8.0;True;0.0
+ete_normal;S1_temperature;bruit;1;1.0;RF[6 univariees];True;1.5;True;0.0
+ete_normal;S1_temperature;bruit;1;1.0;RF[+ isolement (9)];True;1.5;True;0.0
+ete_normal;S1_temperature;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S1_temperature;bruit;1;1.0;RF[13 completes];True;17.0;True;0.0
+ete_normal;S1_temperature;bruit;2;1.0;RF[6 univariees];True;2.5;True;0.0
+ete_normal;S1_temperature;bruit;2;1.0;RF[+ isolement (9)];True;2.0;True;0.0
+ete_normal;S1_temperature;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S1_temperature;bruit;2;1.0;RF[13 completes];True;7.5;True;0.0
+ete_normal;S1_temperature;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+ete_normal;S1_temperature;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+ete_normal;S1_temperature;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+ete_normal;S1_temperature;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S1_temperature;blocage;1;1.0;RF[6 univariees];True;6.5;True;0.0
+ete_normal;S1_temperature;blocage;1;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+ete_normal;S1_temperature;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+ete_normal;S1_temperature;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S1_temperature;blocage;2;1.0;RF[6 univariees];True;6.5;True;0.0
+ete_normal;S1_temperature;blocage;2;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+ete_normal;S1_temperature;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+ete_normal;S1_temperature;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S2_ph;derive;0;1.0;RF[6 univariees];True;28.5;True;0.0
+ete_normal;S2_ph;derive;0;1.0;RF[+ isolement (9)];True;41.5;True;0.0
+ete_normal;S2_ph;derive;0;1.0;RF[+ coherence (10)];True;20.0;True;0.0
+ete_normal;S2_ph;derive;0;1.0;RF[13 completes];True;28.5;True;0.0
+ete_normal;S2_ph;derive;1;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S2_ph;derive;1;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S2_ph;derive;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S2_ph;derive;1;1.0;RF[13 completes];False;;;0.0
+ete_normal;S2_ph;derive;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S2_ph;derive;2;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S2_ph;derive;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S2_ph;derive;2;1.0;RF[13 completes];True;23.5;True;0.0
+ete_normal;S2_ph;biais;0;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S2_ph;biais;0;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S2_ph;biais;0;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S2_ph;biais;0;1.0;RF[13 completes];True;1.0;True;0.0
+ete_normal;S2_ph;biais;1;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S2_ph;biais;1;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S2_ph;biais;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S2_ph;biais;1;1.0;RF[13 completes];False;;;0.0
+ete_normal;S2_ph;biais;2;1.0;RF[6 univariees];True;10.5;True;0.0
+ete_normal;S2_ph;biais;2;1.0;RF[+ isolement (9)];True;17.5;True;0.0
+ete_normal;S2_ph;biais;2;1.0;RF[+ coherence (10)];True;27.0;True;0.0
+ete_normal;S2_ph;biais;2;1.0;RF[13 completes];True;30.0;True;0.0
+ete_normal;S2_ph;pic;0;1.0;RF[6 univariees];True;10.0;True;0.0
+ete_normal;S2_ph;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+ete_normal;S2_ph;pic;0;1.0;RF[+ coherence (10)];True;10.0;True;0.0
+ete_normal;S2_ph;pic;0;1.0;RF[13 completes];True;10.0;True;0.0
+ete_normal;S2_ph;pic;1;1.0;RF[6 univariees];True;19.5;True;0.0
+ete_normal;S2_ph;pic;1;1.0;RF[+ isolement (9)];True;19.5;True;0.0
+ete_normal;S2_ph;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S2_ph;pic;1;1.0;RF[13 completes];True;19.5;True;0.0
+ete_normal;S2_ph;pic;2;1.0;RF[6 univariees];True;19.5;True;0.0
+ete_normal;S2_ph;pic;2;1.0;RF[+ isolement (9)];True;14.0;True;0.0
+ete_normal;S2_ph;pic;2;1.0;RF[+ coherence (10)];True;19.5;True;0.0
+ete_normal;S2_ph;pic;2;1.0;RF[13 completes];True;10.0;True;0.0
+ete_normal;S2_ph;bruit;0;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S2_ph;bruit;0;1.0;RF[+ isolement (9)];True;2.5;True;0.0
+ete_normal;S2_ph;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S2_ph;bruit;0;1.0;RF[13 completes];True;2.5;True;0.0
+ete_normal;S2_ph;bruit;1;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S2_ph;bruit;1;1.0;RF[+ isolement (9)];True;29.0;True;0.0
+ete_normal;S2_ph;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S2_ph;bruit;1;1.0;RF[13 completes];False;;;0.0
+ete_normal;S2_ph;bruit;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S2_ph;bruit;2;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S2_ph;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S2_ph;bruit;2;1.0;RF[13 completes];False;;;0.0
+ete_normal;S2_ph;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+ete_normal;S2_ph;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+ete_normal;S2_ph;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+ete_normal;S2_ph;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S2_ph;blocage;1;1.0;RF[6 univariees];True;6.5;True;0.0
+ete_normal;S2_ph;blocage;1;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+ete_normal;S2_ph;blocage;1;1.0;RF[+ coherence (10)];True;6.0;True;0.0
+ete_normal;S2_ph;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S2_ph;blocage;2;1.0;RF[6 univariees];True;6.5;True;0.0
+ete_normal;S2_ph;blocage;2;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+ete_normal;S2_ph;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+ete_normal;S2_ph;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S3_conductivite;derive;0;1.0;RF[6 univariees];True;16.5;True;0.0
+ete_normal;S3_conductivite;derive;0;1.0;RF[+ isolement (9)];True;17.5;True;0.0
+ete_normal;S3_conductivite;derive;0;1.0;RF[+ coherence (10)];True;16.0;True;0.0
+ete_normal;S3_conductivite;derive;0;1.0;RF[13 completes];True;17.5;True;0.0
+ete_normal;S3_conductivite;derive;1;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S3_conductivite;derive;1;1.0;RF[+ isolement (9)];True;48.0;True;0.0
+ete_normal;S3_conductivite;derive;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S3_conductivite;derive;1;1.0;RF[13 completes];True;29.5;True;0.0
+ete_normal;S3_conductivite;derive;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S3_conductivite;derive;2;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S3_conductivite;derive;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S3_conductivite;derive;2;1.0;RF[13 completes];True;28.5;True;0.0
+ete_normal;S3_conductivite;biais;0;1.0;RF[6 univariees];True;37.5;True;0.0
+ete_normal;S3_conductivite;biais;0;1.0;RF[+ isolement (9)];True;37.5;True;0.0
+ete_normal;S3_conductivite;biais;0;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S3_conductivite;biais;0;1.0;RF[13 completes];True;33.5;True;0.0
+ete_normal;S3_conductivite;biais;1;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S3_conductivite;biais;1;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S3_conductivite;biais;1;1.0;RF[+ coherence (10)];True;41.0;True;0.0
+ete_normal;S3_conductivite;biais;1;1.0;RF[13 completes];True;42.0;True;0.0
+ete_normal;S3_conductivite;biais;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S3_conductivite;biais;2;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+ete_normal;S3_conductivite;biais;2;1.0;RF[+ coherence (10)];True;39.5;True;0.0
+ete_normal;S3_conductivite;biais;2;1.0;RF[13 completes];True;41.5;True;0.0
+ete_normal;S3_conductivite;pic;0;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S3_conductivite;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+ete_normal;S3_conductivite;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S3_conductivite;pic;0;1.0;RF[13 completes];True;10.0;True;0.0
+ete_normal;S3_conductivite;pic;1;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S3_conductivite;pic;1;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+ete_normal;S3_conductivite;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S3_conductivite;pic;1;1.0;RF[13 completes];True;10.0;True;0.0
+ete_normal;S3_conductivite;pic;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S3_conductivite;pic;2;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+ete_normal;S3_conductivite;pic;2;1.0;RF[+ coherence (10)];True;10.0;True;0.0
+ete_normal;S3_conductivite;pic;2;1.0;RF[13 completes];True;10.0;True;0.0
+ete_normal;S3_conductivite;bruit;0;1.0;RF[6 univariees];True;3.5;True;0.0
+ete_normal;S3_conductivite;bruit;0;1.0;RF[+ isolement (9)];True;3.5;True;0.0
+ete_normal;S3_conductivite;bruit;0;1.0;RF[+ coherence (10)];True;3.5;True;0.0
+ete_normal;S3_conductivite;bruit;0;1.0;RF[13 completes];True;3.5;True;0.0
+ete_normal;S3_conductivite;bruit;1;1.0;RF[6 univariees];True;3.5;True;0.0
+ete_normal;S3_conductivite;bruit;1;1.0;RF[+ isolement (9)];True;3.5;True;0.0
+ete_normal;S3_conductivite;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S3_conductivite;bruit;1;1.0;RF[13 completes];True;3.5;True;0.0
+ete_normal;S3_conductivite;bruit;2;1.0;RF[6 univariees];True;3.5;True;0.0
+ete_normal;S3_conductivite;bruit;2;1.0;RF[+ isolement (9)];True;3.5;True;0.0
+ete_normal;S3_conductivite;bruit;2;1.0;RF[+ coherence (10)];True;3.5;True;0.0
+ete_normal;S3_conductivite;bruit;2;1.0;RF[13 completes];True;3.5;True;0.0
+ete_normal;S3_conductivite;blocage;0;1.0;RF[6 univariees];True;6.0;True;0.0
+ete_normal;S3_conductivite;blocage;0;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+ete_normal;S3_conductivite;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+ete_normal;S3_conductivite;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S3_conductivite;blocage;1;1.0;RF[6 univariees];True;6.0;True;0.0
+ete_normal;S3_conductivite;blocage;1;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+ete_normal;S3_conductivite;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+ete_normal;S3_conductivite;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S3_conductivite;blocage;2;1.0;RF[6 univariees];True;6.5;True;0.0
+ete_normal;S3_conductivite;blocage;2;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+ete_normal;S3_conductivite;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+ete_normal;S3_conductivite;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S4_oxygene_dissous;derive;0;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S4_oxygene_dissous;derive;0;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S4_oxygene_dissous;derive;0;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S4_oxygene_dissous;derive;0;1.0;RF[13 completes];False;;;0.0
+ete_normal;S4_oxygene_dissous;derive;1;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S4_oxygene_dissous;derive;1;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S4_oxygene_dissous;derive;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S4_oxygene_dissous;derive;1;1.0;RF[13 completes];False;;;0.0
+ete_normal;S4_oxygene_dissous;derive;2;1.0;RF[6 univariees];True;13.0;True;0.0
+ete_normal;S4_oxygene_dissous;derive;2;1.0;RF[+ isolement (9)];True;19.0;True;0.0
+ete_normal;S4_oxygene_dissous;derive;2;1.0;RF[+ coherence (10)];True;14.0;True;0.0
+ete_normal;S4_oxygene_dissous;derive;2;1.0;RF[13 completes];True;14.5;True;0.0
+ete_normal;S4_oxygene_dissous;biais;0;1.0;RF[6 univariees];True;6.0;True;0.0
+ete_normal;S4_oxygene_dissous;biais;0;1.0;RF[+ isolement (9)];True;5.0;True;0.0
+ete_normal;S4_oxygene_dissous;biais;0;1.0;RF[+ coherence (10)];True;7.5;True;0.0
+ete_normal;S4_oxygene_dissous;biais;0;1.0;RF[13 completes];True;4.0;True;0.0
+ete_normal;S4_oxygene_dissous;biais;1;1.0;RF[6 univariees];True;8.0;True;0.0
+ete_normal;S4_oxygene_dissous;biais;1;1.0;RF[+ isolement (9)];True;7.0;True;0.0
+ete_normal;S4_oxygene_dissous;biais;1;1.0;RF[+ coherence (10)];True;0.5;True;0.0
+ete_normal;S4_oxygene_dissous;biais;1;1.0;RF[13 completes];True;0.5;True;0.0
+ete_normal;S4_oxygene_dissous;biais;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S4_oxygene_dissous;biais;2;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S4_oxygene_dissous;biais;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S4_oxygene_dissous;biais;2;1.0;RF[13 completes];True;41.0;True;0.0
+ete_normal;S4_oxygene_dissous;pic;0;1.0;RF[6 univariees];True;10.0;True;0.0
+ete_normal;S4_oxygene_dissous;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+ete_normal;S4_oxygene_dissous;pic;0;1.0;RF[+ coherence (10)];True;10.0;True;0.0
+ete_normal;S4_oxygene_dissous;pic;0;1.0;RF[13 completes];True;10.0;True;0.0
+ete_normal;S4_oxygene_dissous;pic;1;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S4_oxygene_dissous;pic;1;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+ete_normal;S4_oxygene_dissous;pic;1;1.0;RF[+ coherence (10)];True;10.0;True;0.0
+ete_normal;S4_oxygene_dissous;pic;1;1.0;RF[13 completes];True;10.0;True;0.0
+ete_normal;S4_oxygene_dissous;pic;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S4_oxygene_dissous;pic;2;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+ete_normal;S4_oxygene_dissous;pic;2;1.0;RF[+ coherence (10)];True;19.5;True;0.0
+ete_normal;S4_oxygene_dissous;pic;2;1.0;RF[13 completes];True;10.0;True;0.0
+ete_normal;S4_oxygene_dissous;bruit;0;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S4_oxygene_dissous;bruit;0;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S4_oxygene_dissous;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S4_oxygene_dissous;bruit;0;1.0;RF[13 completes];False;;;0.0
+ete_normal;S4_oxygene_dissous;bruit;1;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S4_oxygene_dissous;bruit;1;1.0;RF[+ isolement (9)];True;17.5;True;0.0
+ete_normal;S4_oxygene_dissous;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S4_oxygene_dissous;bruit;1;1.0;RF[13 completes];False;;;0.0
+ete_normal;S4_oxygene_dissous;bruit;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S4_oxygene_dissous;bruit;2;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S4_oxygene_dissous;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S4_oxygene_dissous;bruit;2;1.0;RF[13 completes];False;;;0.0
+ete_normal;S4_oxygene_dissous;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+ete_normal;S4_oxygene_dissous;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+ete_normal;S4_oxygene_dissous;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+ete_normal;S4_oxygene_dissous;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S4_oxygene_dissous;blocage;1;1.0;RF[6 univariees];True;6.5;True;0.0
+ete_normal;S4_oxygene_dissous;blocage;1;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+ete_normal;S4_oxygene_dissous;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+ete_normal;S4_oxygene_dissous;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S4_oxygene_dissous;blocage;2;1.0;RF[6 univariees];True;6.0;True;0.0
+ete_normal;S4_oxygene_dissous;blocage;2;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+ete_normal;S4_oxygene_dissous;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+ete_normal;S4_oxygene_dissous;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S5_redox;derive;0;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S5_redox;derive;0;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S5_redox;derive;0;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S5_redox;derive;0;1.0;RF[13 completes];True;32.5;True;0.0
+ete_normal;S5_redox;derive;1;1.0;RF[6 univariees];True;25.0;True;0.0
+ete_normal;S5_redox;derive;1;1.0;RF[+ isolement (9)];True;38.5;True;0.0
+ete_normal;S5_redox;derive;1;1.0;RF[+ coherence (10)];True;37.0;True;0.0
+ete_normal;S5_redox;derive;1;1.0;RF[13 completes];True;38.0;True;0.0
+ete_normal;S5_redox;derive;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S5_redox;derive;2;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S5_redox;derive;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S5_redox;derive;2;1.0;RF[13 completes];True;32.5;True;0.0
+ete_normal;S5_redox;biais;0;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S5_redox;biais;0;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S5_redox;biais;0;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S5_redox;biais;0;1.0;RF[13 completes];False;;;0.0
+ete_normal;S5_redox;biais;1;1.0;RF[6 univariees];True;13.0;True;0.0
+ete_normal;S5_redox;biais;1;1.0;RF[+ isolement (9)];True;19.0;True;0.0
+ete_normal;S5_redox;biais;1;1.0;RF[+ coherence (10)];True;17.0;True;0.0
+ete_normal;S5_redox;biais;1;1.0;RF[13 completes];True;19.0;True;0.0
+ete_normal;S5_redox;biais;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S5_redox;biais;2;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S5_redox;biais;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S5_redox;biais;2;1.0;RF[13 completes];True;3.5;True;0.0
+ete_normal;S5_redox;pic;0;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S5_redox;pic;0;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S5_redox;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S5_redox;pic;0;1.0;RF[13 completes];False;;;0.0
+ete_normal;S5_redox;pic;1;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S5_redox;pic;1;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S5_redox;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S5_redox;pic;1;1.0;RF[13 completes];False;;;0.0
+ete_normal;S5_redox;pic;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S5_redox;pic;2;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S5_redox;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S5_redox;pic;2;1.0;RF[13 completes];True;19.5;True;0.0
+ete_normal;S5_redox;bruit;0;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S5_redox;bruit;0;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S5_redox;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S5_redox;bruit;0;1.0;RF[13 completes];False;;;0.0
+ete_normal;S5_redox;bruit;1;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S5_redox;bruit;1;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S5_redox;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S5_redox;bruit;1;1.0;RF[13 completes];False;;;0.0
+ete_normal;S5_redox;bruit;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S5_redox;bruit;2;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S5_redox;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S5_redox;bruit;2;1.0;RF[13 completes];False;;;0.0
+ete_normal;S5_redox;blocage;0;1.0;RF[6 univariees];True;6.0;True;0.0
+ete_normal;S5_redox;blocage;0;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+ete_normal;S5_redox;blocage;0;1.0;RF[+ coherence (10)];True;6.0;True;0.0
+ete_normal;S5_redox;blocage;0;1.0;RF[13 completes];True;6.0;True;0.0
+ete_normal;S5_redox;blocage;1;1.0;RF[6 univariees];True;6.5;True;0.0
+ete_normal;S5_redox;blocage;1;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+ete_normal;S5_redox;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+ete_normal;S5_redox;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S5_redox;blocage;2;1.0;RF[6 univariees];True;6.0;True;0.0
+ete_normal;S5_redox;blocage;2;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+ete_normal;S5_redox;blocage;2;1.0;RF[+ coherence (10)];True;6.0;True;0.0
+ete_normal;S5_redox;blocage;2;1.0;RF[13 completes];True;6.0;True;0.0
+ete_normal;S7_niveau;derive;0;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S7_niveau;derive;0;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S7_niveau;derive;0;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S7_niveau;derive;0;1.0;RF[13 completes];False;;;0.0
+ete_normal;S7_niveau;derive;1;1.0;RF[6 univariees];True;30.5;True;0.0
+ete_normal;S7_niveau;derive;1;1.0;RF[+ isolement (9)];True;31.0;True;0.0
+ete_normal;S7_niveau;derive;1;1.0;RF[+ coherence (10)];True;35.0;True;0.0
+ete_normal;S7_niveau;derive;1;1.0;RF[13 completes];True;35.0;True;0.0
+ete_normal;S7_niveau;derive;2;1.0;RF[6 univariees];True;37.5;True;0.0
+ete_normal;S7_niveau;derive;2;1.0;RF[+ isolement (9)];True;28.5;True;0.0
+ete_normal;S7_niveau;derive;2;1.0;RF[+ coherence (10)];True;29.0;True;0.0
+ete_normal;S7_niveau;derive;2;1.0;RF[13 completes];True;40.5;True;0.0
+ete_normal;S7_niveau;biais;0;1.0;RF[6 univariees];True;12.5;True;0.0
+ete_normal;S7_niveau;biais;0;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S7_niveau;biais;0;1.0;RF[+ coherence (10)];True;12.5;True;0.0
+ete_normal;S7_niveau;biais;0;1.0;RF[13 completes];True;12.5;True;0.0
+ete_normal;S7_niveau;biais;1;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S7_niveau;biais;1;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S7_niveau;biais;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S7_niveau;biais;1;1.0;RF[13 completes];True;47.0;True;0.0
+ete_normal;S7_niveau;biais;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S7_niveau;biais;2;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S7_niveau;biais;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S7_niveau;biais;2;1.0;RF[13 completes];True;41.0;True;0.0
+ete_normal;S7_niveau;pic;0;1.0;RF[6 univariees];True;19.5;True;0.0
+ete_normal;S7_niveau;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+ete_normal;S7_niveau;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S7_niveau;pic;0;1.0;RF[13 completes];True;19.5;True;0.0
+ete_normal;S7_niveau;pic;1;1.0;RF[6 univariees];True;10.0;True;0.0
+ete_normal;S7_niveau;pic;1;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+ete_normal;S7_niveau;pic;1;1.0;RF[+ coherence (10)];True;10.5;True;0.0
+ete_normal;S7_niveau;pic;1;1.0;RF[13 completes];True;10.0;True;0.0
+ete_normal;S7_niveau;pic;2;1.0;RF[6 univariees];True;10.0;True;0.0
+ete_normal;S7_niveau;pic;2;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+ete_normal;S7_niveau;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S7_niveau;pic;2;1.0;RF[13 completes];True;12.5;True;0.0
+ete_normal;S7_niveau;bruit;0;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S7_niveau;bruit;0;1.0;RF[+ isolement (9)];True;10.5;True;0.0
+ete_normal;S7_niveau;bruit;0;1.0;RF[+ coherence (10)];True;15.5;True;0.0
+ete_normal;S7_niveau;bruit;0;1.0;RF[13 completes];True;32.5;True;0.0
+ete_normal;S7_niveau;bruit;1;1.0;RF[6 univariees];True;9.5;True;0.0
+ete_normal;S7_niveau;bruit;1;1.0;RF[+ isolement (9)];True;0.5;True;0.0
+ete_normal;S7_niveau;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S7_niveau;bruit;1;1.0;RF[13 completes];True;29.5;True;0.0
+ete_normal;S7_niveau;bruit;2;1.0;RF[6 univariees];False;;;0.0
+ete_normal;S7_niveau;bruit;2;1.0;RF[+ isolement (9)];False;;;0.0
+ete_normal;S7_niveau;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+ete_normal;S7_niveau;bruit;2;1.0;RF[13 completes];True;21.0;True;0.0
+ete_normal;S7_niveau;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+ete_normal;S7_niveau;blocage;0;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+ete_normal;S7_niveau;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+ete_normal;S7_niveau;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S7_niveau;blocage;1;1.0;RF[6 univariees];True;6.5;True;0.0
+ete_normal;S7_niveau;blocage;1;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+ete_normal;S7_niveau;blocage;1;1.0;RF[+ coherence (10)];True;6.0;True;0.0
+ete_normal;S7_niveau;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+ete_normal;S7_niveau;blocage;2;1.0;RF[6 univariees];True;6.0;True;0.0
+ete_normal;S7_niveau;blocage;2;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+ete_normal;S7_niveau;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+ete_normal;S7_niveau;blocage;2;1.0;RF[13 completes];True;6.0;True;0.0
+canicule;S1_temperature;derive;0;1.0;RF[6 univariees];False;;;0.0
+canicule;S1_temperature;derive;0;1.0;RF[+ isolement (9)];True;35.5;True;0.0
+canicule;S1_temperature;derive;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S1_temperature;derive;0;1.0;RF[13 completes];False;;;0.0
+canicule;S1_temperature;derive;1;1.0;RF[6 univariees];False;;;0.0
+canicule;S1_temperature;derive;1;1.0;RF[+ isolement (9)];False;;;0.0
+canicule;S1_temperature;derive;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S1_temperature;derive;1;1.0;RF[13 completes];False;;;0.0
+canicule;S1_temperature;derive;2;1.0;RF[6 univariees];True;25.0;True;0.0
+canicule;S1_temperature;derive;2;1.0;RF[+ isolement (9)];True;25.0;True;0.0
+canicule;S1_temperature;derive;2;1.0;RF[+ coherence (10)];True;43.0;True;0.0
+canicule;S1_temperature;derive;2;1.0;RF[13 completes];True;42.5;True;0.0
+canicule;S1_temperature;biais;0;1.0;RF[6 univariees];False;;;0.0
+canicule;S1_temperature;biais;0;1.0;RF[+ isolement (9)];False;;;0.0
+canicule;S1_temperature;biais;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S1_temperature;biais;0;1.0;RF[13 completes];False;;;0.0
+canicule;S1_temperature;biais;1;1.0;RF[6 univariees];False;;;0.0
+canicule;S1_temperature;biais;1;1.0;RF[+ isolement (9)];False;;;0.0
+canicule;S1_temperature;biais;1;1.0;RF[+ coherence (10)];True;33.5;True;0.0
+canicule;S1_temperature;biais;1;1.0;RF[13 completes];True;42.0;True;0.0
+canicule;S1_temperature;biais;2;1.0;RF[6 univariees];False;;;0.0
+canicule;S1_temperature;biais;2;1.0;RF[+ isolement (9)];False;;;0.0
+canicule;S1_temperature;biais;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S1_temperature;biais;2;1.0;RF[13 completes];False;;;0.0
+canicule;S1_temperature;pic;0;1.0;RF[6 univariees];False;;;0.0
+canicule;S1_temperature;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+canicule;S1_temperature;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S1_temperature;pic;0;1.0;RF[13 completes];False;;;0.0
+canicule;S1_temperature;pic;1;1.0;RF[6 univariees];True;11.0;True;0.0
+canicule;S1_temperature;pic;1;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+canicule;S1_temperature;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S1_temperature;pic;1;1.0;RF[13 completes];False;;;0.0
+canicule;S1_temperature;pic;2;1.0;RF[6 univariees];True;19.5;True;0.0
+canicule;S1_temperature;pic;2;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+canicule;S1_temperature;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S1_temperature;pic;2;1.0;RF[13 completes];False;;;0.0
+canicule;S1_temperature;bruit;0;1.0;RF[6 univariees];False;;;0.0
+canicule;S1_temperature;bruit;0;1.0;RF[+ isolement (9)];True;2.5;False;0.0
+canicule;S1_temperature;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S1_temperature;bruit;0;1.0;RF[13 completes];False;;;0.0
+canicule;S1_temperature;bruit;1;1.0;RF[6 univariees];True;8.0;True;0.0
+canicule;S1_temperature;bruit;1;1.0;RF[+ isolement (9)];True;8.0;True;0.0
+canicule;S1_temperature;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S1_temperature;bruit;1;1.0;RF[13 completes];True;32.0;True;0.0
+canicule;S1_temperature;bruit;2;1.0;RF[6 univariees];True;2.0;True;0.0
+canicule;S1_temperature;bruit;2;1.0;RF[+ isolement (9)];True;1.5;True;0.0
+canicule;S1_temperature;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S1_temperature;bruit;2;1.0;RF[13 completes];True;20.0;True;0.0
+canicule;S1_temperature;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+canicule;S1_temperature;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+canicule;S1_temperature;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+canicule;S1_temperature;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S1_temperature;blocage;1;1.0;RF[6 univariees];True;6.5;True;0.0
+canicule;S1_temperature;blocage;1;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+canicule;S1_temperature;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+canicule;S1_temperature;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S1_temperature;blocage;2;1.0;RF[6 univariees];True;6.5;True;0.0
+canicule;S1_temperature;blocage;2;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+canicule;S1_temperature;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+canicule;S1_temperature;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S2_ph;derive;0;1.0;RF[6 univariees];True;22.0;True;0.0
+canicule;S2_ph;derive;0;1.0;RF[+ isolement (9)];True;42.5;True;0.0
+canicule;S2_ph;derive;0;1.0;RF[+ coherence (10)];True;21.0;True;0.0
+canicule;S2_ph;derive;0;1.0;RF[13 completes];False;;;0.0
+canicule;S2_ph;derive;1;1.0;RF[6 univariees];True;36.5;True;0.0
+canicule;S2_ph;derive;1;1.0;RF[+ isolement (9)];True;38.0;True;0.0
+canicule;S2_ph;derive;1;1.0;RF[+ coherence (10)];True;16.5;True;0.0
+canicule;S2_ph;derive;1;1.0;RF[13 completes];False;;;0.0
+canicule;S2_ph;derive;2;1.0;RF[6 univariees];False;;;0.0
+canicule;S2_ph;derive;2;1.0;RF[+ isolement (9)];False;;;0.0
+canicule;S2_ph;derive;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S2_ph;derive;2;1.0;RF[13 completes];False;;;0.0
+canicule;S2_ph;biais;0;1.0;RF[6 univariees];False;;;0.0
+canicule;S2_ph;biais;0;1.0;RF[+ isolement (9)];False;;;0.0
+canicule;S2_ph;biais;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S2_ph;biais;0;1.0;RF[13 completes];False;;;0.0
+canicule;S2_ph;biais;1;1.0;RF[6 univariees];False;;;0.0
+canicule;S2_ph;biais;1;1.0;RF[+ isolement (9)];False;;;0.0
+canicule;S2_ph;biais;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S2_ph;biais;1;1.0;RF[13 completes];False;;;0.0
+canicule;S2_ph;biais;2;1.0;RF[6 univariees];False;;;0.0
+canicule;S2_ph;biais;2;1.0;RF[+ isolement (9)];True;1.5;True;0.0
+canicule;S2_ph;biais;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S2_ph;biais;2;1.0;RF[13 completes];False;;;0.0
+canicule;S2_ph;pic;0;1.0;RF[6 univariees];True;10.0;True;0.0
+canicule;S2_ph;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+canicule;S2_ph;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S2_ph;pic;0;1.0;RF[13 completes];True;19.5;True;0.0
+canicule;S2_ph;pic;1;1.0;RF[6 univariees];True;10.0;True;0.0
+canicule;S2_ph;pic;1;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+canicule;S2_ph;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S2_ph;pic;1;1.0;RF[13 completes];True;10.0;True;0.0
+canicule;S2_ph;pic;2;1.0;RF[6 univariees];False;;;0.0
+canicule;S2_ph;pic;2;1.0;RF[+ isolement (9)];True;19.5;True;0.0
+canicule;S2_ph;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S2_ph;pic;2;1.0;RF[13 completes];True;10.0;True;0.0
+canicule;S2_ph;bruit;0;1.0;RF[6 univariees];False;;;0.0
+canicule;S2_ph;bruit;0;1.0;RF[+ isolement (9)];False;;;0.0
+canicule;S2_ph;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S2_ph;bruit;0;1.0;RF[13 completes];False;;;0.0
+canicule;S2_ph;bruit;1;1.0;RF[6 univariees];False;;;0.0
+canicule;S2_ph;bruit;1;1.0;RF[+ isolement (9)];False;;;0.0
+canicule;S2_ph;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S2_ph;bruit;1;1.0;RF[13 completes];False;;;0.0
+canicule;S2_ph;bruit;2;1.0;RF[6 univariees];False;;;0.0
+canicule;S2_ph;bruit;2;1.0;RF[+ isolement (9)];False;;;0.0
+canicule;S2_ph;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S2_ph;bruit;2;1.0;RF[13 completes];False;;;0.0
+canicule;S2_ph;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+canicule;S2_ph;blocage;0;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+canicule;S2_ph;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+canicule;S2_ph;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S2_ph;blocage;1;1.0;RF[6 univariees];True;6.5;True;0.0
+canicule;S2_ph;blocage;1;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+canicule;S2_ph;blocage;1;1.0;RF[+ coherence (10)];True;10.5;True;0.0
+canicule;S2_ph;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S2_ph;blocage;2;1.0;RF[6 univariees];True;6.5;True;0.0
+canicule;S2_ph;blocage;2;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+canicule;S2_ph;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+canicule;S2_ph;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S3_conductivite;derive;0;1.0;RF[6 univariees];True;16.5;True;0.0
+canicule;S3_conductivite;derive;0;1.0;RF[+ isolement (9)];True;21.0;True;0.0
+canicule;S3_conductivite;derive;0;1.0;RF[+ coherence (10)];True;10.5;True;0.0
+canicule;S3_conductivite;derive;0;1.0;RF[13 completes];True;17.5;True;0.0
+canicule;S3_conductivite;derive;1;1.0;RF[6 univariees];True;16.5;True;0.0
+canicule;S3_conductivite;derive;1;1.0;RF[+ isolement (9)];True;17.0;True;0.0
+canicule;S3_conductivite;derive;1;1.0;RF[+ coherence (10)];True;19.0;True;0.0
+canicule;S3_conductivite;derive;1;1.0;RF[13 completes];True;17.0;True;0.0
+canicule;S3_conductivite;derive;2;1.0;RF[6 univariees];False;;;0.0
+canicule;S3_conductivite;derive;2;1.0;RF[+ isolement (9)];False;;;0.0
+canicule;S3_conductivite;derive;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S3_conductivite;derive;2;1.0;RF[13 completes];True;26.5;True;0.0
+canicule;S3_conductivite;biais;0;1.0;RF[6 univariees];True;7.5;True;0.0
+canicule;S3_conductivite;biais;0;1.0;RF[+ isolement (9)];True;7.5;True;0.0
+canicule;S3_conductivite;biais;0;1.0;RF[+ coherence (10)];True;36.5;True;0.0
+canicule;S3_conductivite;biais;0;1.0;RF[13 completes];True;43.5;True;0.0
+canicule;S3_conductivite;biais;1;1.0;RF[6 univariees];True;30.0;True;0.0
+canicule;S3_conductivite;biais;1;1.0;RF[+ isolement (9)];True;28.0;True;0.0
+canicule;S3_conductivite;biais;1;1.0;RF[+ coherence (10)];True;29.0;True;0.0
+canicule;S3_conductivite;biais;1;1.0;RF[13 completes];True;33.0;True;0.0
+canicule;S3_conductivite;biais;2;1.0;RF[6 univariees];False;;;0.0
+canicule;S3_conductivite;biais;2;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+canicule;S3_conductivite;biais;2;1.0;RF[+ coherence (10)];True;37.0;True;0.0
+canicule;S3_conductivite;biais;2;1.0;RF[13 completes];True;40.5;True;0.0
+canicule;S3_conductivite;pic;0;1.0;RF[6 univariees];False;;;0.0
+canicule;S3_conductivite;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+canicule;S3_conductivite;pic;0;1.0;RF[+ coherence (10)];True;19.5;True;0.0
+canicule;S3_conductivite;pic;0;1.0;RF[13 completes];True;10.0;True;0.0
+canicule;S3_conductivite;pic;1;1.0;RF[6 univariees];False;;;0.0
+canicule;S3_conductivite;pic;1;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+canicule;S3_conductivite;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S3_conductivite;pic;1;1.0;RF[13 completes];True;10.0;True;0.0
+canicule;S3_conductivite;pic;2;1.0;RF[6 univariees];False;;;0.0
+canicule;S3_conductivite;pic;2;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+canicule;S3_conductivite;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S3_conductivite;pic;2;1.0;RF[13 completes];True;10.0;True;0.0
+canicule;S3_conductivite;bruit;0;1.0;RF[6 univariees];False;;;0.0
+canicule;S3_conductivite;bruit;0;1.0;RF[+ isolement (9)];True;8.5;True;0.0
+canicule;S3_conductivite;bruit;0;1.0;RF[+ coherence (10)];True;38.0;True;0.0
+canicule;S3_conductivite;bruit;0;1.0;RF[13 completes];True;38.0;True;0.0
+canicule;S3_conductivite;bruit;1;1.0;RF[6 univariees];True;8.0;True;0.0
+canicule;S3_conductivite;bruit;1;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+canicule;S3_conductivite;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S3_conductivite;bruit;1;1.0;RF[13 completes];True;8.0;True;0.0
+canicule;S3_conductivite;bruit;2;1.0;RF[6 univariees];False;;;0.0
+canicule;S3_conductivite;bruit;2;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+canicule;S3_conductivite;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S3_conductivite;bruit;2;1.0;RF[13 completes];True;1.0;True;0.0
+canicule;S3_conductivite;blocage;0;1.0;RF[6 univariees];True;6.0;True;0.0
+canicule;S3_conductivite;blocage;0;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+canicule;S3_conductivite;blocage;0;1.0;RF[+ coherence (10)];True;6.0;True;0.0
+canicule;S3_conductivite;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S3_conductivite;blocage;1;1.0;RF[6 univariees];True;6.0;True;0.0
+canicule;S3_conductivite;blocage;1;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+canicule;S3_conductivite;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+canicule;S3_conductivite;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S3_conductivite;blocage;2;1.0;RF[6 univariees];True;6.5;True;0.0
+canicule;S3_conductivite;blocage;2;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+canicule;S3_conductivite;blocage;2;1.0;RF[+ coherence (10)];True;6.0;True;0.0
+canicule;S3_conductivite;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S4_oxygene_dissous;derive;0;1.0;RF[6 univariees];True;23.0;True;4.145077720207254
+canicule;S4_oxygene_dissous;derive;0;1.0;RF[+ isolement (9)];True;1.5;True;3.6269430051813467
+canicule;S4_oxygene_dissous;derive;0;1.0;RF[+ coherence (10)];True;26.0;True;0.0
+canicule;S4_oxygene_dissous;derive;0;1.0;RF[13 completes];True;23.5;True;0.0
+canicule;S4_oxygene_dissous;derive;1;1.0;RF[6 univariees];True;18.5;True;4.145077720207254
+canicule;S4_oxygene_dissous;derive;1;1.0;RF[+ isolement (9)];True;21.0;True;3.6269430051813467
+canicule;S4_oxygene_dissous;derive;1;1.0;RF[+ coherence (10)];True;18.0;True;0.0
+canicule;S4_oxygene_dissous;derive;1;1.0;RF[13 completes];True;18.0;True;0.0
+canicule;S4_oxygene_dissous;derive;2;1.0;RF[6 univariees];True;14.5;True;4.145077720207254
+canicule;S4_oxygene_dissous;derive;2;1.0;RF[+ isolement (9)];True;31.5;True;3.6269430051813467
+canicule;S4_oxygene_dissous;derive;2;1.0;RF[+ coherence (10)];True;17.0;True;0.0
+canicule;S4_oxygene_dissous;derive;2;1.0;RF[13 completes];True;16.5;True;0.0
+canicule;S4_oxygene_dissous;biais;0;1.0;RF[6 univariees];False;;;4.145077720207254
+canicule;S4_oxygene_dissous;biais;0;1.0;RF[+ isolement (9)];False;;;3.6269430051813467
+canicule;S4_oxygene_dissous;biais;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S4_oxygene_dissous;biais;0;1.0;RF[13 completes];False;;;0.0
+canicule;S4_oxygene_dissous;biais;1;1.0;RF[6 univariees];False;;;4.145077720207254
+canicule;S4_oxygene_dissous;biais;1;1.0;RF[+ isolement (9)];False;;;3.6269430051813467
+canicule;S4_oxygene_dissous;biais;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S4_oxygene_dissous;biais;1;1.0;RF[13 completes];True;0.5;True;0.0
+canicule;S4_oxygene_dissous;biais;2;1.0;RF[6 univariees];True;12.5;True;4.145077720207254
+canicule;S4_oxygene_dissous;biais;2;1.0;RF[+ isolement (9)];True;31.5;True;3.6269430051813467
+canicule;S4_oxygene_dissous;biais;2;1.0;RF[+ coherence (10)];True;12.0;True;0.0
+canicule;S4_oxygene_dissous;biais;2;1.0;RF[13 completes];True;1.0;True;0.0
+canicule;S4_oxygene_dissous;pic;0;1.0;RF[6 univariees];True;10.0;True;4.145077720207254
+canicule;S4_oxygene_dissous;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;3.6269430051813467
+canicule;S4_oxygene_dissous;pic;0;1.0;RF[+ coherence (10)];True;10.0;True;0.0
+canicule;S4_oxygene_dissous;pic;0;1.0;RF[13 completes];True;10.0;True;0.0
+canicule;S4_oxygene_dissous;pic;1;1.0;RF[6 univariees];True;10.0;True;4.145077720207254
+canicule;S4_oxygene_dissous;pic;1;1.0;RF[+ isolement (9)];True;10.0;True;3.6269430051813467
+canicule;S4_oxygene_dissous;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S4_oxygene_dissous;pic;1;1.0;RF[13 completes];True;19.5;True;0.0
+canicule;S4_oxygene_dissous;pic;2;1.0;RF[6 univariees];True;10.0;True;4.145077720207254
+canicule;S4_oxygene_dissous;pic;2;1.0;RF[+ isolement (9)];True;10.0;True;3.6269430051813467
+canicule;S4_oxygene_dissous;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S4_oxygene_dissous;pic;2;1.0;RF[13 completes];True;10.0;True;0.0
+canicule;S4_oxygene_dissous;bruit;0;1.0;RF[6 univariees];True;1.5;True;4.145077720207254
+canicule;S4_oxygene_dissous;bruit;0;1.0;RF[+ isolement (9)];True;0.0;True;3.6269430051813467
+canicule;S4_oxygene_dissous;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S4_oxygene_dissous;bruit;0;1.0;RF[13 completes];False;;;0.0
+canicule;S4_oxygene_dissous;bruit;1;1.0;RF[6 univariees];False;;;4.145077720207254
+canicule;S4_oxygene_dissous;bruit;1;1.0;RF[+ isolement (9)];False;;;3.6269430051813467
+canicule;S4_oxygene_dissous;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S4_oxygene_dissous;bruit;1;1.0;RF[13 completes];False;;;0.0
+canicule;S4_oxygene_dissous;bruit;2;1.0;RF[6 univariees];False;;;4.145077720207254
+canicule;S4_oxygene_dissous;bruit;2;1.0;RF[+ isolement (9)];False;;;3.6269430051813467
+canicule;S4_oxygene_dissous;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S4_oxygene_dissous;bruit;2;1.0;RF[13 completes];False;;;0.0
+canicule;S4_oxygene_dissous;blocage;0;1.0;RF[6 univariees];True;6.5;True;4.145077720207254
+canicule;S4_oxygene_dissous;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;3.6269430051813467
+canicule;S4_oxygene_dissous;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+canicule;S4_oxygene_dissous;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S4_oxygene_dissous;blocage;1;1.0;RF[6 univariees];True;6.0;True;4.145077720207254
+canicule;S4_oxygene_dissous;blocage;1;1.0;RF[+ isolement (9)];True;6.0;True;3.6269430051813467
+canicule;S4_oxygene_dissous;blocage;1;1.0;RF[+ coherence (10)];True;6.0;True;0.0
+canicule;S4_oxygene_dissous;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S4_oxygene_dissous;blocage;2;1.0;RF[6 univariees];True;6.0;True;4.145077720207254
+canicule;S4_oxygene_dissous;blocage;2;1.0;RF[+ isolement (9)];True;6.0;True;3.6269430051813467
+canicule;S4_oxygene_dissous;blocage;2;1.0;RF[+ coherence (10)];True;6.0;True;0.0
+canicule;S4_oxygene_dissous;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S5_redox;derive;0;1.0;RF[6 univariees];False;;;2.072538860103627
+canicule;S5_redox;derive;0;1.0;RF[+ isolement (9)];False;;;5.181347150259067
+canicule;S5_redox;derive;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S5_redox;derive;0;1.0;RF[13 completes];False;;;0.0
+canicule;S5_redox;derive;1;1.0;RF[6 univariees];True;21.0;True;2.072538860103627
+canicule;S5_redox;derive;1;1.0;RF[+ isolement (9)];True;45.5;True;5.181347150259067
+canicule;S5_redox;derive;1;1.0;RF[+ coherence (10)];True;41.0;True;0.0
+canicule;S5_redox;derive;1;1.0;RF[13 completes];True;39.5;True;0.0
+canicule;S5_redox;derive;2;1.0;RF[6 univariees];True;39.5;True;2.072538860103627
+canicule;S5_redox;derive;2;1.0;RF[+ isolement (9)];True;38.5;True;5.181347150259067
+canicule;S5_redox;derive;2;1.0;RF[+ coherence (10)];True;43.5;True;0.0
+canicule;S5_redox;derive;2;1.0;RF[13 completes];True;34.0;True;0.0
+canicule;S5_redox;biais;0;1.0;RF[6 univariees];False;;;2.072538860103627
+canicule;S5_redox;biais;0;1.0;RF[+ isolement (9)];False;;;5.181347150259067
+canicule;S5_redox;biais;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S5_redox;biais;0;1.0;RF[13 completes];False;;;0.0
+canicule;S5_redox;biais;1;1.0;RF[6 univariees];True;0.5;True;2.072538860103627
+canicule;S5_redox;biais;1;1.0;RF[+ isolement (9)];True;0.5;True;5.181347150259067
+canicule;S5_redox;biais;1;1.0;RF[+ coherence (10)];True;22.0;True;0.0
+canicule;S5_redox;biais;1;1.0;RF[13 completes];True;1.5;True;0.0
+canicule;S5_redox;biais;2;1.0;RF[6 univariees];False;;;2.072538860103627
+canicule;S5_redox;biais;2;1.0;RF[+ isolement (9)];False;;;5.181347150259067
+canicule;S5_redox;biais;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S5_redox;biais;2;1.0;RF[13 completes];False;;;0.0
+canicule;S5_redox;pic;0;1.0;RF[6 univariees];False;;;2.072538860103627
+canicule;S5_redox;pic;0;1.0;RF[+ isolement (9)];False;;;5.181347150259067
+canicule;S5_redox;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S5_redox;pic;0;1.0;RF[13 completes];False;;;0.0
+canicule;S5_redox;pic;1;1.0;RF[6 univariees];False;;;2.072538860103627
+canicule;S5_redox;pic;1;1.0;RF[+ isolement (9)];False;;;5.181347150259067
+canicule;S5_redox;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S5_redox;pic;1;1.0;RF[13 completes];False;;;0.0
+canicule;S5_redox;pic;2;1.0;RF[6 univariees];False;;;2.072538860103627
+canicule;S5_redox;pic;2;1.0;RF[+ isolement (9)];False;;;5.181347150259067
+canicule;S5_redox;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S5_redox;pic;2;1.0;RF[13 completes];False;;;0.0
+canicule;S5_redox;bruit;0;1.0;RF[6 univariees];True;0.5;True;2.072538860103627
+canicule;S5_redox;bruit;0;1.0;RF[+ isolement (9)];True;1.5;True;5.181347150259067
+canicule;S5_redox;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S5_redox;bruit;0;1.0;RF[13 completes];False;;;0.0
+canicule;S5_redox;bruit;1;1.0;RF[6 univariees];False;;;2.072538860103627
+canicule;S5_redox;bruit;1;1.0;RF[+ isolement (9)];False;;;5.181347150259067
+canicule;S5_redox;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S5_redox;bruit;1;1.0;RF[13 completes];False;;;0.0
+canicule;S5_redox;bruit;2;1.0;RF[6 univariees];False;;;2.072538860103627
+canicule;S5_redox;bruit;2;1.0;RF[+ isolement (9)];False;;;5.181347150259067
+canicule;S5_redox;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S5_redox;bruit;2;1.0;RF[13 completes];False;;;0.0
+canicule;S5_redox;blocage;0;1.0;RF[6 univariees];True;6.5;True;2.072538860103627
+canicule;S5_redox;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;5.181347150259067
+canicule;S5_redox;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+canicule;S5_redox;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S5_redox;blocage;1;1.0;RF[6 univariees];True;6.5;True;2.072538860103627
+canicule;S5_redox;blocage;1;1.0;RF[+ isolement (9)];True;6.0;True;5.181347150259067
+canicule;S5_redox;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+canicule;S5_redox;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S5_redox;blocage;2;1.0;RF[6 univariees];True;6.5;True;2.072538860103627
+canicule;S5_redox;blocage;2;1.0;RF[+ isolement (9)];True;6.5;True;5.181347150259067
+canicule;S5_redox;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+canicule;S5_redox;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S7_niveau;derive;0;1.0;RF[6 univariees];True;28.5;True;0.0
+canicule;S7_niveau;derive;0;1.0;RF[+ isolement (9)];True;25.5;True;0.0
+canicule;S7_niveau;derive;0;1.0;RF[+ coherence (10)];True;25.5;True;0.0
+canicule;S7_niveau;derive;0;1.0;RF[13 completes];True;24.0;True;0.0
+canicule;S7_niveau;derive;1;1.0;RF[6 univariees];True;28.5;True;0.0
+canicule;S7_niveau;derive;1;1.0;RF[+ isolement (9)];True;29.5;True;0.0
+canicule;S7_niveau;derive;1;1.0;RF[+ coherence (10)];True;29.5;True;0.0
+canicule;S7_niveau;derive;1;1.0;RF[13 completes];True;20.5;True;0.0
+canicule;S7_niveau;derive;2;1.0;RF[6 univariees];True;23.5;True;0.0
+canicule;S7_niveau;derive;2;1.0;RF[+ isolement (9)];True;24.5;True;0.0
+canicule;S7_niveau;derive;2;1.0;RF[+ coherence (10)];True;25.5;True;0.0
+canicule;S7_niveau;derive;2;1.0;RF[13 completes];True;25.0;True;0.0
+canicule;S7_niveau;biais;0;1.0;RF[6 univariees];False;;;0.0
+canicule;S7_niveau;biais;0;1.0;RF[+ isolement (9)];False;;;0.0
+canicule;S7_niveau;biais;0;1.0;RF[+ coherence (10)];True;45.5;True;0.0
+canicule;S7_niveau;biais;0;1.0;RF[13 completes];True;46.0;True;0.0
+canicule;S7_niveau;biais;1;1.0;RF[6 univariees];False;;;0.0
+canicule;S7_niveau;biais;1;1.0;RF[+ isolement (9)];False;;;0.0
+canicule;S7_niveau;biais;1;1.0;RF[+ coherence (10)];True;39.5;True;0.0
+canicule;S7_niveau;biais;1;1.0;RF[13 completes];False;;;0.0
+canicule;S7_niveau;biais;2;1.0;RF[6 univariees];False;;;0.0
+canicule;S7_niveau;biais;2;1.0;RF[+ isolement (9)];False;;;0.0
+canicule;S7_niveau;biais;2;1.0;RF[+ coherence (10)];True;45.5;True;0.0
+canicule;S7_niveau;biais;2;1.0;RF[13 completes];False;;;0.0
+canicule;S7_niveau;pic;0;1.0;RF[6 univariees];True;19.5;True;0.0
+canicule;S7_niveau;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+canicule;S7_niveau;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S7_niveau;pic;0;1.0;RF[13 completes];True;19.5;True;0.0
+canicule;S7_niveau;pic;1;1.0;RF[6 univariees];True;19.5;True;0.0
+canicule;S7_niveau;pic;1;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+canicule;S7_niveau;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S7_niveau;pic;1;1.0;RF[13 completes];True;19.5;True;0.0
+canicule;S7_niveau;pic;2;1.0;RF[6 univariees];True;19.5;True;0.0
+canicule;S7_niveau;pic;2;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+canicule;S7_niveau;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S7_niveau;pic;2;1.0;RF[13 completes];True;13.5;True;0.0
+canicule;S7_niveau;bruit;0;1.0;RF[6 univariees];False;;;0.0
+canicule;S7_niveau;bruit;0;1.0;RF[+ isolement (9)];True;13.5;True;0.0
+canicule;S7_niveau;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S7_niveau;bruit;0;1.0;RF[13 completes];True;13.0;True;0.0
+canicule;S7_niveau;bruit;1;1.0;RF[6 univariees];False;;;0.0
+canicule;S7_niveau;bruit;1;1.0;RF[+ isolement (9)];True;4.0;True;0.0
+canicule;S7_niveau;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S7_niveau;bruit;1;1.0;RF[13 completes];False;;;0.0
+canicule;S7_niveau;bruit;2;1.0;RF[6 univariees];False;;;0.0
+canicule;S7_niveau;bruit;2;1.0;RF[+ isolement (9)];True;3.0;True;0.0
+canicule;S7_niveau;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+canicule;S7_niveau;bruit;2;1.0;RF[13 completes];True;43.0;True;0.0
+canicule;S7_niveau;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+canicule;S7_niveau;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+canicule;S7_niveau;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+canicule;S7_niveau;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S7_niveau;blocage;1;1.0;RF[6 univariees];True;6.0;True;0.0
+canicule;S7_niveau;blocage;1;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+canicule;S7_niveau;blocage;1;1.0;RF[+ coherence (10)];True;6.0;True;0.0
+canicule;S7_niveau;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+canicule;S7_niveau;blocage;2;1.0;RF[6 univariees];True;8.0;True;0.0
+canicule;S7_niveau;blocage;2;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+canicule;S7_niveau;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+canicule;S7_niveau;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+pluie;S1_temperature;derive;0;1.0;RF[6 univariees];True;37.0;True;1.0362694300518136
+pluie;S1_temperature;derive;0;1.0;RF[+ isolement (9)];True;41.5;True;0.5181347150259068
+pluie;S1_temperature;derive;0;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S1_temperature;derive;0;1.0;RF[13 completes];True;42.0;True;0.0
+pluie;S1_temperature;derive;1;1.0;RF[6 univariees];True;10.0;True;1.0362694300518136
+pluie;S1_temperature;derive;1;1.0;RF[+ isolement (9)];True;8.0;True;0.5181347150259068
+pluie;S1_temperature;derive;1;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S1_temperature;derive;1;1.0;RF[13 completes];False;;;0.0
+pluie;S1_temperature;derive;2;1.0;RF[6 univariees];False;;;1.0362694300518136
+pluie;S1_temperature;derive;2;1.0;RF[+ isolement (9)];False;;;0.5181347150259068
+pluie;S1_temperature;derive;2;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S1_temperature;derive;2;1.0;RF[13 completes];False;;;0.0
+pluie;S1_temperature;biais;0;1.0;RF[6 univariees];False;;;1.0362694300518136
+pluie;S1_temperature;biais;0;1.0;RF[+ isolement (9)];False;;;0.5181347150259068
+pluie;S1_temperature;biais;0;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S1_temperature;biais;0;1.0;RF[13 completes];False;;;0.0
+pluie;S1_temperature;biais;1;1.0;RF[6 univariees];False;;;1.0362694300518136
+pluie;S1_temperature;biais;1;1.0;RF[+ isolement (9)];False;;;0.5181347150259068
+pluie;S1_temperature;biais;1;1.0;RF[+ coherence (10)];True;0.5;True;0.0
+pluie;S1_temperature;biais;1;1.0;RF[13 completes];True;0.5;True;0.0
+pluie;S1_temperature;biais;2;1.0;RF[6 univariees];False;;;1.0362694300518136
+pluie;S1_temperature;biais;2;1.0;RF[+ isolement (9)];False;;;0.5181347150259068
+pluie;S1_temperature;biais;2;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S1_temperature;biais;2;1.0;RF[13 completes];False;;;0.0
+pluie;S1_temperature;pic;0;1.0;RF[6 univariees];False;;;1.0362694300518136
+pluie;S1_temperature;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.5181347150259068
+pluie;S1_temperature;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S1_temperature;pic;0;1.0;RF[13 completes];False;;;0.0
+pluie;S1_temperature;pic;1;1.0;RF[6 univariees];False;;;1.0362694300518136
+pluie;S1_temperature;pic;1;1.0;RF[+ isolement (9)];False;;;0.5181347150259068
+pluie;S1_temperature;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S1_temperature;pic;1;1.0;RF[13 completes];False;;;0.0
+pluie;S1_temperature;pic;2;1.0;RF[6 univariees];True;10.0;False;1.0362694300518136
+pluie;S1_temperature;pic;2;1.0;RF[+ isolement (9)];True;9.5;True;0.5181347150259068
+pluie;S1_temperature;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S1_temperature;pic;2;1.0;RF[13 completes];False;;;0.0
+pluie;S1_temperature;bruit;0;1.0;RF[6 univariees];True;2.5;True;1.0362694300518136
+pluie;S1_temperature;bruit;0;1.0;RF[+ isolement (9)];True;2.5;True;0.5181347150259068
+pluie;S1_temperature;bruit;0;1.0;RF[+ coherence (10)];True;3.0;True;0.0
+pluie;S1_temperature;bruit;0;1.0;RF[13 completes];True;2.5;True;0.0
+pluie;S1_temperature;bruit;1;1.0;RF[6 univariees];True;2.5;True;1.0362694300518136
+pluie;S1_temperature;bruit;1;1.0;RF[+ isolement (9)];True;2.0;True;0.5181347150259068
+pluie;S1_temperature;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S1_temperature;bruit;1;1.0;RF[13 completes];True;1.5;True;0.0
+pluie;S1_temperature;bruit;2;1.0;RF[6 univariees];True;7.0;True;1.0362694300518136
+pluie;S1_temperature;bruit;2;1.0;RF[+ isolement (9)];True;4.5;True;0.5181347150259068
+pluie;S1_temperature;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S1_temperature;bruit;2;1.0;RF[13 completes];True;19.0;True;0.0
+pluie;S1_temperature;blocage;0;1.0;RF[6 univariees];True;6.5;True;1.0362694300518136
+pluie;S1_temperature;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;0.5181347150259068
+pluie;S1_temperature;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+pluie;S1_temperature;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+pluie;S1_temperature;blocage;1;1.0;RF[6 univariees];True;6.5;True;1.0362694300518136
+pluie;S1_temperature;blocage;1;1.0;RF[+ isolement (9)];True;6.5;True;0.5181347150259068
+pluie;S1_temperature;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+pluie;S1_temperature;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+pluie;S1_temperature;blocage;2;1.0;RF[6 univariees];True;6.0;True;1.0362694300518136
+pluie;S1_temperature;blocage;2;1.0;RF[+ isolement (9)];True;6.0;True;0.5181347150259068
+pluie;S1_temperature;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+pluie;S1_temperature;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+pluie;S2_ph;derive;0;1.0;RF[6 univariees];True;20.5;False;0.0
+pluie;S2_ph;derive;0;1.0;RF[+ isolement (9)];True;19.5;True;1.0362694300518136
+pluie;S2_ph;derive;0;1.0;RF[+ coherence (10)];True;21.0;False;0.0
+pluie;S2_ph;derive;0;1.0;RF[13 completes];True;20.5;False;0.0
+pluie;S2_ph;derive;1;1.0;RF[6 univariees];True;17.0;True;0.0
+pluie;S2_ph;derive;1;1.0;RF[+ isolement (9)];True;15.0;False;1.0362694300518136
+pluie;S2_ph;derive;1;1.0;RF[+ coherence (10)];True;17.0;False;0.0
+pluie;S2_ph;derive;1;1.0;RF[13 completes];True;16.0;False;0.0
+pluie;S2_ph;derive;2;1.0;RF[6 univariees];True;31.5;True;0.0
+pluie;S2_ph;derive;2;1.0;RF[+ isolement (9)];True;10.5;False;1.0362694300518136
+pluie;S2_ph;derive;2;1.0;RF[+ coherence (10)];True;34.5;True;0.0
+pluie;S2_ph;derive;2;1.0;RF[13 completes];True;31.5;True;0.0
+pluie;S2_ph;biais;0;1.0;RF[6 univariees];True;4.0;True;0.0
+pluie;S2_ph;biais;0;1.0;RF[+ isolement (9)];True;3.5;True;1.0362694300518136
+pluie;S2_ph;biais;0;1.0;RF[+ coherence (10)];True;3.5;True;0.0
+pluie;S2_ph;biais;0;1.0;RF[13 completes];True;4.5;True;0.0
+pluie;S2_ph;biais;1;1.0;RF[6 univariees];True;12.0;True;0.0
+pluie;S2_ph;biais;1;1.0;RF[+ isolement (9)];True;9.0;True;1.0362694300518136
+pluie;S2_ph;biais;1;1.0;RF[+ coherence (10)];True;9.0;True;0.0
+pluie;S2_ph;biais;1;1.0;RF[13 completes];True;9.0;True;0.0
+pluie;S2_ph;biais;2;1.0;RF[6 univariees];True;6.5;False;0.0
+pluie;S2_ph;biais;2;1.0;RF[+ isolement (9)];True;6.0;False;1.0362694300518136
+pluie;S2_ph;biais;2;1.0;RF[+ coherence (10)];True;8.5;False;0.0
+pluie;S2_ph;biais;2;1.0;RF[13 completes];True;8.0;True;0.0
+pluie;S2_ph;pic;0;1.0;RF[6 univariees];True;19.5;True;0.0
+pluie;S2_ph;pic;0;1.0;RF[+ isolement (9)];False;;;1.0362694300518136
+pluie;S2_ph;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S2_ph;pic;0;1.0;RF[13 completes];False;;;0.0
+pluie;S2_ph;pic;1;1.0;RF[6 univariees];False;;;0.0
+pluie;S2_ph;pic;1;1.0;RF[+ isolement (9)];True;19.5;True;1.0362694300518136
+pluie;S2_ph;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S2_ph;pic;1;1.0;RF[13 completes];True;19.5;True;0.0
+pluie;S2_ph;pic;2;1.0;RF[6 univariees];False;;;0.0
+pluie;S2_ph;pic;2;1.0;RF[+ isolement (9)];True;14.5;True;1.0362694300518136
+pluie;S2_ph;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S2_ph;pic;2;1.0;RF[13 completes];False;;;0.0
+pluie;S2_ph;bruit;0;1.0;RF[6 univariees];False;;;0.0
+pluie;S2_ph;bruit;0;1.0;RF[+ isolement (9)];True;46.0;False;1.0362694300518136
+pluie;S2_ph;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S2_ph;bruit;0;1.0;RF[13 completes];False;;;0.0
+pluie;S2_ph;bruit;1;1.0;RF[6 univariees];False;;;0.0
+pluie;S2_ph;bruit;1;1.0;RF[+ isolement (9)];True;16.0;True;1.0362694300518136
+pluie;S2_ph;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S2_ph;bruit;1;1.0;RF[13 completes];False;;;0.0
+pluie;S2_ph;bruit;2;1.0;RF[6 univariees];False;;;0.0
+pluie;S2_ph;bruit;2;1.0;RF[+ isolement (9)];False;;;1.0362694300518136
+pluie;S2_ph;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S2_ph;bruit;2;1.0;RF[13 completes];False;;;0.0
+pluie;S2_ph;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+pluie;S2_ph;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;1.0362694300518136
+pluie;S2_ph;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+pluie;S2_ph;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+pluie;S2_ph;blocage;1;1.0;RF[6 univariees];True;6.5;True;0.0
+pluie;S2_ph;blocage;1;1.0;RF[+ isolement (9)];True;6.5;True;1.0362694300518136
+pluie;S2_ph;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+pluie;S2_ph;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+pluie;S2_ph;blocage;2;1.0;RF[6 univariees];True;6.0;True;0.0
+pluie;S2_ph;blocage;2;1.0;RF[+ isolement (9)];True;6.0;True;1.0362694300518136
+pluie;S2_ph;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+pluie;S2_ph;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+pluie;S3_conductivite;derive;0;1.0;RF[6 univariees];False;;;13.471502590673575
+pluie;S3_conductivite;derive;0;1.0;RF[+ isolement (9)];False;;;12.953367875647666
+pluie;S3_conductivite;derive;0;1.0;RF[+ coherence (10)];False;;;10.880829015544041
+pluie;S3_conductivite;derive;0;1.0;RF[13 completes];False;;;10.880829015544041
+pluie;S3_conductivite;derive;1;1.0;RF[6 univariees];False;;;13.471502590673575
+pluie;S3_conductivite;derive;1;1.0;RF[+ isolement (9)];True;26.0;True;12.953367875647666
+pluie;S3_conductivite;derive;1;1.0;RF[+ coherence (10)];False;;;10.880829015544041
+pluie;S3_conductivite;derive;1;1.0;RF[13 completes];True;25.0;True;10.880829015544041
+pluie;S3_conductivite;derive;2;1.0;RF[6 univariees];True;8.0;True;13.471502590673575
+pluie;S3_conductivite;derive;2;1.0;RF[+ isolement (9)];True;16.5;True;12.953367875647666
+pluie;S3_conductivite;derive;2;1.0;RF[+ coherence (10)];True;6.5;True;10.880829015544041
+pluie;S3_conductivite;derive;2;1.0;RF[13 completes];True;14.5;True;10.880829015544041
+pluie;S3_conductivite;biais;0;1.0;RF[6 univariees];False;;;13.471502590673575
+pluie;S3_conductivite;biais;0;1.0;RF[+ isolement (9)];False;;;12.953367875647666
+pluie;S3_conductivite;biais;0;1.0;RF[+ coherence (10)];False;;;10.880829015544041
+pluie;S3_conductivite;biais;0;1.0;RF[13 completes];False;;;10.880829015544041
+pluie;S3_conductivite;biais;1;1.0;RF[6 univariees];False;;;13.471502590673575
+pluie;S3_conductivite;biais;1;1.0;RF[+ isolement (9)];False;;;12.953367875647666
+pluie;S3_conductivite;biais;1;1.0;RF[+ coherence (10)];False;;;10.880829015544041
+pluie;S3_conductivite;biais;1;1.0;RF[13 completes];False;;;10.880829015544041
+pluie;S3_conductivite;biais;2;1.0;RF[6 univariees];False;;;13.471502590673575
+pluie;S3_conductivite;biais;2;1.0;RF[+ isolement (9)];False;;;12.953367875647666
+pluie;S3_conductivite;biais;2;1.0;RF[+ coherence (10)];False;;;10.880829015544041
+pluie;S3_conductivite;biais;2;1.0;RF[13 completes];False;;;10.880829015544041
+pluie;S3_conductivite;pic;0;1.0;RF[6 univariees];True;17.5;True;13.471502590673575
+pluie;S3_conductivite;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;12.953367875647666
+pluie;S3_conductivite;pic;0;1.0;RF[+ coherence (10)];True;16.5;True;10.880829015544041
+pluie;S3_conductivite;pic;0;1.0;RF[13 completes];True;10.0;True;10.880829015544041
+pluie;S3_conductivite;pic;1;1.0;RF[6 univariees];True;21.0;True;13.471502590673575
+pluie;S3_conductivite;pic;1;1.0;RF[+ isolement (9)];True;11.0;True;12.953367875647666
+pluie;S3_conductivite;pic;1;1.0;RF[+ coherence (10)];True;18.5;True;10.880829015544041
+pluie;S3_conductivite;pic;1;1.0;RF[13 completes];False;;;10.880829015544041
+pluie;S3_conductivite;pic;2;1.0;RF[6 univariees];True;13.0;True;13.471502590673575
+pluie;S3_conductivite;pic;2;1.0;RF[+ isolement (9)];True;12.0;True;12.953367875647666
+pluie;S3_conductivite;pic;2;1.0;RF[+ coherence (10)];True;17.0;True;10.880829015544041
+pluie;S3_conductivite;pic;2;1.0;RF[13 completes];True;17.0;False;10.880829015544041
+pluie;S3_conductivite;bruit;0;1.0;RF[6 univariees];True;5.5;True;13.471502590673575
+pluie;S3_conductivite;bruit;0;1.0;RF[+ isolement (9)];True;5.5;True;12.953367875647666
+pluie;S3_conductivite;bruit;0;1.0;RF[+ coherence (10)];True;29.0;True;10.880829015544041
+pluie;S3_conductivite;bruit;0;1.0;RF[13 completes];True;5.5;True;10.880829015544041
+pluie;S3_conductivite;bruit;1;1.0;RF[6 univariees];True;21.0;True;13.471502590673575
+pluie;S3_conductivite;bruit;1;1.0;RF[+ isolement (9)];True;5.0;True;12.953367875647666
+pluie;S3_conductivite;bruit;1;1.0;RF[+ coherence (10)];True;18.5;True;10.880829015544041
+pluie;S3_conductivite;bruit;1;1.0;RF[13 completes];True;27.5;True;10.880829015544041
+pluie;S3_conductivite;bruit;2;1.0;RF[6 univariees];True;6.0;False;13.471502590673575
+pluie;S3_conductivite;bruit;2;1.0;RF[+ isolement (9)];True;5.5;True;12.953367875647666
+pluie;S3_conductivite;bruit;2;1.0;RF[+ coherence (10)];True;12.5;True;10.880829015544041
+pluie;S3_conductivite;bruit;2;1.0;RF[13 completes];True;14.5;True;10.880829015544041
+pluie;S3_conductivite;blocage;0;1.0;RF[6 univariees];True;6.0;True;13.471502590673575
+pluie;S3_conductivite;blocage;0;1.0;RF[+ isolement (9)];True;6.0;True;12.953367875647666
+pluie;S3_conductivite;blocage;0;1.0;RF[+ coherence (10)];True;6.0;True;10.880829015544041
+pluie;S3_conductivite;blocage;0;1.0;RF[13 completes];True;6.5;True;10.880829015544041
+pluie;S3_conductivite;blocage;1;1.0;RF[6 univariees];True;6.0;True;13.471502590673575
+pluie;S3_conductivite;blocage;1;1.0;RF[+ isolement (9)];True;6.0;True;12.953367875647666
+pluie;S3_conductivite;blocage;1;1.0;RF[+ coherence (10)];True;6.0;True;10.880829015544041
+pluie;S3_conductivite;blocage;1;1.0;RF[13 completes];True;6.5;True;10.880829015544041
+pluie;S3_conductivite;blocage;2;1.0;RF[6 univariees];True;25.0;True;13.471502590673575
+pluie;S3_conductivite;blocage;2;1.0;RF[+ isolement (9)];True;12.0;True;12.953367875647666
+pluie;S3_conductivite;blocage;2;1.0;RF[+ coherence (10)];True;40.0;True;10.880829015544041
+pluie;S3_conductivite;blocage;2;1.0;RF[13 completes];True;31.5;True;10.880829015544041
+pluie;S4_oxygene_dissous;derive;0;1.0;RF[6 univariees];False;;;0.0
+pluie;S4_oxygene_dissous;derive;0;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S4_oxygene_dissous;derive;0;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S4_oxygene_dissous;derive;0;1.0;RF[13 completes];False;;;1.0362694300518136
+pluie;S4_oxygene_dissous;derive;1;1.0;RF[6 univariees];True;21.5;True;0.0
+pluie;S4_oxygene_dissous;derive;1;1.0;RF[+ isolement (9)];True;21.5;True;0.0
+pluie;S4_oxygene_dissous;derive;1;1.0;RF[+ coherence (10)];True;22.5;True;0.0
+pluie;S4_oxygene_dissous;derive;1;1.0;RF[13 completes];True;32.5;True;1.0362694300518136
+pluie;S4_oxygene_dissous;derive;2;1.0;RF[6 univariees];True;32.0;True;0.0
+pluie;S4_oxygene_dissous;derive;2;1.0;RF[+ isolement (9)];True;31.0;True;0.0
+pluie;S4_oxygene_dissous;derive;2;1.0;RF[+ coherence (10)];True;31.5;True;0.0
+pluie;S4_oxygene_dissous;derive;2;1.0;RF[13 completes];True;31.0;True;1.0362694300518136
+pluie;S4_oxygene_dissous;biais;0;1.0;RF[6 univariees];True;11.5;True;0.0
+pluie;S4_oxygene_dissous;biais;0;1.0;RF[+ isolement (9)];True;18.5;False;0.0
+pluie;S4_oxygene_dissous;biais;0;1.0;RF[+ coherence (10)];True;11.5;True;0.0
+pluie;S4_oxygene_dissous;biais;0;1.0;RF[13 completes];True;9.5;True;1.0362694300518136
+pluie;S4_oxygene_dissous;biais;1;1.0;RF[6 univariees];False;;;0.0
+pluie;S4_oxygene_dissous;biais;1;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S4_oxygene_dissous;biais;1;1.0;RF[+ coherence (10)];True;39.0;True;0.0
+pluie;S4_oxygene_dissous;biais;1;1.0;RF[13 completes];True;34.0;True;1.0362694300518136
+pluie;S4_oxygene_dissous;biais;2;1.0;RF[6 univariees];False;;;0.0
+pluie;S4_oxygene_dissous;biais;2;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S4_oxygene_dissous;biais;2;1.0;RF[+ coherence (10)];True;35.0;True;0.0
+pluie;S4_oxygene_dissous;biais;2;1.0;RF[13 completes];False;;;1.0362694300518136
+pluie;S4_oxygene_dissous;pic;0;1.0;RF[6 univariees];False;;;0.0
+pluie;S4_oxygene_dissous;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+pluie;S4_oxygene_dissous;pic;0;1.0;RF[+ coherence (10)];True;22.5;False;0.0
+pluie;S4_oxygene_dissous;pic;0;1.0;RF[13 completes];True;38.5;True;1.0362694300518136
+pluie;S4_oxygene_dissous;pic;1;1.0;RF[6 univariees];True;10.0;False;0.0
+pluie;S4_oxygene_dissous;pic;1;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+pluie;S4_oxygene_dissous;pic;1;1.0;RF[+ coherence (10)];True;14.5;False;0.0
+pluie;S4_oxygene_dissous;pic;1;1.0;RF[13 completes];True;10.0;True;1.0362694300518136
+pluie;S4_oxygene_dissous;pic;2;1.0;RF[6 univariees];True;10.0;True;0.0
+pluie;S4_oxygene_dissous;pic;2;1.0;RF[+ isolement (9)];True;19.5;False;0.0
+pluie;S4_oxygene_dissous;pic;2;1.0;RF[+ coherence (10)];True;10.0;False;0.0
+pluie;S4_oxygene_dissous;pic;2;1.0;RF[13 completes];False;;;1.0362694300518136
+pluie;S4_oxygene_dissous;bruit;0;1.0;RF[6 univariees];False;;;0.0
+pluie;S4_oxygene_dissous;bruit;0;1.0;RF[+ isolement (9)];True;15.5;True;0.0
+pluie;S4_oxygene_dissous;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S4_oxygene_dissous;bruit;0;1.0;RF[13 completes];True;35.5;True;1.0362694300518136
+pluie;S4_oxygene_dissous;bruit;1;1.0;RF[6 univariees];True;12.0;False;0.0
+pluie;S4_oxygene_dissous;bruit;1;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S4_oxygene_dissous;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S4_oxygene_dissous;bruit;1;1.0;RF[13 completes];True;11.5;True;1.0362694300518136
+pluie;S4_oxygene_dissous;bruit;2;1.0;RF[6 univariees];False;;;0.0
+pluie;S4_oxygene_dissous;bruit;2;1.0;RF[+ isolement (9)];True;5.0;True;0.0
+pluie;S4_oxygene_dissous;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S4_oxygene_dissous;bruit;2;1.0;RF[13 completes];True;5.5;True;1.0362694300518136
+pluie;S4_oxygene_dissous;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+pluie;S4_oxygene_dissous;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+pluie;S4_oxygene_dissous;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+pluie;S4_oxygene_dissous;blocage;0;1.0;RF[13 completes];True;6.5;True;1.0362694300518136
+pluie;S4_oxygene_dissous;blocage;1;1.0;RF[6 univariees];True;6.5;True;0.0
+pluie;S4_oxygene_dissous;blocage;1;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+pluie;S4_oxygene_dissous;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+pluie;S4_oxygene_dissous;blocage;1;1.0;RF[13 completes];True;6.5;True;1.0362694300518136
+pluie;S4_oxygene_dissous;blocage;2;1.0;RF[6 univariees];True;6.5;True;0.0
+pluie;S4_oxygene_dissous;blocage;2;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+pluie;S4_oxygene_dissous;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+pluie;S4_oxygene_dissous;blocage;2;1.0;RF[13 completes];True;6.5;True;1.0362694300518136
+pluie;S5_redox;derive;0;1.0;RF[6 univariees];False;;;0.0
+pluie;S5_redox;derive;0;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S5_redox;derive;0;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S5_redox;derive;0;1.0;RF[13 completes];True;26.0;False;0.0
+pluie;S5_redox;derive;1;1.0;RF[6 univariees];True;37.0;True;0.0
+pluie;S5_redox;derive;1;1.0;RF[+ isolement (9)];True;39.5;True;0.0
+pluie;S5_redox;derive;1;1.0;RF[+ coherence (10)];True;39.0;True;0.0
+pluie;S5_redox;derive;1;1.0;RF[13 completes];True;36.5;True;0.0
+pluie;S5_redox;derive;2;1.0;RF[6 univariees];True;35.5;True;0.0
+pluie;S5_redox;derive;2;1.0;RF[+ isolement (9)];True;33.5;True;0.0
+pluie;S5_redox;derive;2;1.0;RF[+ coherence (10)];True;35.0;True;0.0
+pluie;S5_redox;derive;2;1.0;RF[13 completes];True;33.5;False;0.0
+pluie;S5_redox;biais;0;1.0;RF[6 univariees];True;17.0;True;0.0
+pluie;S5_redox;biais;0;1.0;RF[+ isolement (9)];True;17.5;True;0.0
+pluie;S5_redox;biais;0;1.0;RF[+ coherence (10)];True;16.5;True;0.0
+pluie;S5_redox;biais;0;1.0;RF[13 completes];True;16.0;True;0.0
+pluie;S5_redox;biais;1;1.0;RF[6 univariees];False;;;0.0
+pluie;S5_redox;biais;1;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S5_redox;biais;1;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S5_redox;biais;1;1.0;RF[13 completes];False;;;0.0
+pluie;S5_redox;biais;2;1.0;RF[6 univariees];False;;;0.0
+pluie;S5_redox;biais;2;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S5_redox;biais;2;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S5_redox;biais;2;1.0;RF[13 completes];False;;;0.0
+pluie;S5_redox;pic;0;1.0;RF[6 univariees];False;;;0.0
+pluie;S5_redox;pic;0;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S5_redox;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S5_redox;pic;0;1.0;RF[13 completes];False;;;0.0
+pluie;S5_redox;pic;1;1.0;RF[6 univariees];False;;;0.0
+pluie;S5_redox;pic;1;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S5_redox;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S5_redox;pic;1;1.0;RF[13 completes];False;;;0.0
+pluie;S5_redox;pic;2;1.0;RF[6 univariees];False;;;0.0
+pluie;S5_redox;pic;2;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S5_redox;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S5_redox;pic;2;1.0;RF[13 completes];False;;;0.0
+pluie;S5_redox;bruit;0;1.0;RF[6 univariees];False;;;0.0
+pluie;S5_redox;bruit;0;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S5_redox;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S5_redox;bruit;0;1.0;RF[13 completes];False;;;0.0
+pluie;S5_redox;bruit;1;1.0;RF[6 univariees];False;;;0.0
+pluie;S5_redox;bruit;1;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S5_redox;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S5_redox;bruit;1;1.0;RF[13 completes];False;;;0.0
+pluie;S5_redox;bruit;2;1.0;RF[6 univariees];False;;;0.0
+pluie;S5_redox;bruit;2;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S5_redox;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S5_redox;bruit;2;1.0;RF[13 completes];False;;;0.0
+pluie;S5_redox;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+pluie;S5_redox;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+pluie;S5_redox;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+pluie;S5_redox;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+pluie;S5_redox;blocage;1;1.0;RF[6 univariees];True;6.0;True;0.0
+pluie;S5_redox;blocage;1;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+pluie;S5_redox;blocage;1;1.0;RF[+ coherence (10)];True;6.0;True;0.0
+pluie;S5_redox;blocage;1;1.0;RF[13 completes];True;6.0;True;0.0
+pluie;S5_redox;blocage;2;1.0;RF[6 univariees];True;6.0;True;0.0
+pluie;S5_redox;blocage;2;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+pluie;S5_redox;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+pluie;S5_redox;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+pluie;S7_niveau;derive;0;1.0;RF[6 univariees];False;;;0.0
+pluie;S7_niveau;derive;0;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S7_niveau;derive;0;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S7_niveau;derive;0;1.0;RF[13 completes];True;15.5;True;0.0
+pluie;S7_niveau;derive;1;1.0;RF[6 univariees];False;;;0.0
+pluie;S7_niveau;derive;1;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S7_niveau;derive;1;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S7_niveau;derive;1;1.0;RF[13 completes];False;;;0.0
+pluie;S7_niveau;derive;2;1.0;RF[6 univariees];True;35.5;True;0.0
+pluie;S7_niveau;derive;2;1.0;RF[+ isolement (9)];True;35.5;True;0.0
+pluie;S7_niveau;derive;2;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S7_niveau;derive;2;1.0;RF[13 completes];False;;;0.0
+pluie;S7_niveau;biais;0;1.0;RF[6 univariees];True;6.5;True;0.0
+pluie;S7_niveau;biais;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+pluie;S7_niveau;biais;0;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S7_niveau;biais;0;1.0;RF[13 completes];False;;;0.0
+pluie;S7_niveau;biais;1;1.0;RF[6 univariees];True;8.0;True;0.0
+pluie;S7_niveau;biais;1;1.0;RF[+ isolement (9)];True;7.0;True;0.0
+pluie;S7_niveau;biais;1;1.0;RF[+ coherence (10)];True;32.0;True;0.0
+pluie;S7_niveau;biais;1;1.0;RF[13 completes];True;32.0;True;0.0
+pluie;S7_niveau;biais;2;1.0;RF[6 univariees];False;;;0.0
+pluie;S7_niveau;biais;2;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S7_niveau;biais;2;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S7_niveau;biais;2;1.0;RF[13 completes];True;1.0;True;0.0
+pluie;S7_niveau;pic;0;1.0;RF[6 univariees];False;;;0.0
+pluie;S7_niveau;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+pluie;S7_niveau;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S7_niveau;pic;0;1.0;RF[13 completes];False;;;0.0
+pluie;S7_niveau;pic;1;1.0;RF[6 univariees];True;19.5;True;0.0
+pluie;S7_niveau;pic;1;1.0;RF[+ isolement (9)];True;19.5;True;0.0
+pluie;S7_niveau;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S7_niveau;pic;1;1.0;RF[13 completes];False;;;0.0
+pluie;S7_niveau;pic;2;1.0;RF[6 univariees];True;10.0;False;0.0
+pluie;S7_niveau;pic;2;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+pluie;S7_niveau;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S7_niveau;pic;2;1.0;RF[13 completes];False;;;0.0
+pluie;S7_niveau;bruit;0;1.0;RF[6 univariees];False;;;0.0
+pluie;S7_niveau;bruit;0;1.0;RF[+ isolement (9)];True;30.0;True;0.0
+pluie;S7_niveau;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S7_niveau;bruit;0;1.0;RF[13 completes];False;;;0.0
+pluie;S7_niveau;bruit;1;1.0;RF[6 univariees];False;;;0.0
+pluie;S7_niveau;bruit;1;1.0;RF[+ isolement (9)];True;24.5;False;0.0
+pluie;S7_niveau;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S7_niveau;bruit;1;1.0;RF[13 completes];True;11.5;True;0.0
+pluie;S7_niveau;bruit;2;1.0;RF[6 univariees];False;;;0.0
+pluie;S7_niveau;bruit;2;1.0;RF[+ isolement (9)];False;;;0.0
+pluie;S7_niveau;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+pluie;S7_niveau;bruit;2;1.0;RF[13 completes];False;;;0.0
+pluie;S7_niveau;blocage;0;1.0;RF[6 univariees];True;7.0;True;0.0
+pluie;S7_niveau;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+pluie;S7_niveau;blocage;0;1.0;RF[+ coherence (10)];True;7.5;True;0.0
+pluie;S7_niveau;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+pluie;S7_niveau;blocage;1;1.0;RF[6 univariees];True;6.5;True;0.0
+pluie;S7_niveau;blocage;1;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+pluie;S7_niveau;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+pluie;S7_niveau;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+pluie;S7_niveau;blocage;2;1.0;RF[6 univariees];True;6.5;True;0.0
+pluie;S7_niveau;blocage;2;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+pluie;S7_niveau;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+pluie;S7_niveau;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+hiver;S1_temperature;derive;0;1.0;RF[6 univariees];False;;;3.6269430051813467
+hiver;S1_temperature;derive;0;1.0;RF[+ isolement (9)];True;21.0;True;0.5181347150259068
+hiver;S1_temperature;derive;0;1.0;RF[+ coherence (10)];False;;;2.072538860103627
+hiver;S1_temperature;derive;0;1.0;RF[13 completes];False;;;0.5181347150259068
+hiver;S1_temperature;derive;1;1.0;RF[6 univariees];True;31.5;True;3.6269430051813467
+hiver;S1_temperature;derive;1;1.0;RF[+ isolement (9)];False;;;0.5181347150259068
+hiver;S1_temperature;derive;1;1.0;RF[+ coherence (10)];False;;;2.072538860103627
+hiver;S1_temperature;derive;1;1.0;RF[13 completes];False;;;0.5181347150259068
+hiver;S1_temperature;derive;2;1.0;RF[6 univariees];False;;;3.6269430051813467
+hiver;S1_temperature;derive;2;1.0;RF[+ isolement (9)];False;;;0.5181347150259068
+hiver;S1_temperature;derive;2;1.0;RF[+ coherence (10)];True;18.0;True;2.072538860103627
+hiver;S1_temperature;derive;2;1.0;RF[13 completes];True;18.0;True;0.5181347150259068
+hiver;S1_temperature;biais;0;1.0;RF[6 univariees];False;;;3.6269430051813467
+hiver;S1_temperature;biais;0;1.0;RF[+ isolement (9)];True;48.5;True;0.5181347150259068
+hiver;S1_temperature;biais;0;1.0;RF[+ coherence (10)];True;46.5;True;2.072538860103627
+hiver;S1_temperature;biais;0;1.0;RF[13 completes];True;45.5;True;0.5181347150259068
+hiver;S1_temperature;biais;1;1.0;RF[6 univariees];False;;;3.6269430051813467
+hiver;S1_temperature;biais;1;1.0;RF[+ isolement (9)];False;;;0.5181347150259068
+hiver;S1_temperature;biais;1;1.0;RF[+ coherence (10)];True;21.0;True;2.072538860103627
+hiver;S1_temperature;biais;1;1.0;RF[13 completes];True;18.5;True;0.5181347150259068
+hiver;S1_temperature;biais;2;1.0;RF[6 univariees];False;;;3.6269430051813467
+hiver;S1_temperature;biais;2;1.0;RF[+ isolement (9)];False;;;0.5181347150259068
+hiver;S1_temperature;biais;2;1.0;RF[+ coherence (10)];False;;;2.072538860103627
+hiver;S1_temperature;biais;2;1.0;RF[13 completes];False;;;0.5181347150259068
+hiver;S1_temperature;pic;0;1.0;RF[6 univariees];False;;;3.6269430051813467
+hiver;S1_temperature;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.5181347150259068
+hiver;S1_temperature;pic;0;1.0;RF[+ coherence (10)];False;;;2.072538860103627
+hiver;S1_temperature;pic;0;1.0;RF[13 completes];True;19.5;True;0.5181347150259068
+hiver;S1_temperature;pic;1;1.0;RF[6 univariees];True;10.0;True;3.6269430051813467
+hiver;S1_temperature;pic;1;1.0;RF[+ isolement (9)];True;10.0;True;0.5181347150259068
+hiver;S1_temperature;pic;1;1.0;RF[+ coherence (10)];False;;;2.072538860103627
+hiver;S1_temperature;pic;1;1.0;RF[13 completes];True;10.0;True;0.5181347150259068
+hiver;S1_temperature;pic;2;1.0;RF[6 univariees];False;;;3.6269430051813467
+hiver;S1_temperature;pic;2;1.0;RF[+ isolement (9)];True;10.0;True;0.5181347150259068
+hiver;S1_temperature;pic;2;1.0;RF[+ coherence (10)];False;;;2.072538860103627
+hiver;S1_temperature;pic;2;1.0;RF[13 completes];False;;;0.5181347150259068
+hiver;S1_temperature;bruit;0;1.0;RF[6 univariees];True;1.0;True;3.6269430051813467
+hiver;S1_temperature;bruit;0;1.0;RF[+ isolement (9)];True;1.0;True;0.5181347150259068
+hiver;S1_temperature;bruit;0;1.0;RF[+ coherence (10)];True;5.5;True;2.072538860103627
+hiver;S1_temperature;bruit;0;1.0;RF[13 completes];True;1.0;True;0.5181347150259068
+hiver;S1_temperature;bruit;1;1.0;RF[6 univariees];True;4.5;True;3.6269430051813467
+hiver;S1_temperature;bruit;1;1.0;RF[+ isolement (9)];True;1.5;True;0.5181347150259068
+hiver;S1_temperature;bruit;1;1.0;RF[+ coherence (10)];True;28.5;True;2.072538860103627
+hiver;S1_temperature;bruit;1;1.0;RF[13 completes];True;4.5;True;0.5181347150259068
+hiver;S1_temperature;bruit;2;1.0;RF[6 univariees];True;7.0;True;3.6269430051813467
+hiver;S1_temperature;bruit;2;1.0;RF[+ isolement (9)];True;1.0;True;0.5181347150259068
+hiver;S1_temperature;bruit;2;1.0;RF[+ coherence (10)];True;16.0;True;2.072538860103627
+hiver;S1_temperature;bruit;2;1.0;RF[13 completes];True;10.5;True;0.5181347150259068
+hiver;S1_temperature;blocage;0;1.0;RF[6 univariees];True;6.5;True;3.6269430051813467
+hiver;S1_temperature;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;0.5181347150259068
+hiver;S1_temperature;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;2.072538860103627
+hiver;S1_temperature;blocage;0;1.0;RF[13 completes];True;6.5;True;0.5181347150259068
+hiver;S1_temperature;blocage;1;1.0;RF[6 univariees];True;6.5;True;3.6269430051813467
+hiver;S1_temperature;blocage;1;1.0;RF[+ isolement (9)];True;6.5;True;0.5181347150259068
+hiver;S1_temperature;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;2.072538860103627
+hiver;S1_temperature;blocage;1;1.0;RF[13 completes];True;6.5;True;0.5181347150259068
+hiver;S1_temperature;blocage;2;1.0;RF[6 univariees];True;15.0;True;3.6269430051813467
+hiver;S1_temperature;blocage;2;1.0;RF[+ isolement (9)];True;7.0;True;0.5181347150259068
+hiver;S1_temperature;blocage;2;1.0;RF[+ coherence (10)];True;16.5;True;2.072538860103627
+hiver;S1_temperature;blocage;2;1.0;RF[13 completes];True;7.0;True;0.5181347150259068
+hiver;S2_ph;derive;0;1.0;RF[6 univariees];False;;;0.0
+hiver;S2_ph;derive;0;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S2_ph;derive;0;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S2_ph;derive;0;1.0;RF[13 completes];False;;;0.0
+hiver;S2_ph;derive;1;1.0;RF[6 univariees];True;18.5;True;0.0
+hiver;S2_ph;derive;1;1.0;RF[+ isolement (9)];True;31.5;False;0.0
+hiver;S2_ph;derive;1;1.0;RF[+ coherence (10)];True;36.0;True;0.0
+hiver;S2_ph;derive;1;1.0;RF[13 completes];True;34.0;True;0.0
+hiver;S2_ph;derive;2;1.0;RF[6 univariees];True;12.5;True;0.0
+hiver;S2_ph;derive;2;1.0;RF[+ isolement (9)];True;28.0;True;0.0
+hiver;S2_ph;derive;2;1.0;RF[+ coherence (10)];True;31.0;True;0.0
+hiver;S2_ph;derive;2;1.0;RF[13 completes];True;30.0;True;0.0
+hiver;S2_ph;biais;0;1.0;RF[6 univariees];False;;;0.0
+hiver;S2_ph;biais;0;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S2_ph;biais;0;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S2_ph;biais;0;1.0;RF[13 completes];False;;;0.0
+hiver;S2_ph;biais;1;1.0;RF[6 univariees];False;;;0.0
+hiver;S2_ph;biais;1;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S2_ph;biais;1;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S2_ph;biais;1;1.0;RF[13 completes];False;;;0.0
+hiver;S2_ph;biais;2;1.0;RF[6 univariees];False;;;0.0
+hiver;S2_ph;biais;2;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S2_ph;biais;2;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S2_ph;biais;2;1.0;RF[13 completes];False;;;0.0
+hiver;S2_ph;pic;0;1.0;RF[6 univariees];False;;;0.0
+hiver;S2_ph;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+hiver;S2_ph;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S2_ph;pic;0;1.0;RF[13 completes];True;10.0;True;0.0
+hiver;S2_ph;pic;1;1.0;RF[6 univariees];True;19.5;True;0.0
+hiver;S2_ph;pic;1;1.0;RF[+ isolement (9)];True;19.5;True;0.0
+hiver;S2_ph;pic;1;1.0;RF[+ coherence (10)];True;19.5;True;0.0
+hiver;S2_ph;pic;1;1.0;RF[13 completes];True;19.5;True;0.0
+hiver;S2_ph;pic;2;1.0;RF[6 univariees];True;19.5;True;0.0
+hiver;S2_ph;pic;2;1.0;RF[+ isolement (9)];True;19.5;True;0.0
+hiver;S2_ph;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S2_ph;pic;2;1.0;RF[13 completes];True;19.5;True;0.0
+hiver;S2_ph;bruit;0;1.0;RF[6 univariees];False;;;0.0
+hiver;S2_ph;bruit;0;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S2_ph;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S2_ph;bruit;0;1.0;RF[13 completes];False;;;0.0
+hiver;S2_ph;bruit;1;1.0;RF[6 univariees];False;;;0.0
+hiver;S2_ph;bruit;1;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S2_ph;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S2_ph;bruit;1;1.0;RF[13 completes];False;;;0.0
+hiver;S2_ph;bruit;2;1.0;RF[6 univariees];False;;;0.0
+hiver;S2_ph;bruit;2;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S2_ph;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S2_ph;bruit;2;1.0;RF[13 completes];False;;;0.0
+hiver;S2_ph;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+hiver;S2_ph;blocage;0;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+hiver;S2_ph;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+hiver;S2_ph;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+hiver;S2_ph;blocage;1;1.0;RF[6 univariees];True;6.5;True;0.0
+hiver;S2_ph;blocage;1;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+hiver;S2_ph;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+hiver;S2_ph;blocage;1;1.0;RF[13 completes];True;6.0;True;0.0
+hiver;S2_ph;blocage;2;1.0;RF[6 univariees];True;6.0;True;0.0
+hiver;S2_ph;blocage;2;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+hiver;S2_ph;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+hiver;S2_ph;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+hiver;S3_conductivite;derive;0;1.0;RF[6 univariees];False;;;0.0
+hiver;S3_conductivite;derive;0;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S3_conductivite;derive;0;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S3_conductivite;derive;0;1.0;RF[13 completes];False;;;0.0
+hiver;S3_conductivite;derive;1;1.0;RF[6 univariees];True;23.0;True;0.0
+hiver;S3_conductivite;derive;1;1.0;RF[+ isolement (9)];True;21.0;True;0.0
+hiver;S3_conductivite;derive;1;1.0;RF[+ coherence (10)];True;29.0;True;0.0
+hiver;S3_conductivite;derive;1;1.0;RF[13 completes];True;24.0;True;0.0
+hiver;S3_conductivite;derive;2;1.0;RF[6 univariees];True;20.5;True;0.0
+hiver;S3_conductivite;derive;2;1.0;RF[+ isolement (9)];True;21.5;True;0.0
+hiver;S3_conductivite;derive;2;1.0;RF[+ coherence (10)];True;43.0;True;0.0
+hiver;S3_conductivite;derive;2;1.0;RF[13 completes];True;44.0;True;0.0
+hiver;S3_conductivite;biais;0;1.0;RF[6 univariees];False;;;0.0
+hiver;S3_conductivite;biais;0;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S3_conductivite;biais;0;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S3_conductivite;biais;0;1.0;RF[13 completes];True;8.0;True;0.0
+hiver;S3_conductivite;biais;1;1.0;RF[6 univariees];True;15.5;True;0.0
+hiver;S3_conductivite;biais;1;1.0;RF[+ isolement (9)];True;15.5;True;0.0
+hiver;S3_conductivite;biais;1;1.0;RF[+ coherence (10)];True;15.0;True;0.0
+hiver;S3_conductivite;biais;1;1.0;RF[13 completes];True;15.0;True;0.0
+hiver;S3_conductivite;biais;2;1.0;RF[6 univariees];True;9.5;True;0.0
+hiver;S3_conductivite;biais;2;1.0;RF[+ isolement (9)];True;9.5;True;0.0
+hiver;S3_conductivite;biais;2;1.0;RF[+ coherence (10)];True;12.0;True;0.0
+hiver;S3_conductivite;biais;2;1.0;RF[13 completes];True;46.0;True;0.0
+hiver;S3_conductivite;pic;0;1.0;RF[6 univariees];False;;;0.0
+hiver;S3_conductivite;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+hiver;S3_conductivite;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S3_conductivite;pic;0;1.0;RF[13 completes];True;14.0;True;0.0
+hiver;S3_conductivite;pic;1;1.0;RF[6 univariees];False;;;0.0
+hiver;S3_conductivite;pic;1;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+hiver;S3_conductivite;pic;1;1.0;RF[+ coherence (10)];True;10.0;True;0.0
+hiver;S3_conductivite;pic;1;1.0;RF[13 completes];True;10.0;True;0.0
+hiver;S3_conductivite;pic;2;1.0;RF[6 univariees];False;;;0.0
+hiver;S3_conductivite;pic;2;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+hiver;S3_conductivite;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S3_conductivite;pic;2;1.0;RF[13 completes];True;10.0;True;0.0
+hiver;S3_conductivite;bruit;0;1.0;RF[6 univariees];True;6.5;True;0.0
+hiver;S3_conductivite;bruit;0;1.0;RF[+ isolement (9)];True;2.5;True;0.0
+hiver;S3_conductivite;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S3_conductivite;bruit;0;1.0;RF[13 completes];True;2.5;True;0.0
+hiver;S3_conductivite;bruit;1;1.0;RF[6 univariees];True;1.0;True;0.0
+hiver;S3_conductivite;bruit;1;1.0;RF[+ isolement (9)];True;1.0;True;0.0
+hiver;S3_conductivite;bruit;1;1.0;RF[+ coherence (10)];True;1.0;True;0.0
+hiver;S3_conductivite;bruit;1;1.0;RF[13 completes];True;1.0;True;0.0
+hiver;S3_conductivite;bruit;2;1.0;RF[6 univariees];True;4.5;True;0.0
+hiver;S3_conductivite;bruit;2;1.0;RF[+ isolement (9)];True;4.5;True;0.0
+hiver;S3_conductivite;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S3_conductivite;bruit;2;1.0;RF[13 completes];True;8.0;True;0.0
+hiver;S3_conductivite;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+hiver;S3_conductivite;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+hiver;S3_conductivite;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+hiver;S3_conductivite;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+hiver;S3_conductivite;blocage;1;1.0;RF[6 univariees];True;6.0;True;0.0
+hiver;S3_conductivite;blocage;1;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+hiver;S3_conductivite;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+hiver;S3_conductivite;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+hiver;S3_conductivite;blocage;2;1.0;RF[6 univariees];True;6.0;True;0.0
+hiver;S3_conductivite;blocage;2;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+hiver;S3_conductivite;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+hiver;S3_conductivite;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+hiver;S4_oxygene_dissous;derive;0;1.0;RF[6 univariees];True;29.5;True;0.0
+hiver;S4_oxygene_dissous;derive;0;1.0;RF[+ isolement (9)];True;26.0;True;0.0
+hiver;S4_oxygene_dissous;derive;0;1.0;RF[+ coherence (10)];True;24.5;True;0.0
+hiver;S4_oxygene_dissous;derive;0;1.0;RF[13 completes];True;24.5;True;1.0362694300518136
+hiver;S4_oxygene_dissous;derive;1;1.0;RF[6 univariees];True;36.0;True;0.0
+hiver;S4_oxygene_dissous;derive;1;1.0;RF[+ isolement (9)];True;37.5;True;0.0
+hiver;S4_oxygene_dissous;derive;1;1.0;RF[+ coherence (10)];True;37.0;True;0.0
+hiver;S4_oxygene_dissous;derive;1;1.0;RF[13 completes];True;33.0;False;1.0362694300518136
+hiver;S4_oxygene_dissous;derive;2;1.0;RF[6 univariees];False;;;0.0
+hiver;S4_oxygene_dissous;derive;2;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S4_oxygene_dissous;derive;2;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S4_oxygene_dissous;derive;2;1.0;RF[13 completes];False;;;1.0362694300518136
+hiver;S4_oxygene_dissous;biais;0;1.0;RF[6 univariees];False;;;0.0
+hiver;S4_oxygene_dissous;biais;0;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S4_oxygene_dissous;biais;0;1.0;RF[+ coherence (10)];True;42.0;True;0.0
+hiver;S4_oxygene_dissous;biais;0;1.0;RF[13 completes];True;13.5;True;1.0362694300518136
+hiver;S4_oxygene_dissous;biais;1;1.0;RF[6 univariees];True;11.0;True;0.0
+hiver;S4_oxygene_dissous;biais;1;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S4_oxygene_dissous;biais;1;1.0;RF[+ coherence (10)];True;11.0;True;0.0
+hiver;S4_oxygene_dissous;biais;1;1.0;RF[13 completes];True;11.5;True;1.0362694300518136
+hiver;S4_oxygene_dissous;biais;2;1.0;RF[6 univariees];True;29.5;True;0.0
+hiver;S4_oxygene_dissous;biais;2;1.0;RF[+ isolement (9)];True;11.5;True;0.0
+hiver;S4_oxygene_dissous;biais;2;1.0;RF[+ coherence (10)];True;12.0;True;0.0
+hiver;S4_oxygene_dissous;biais;2;1.0;RF[13 completes];True;11.0;False;1.0362694300518136
+hiver;S4_oxygene_dissous;pic;0;1.0;RF[6 univariees];True;19.5;True;0.0
+hiver;S4_oxygene_dissous;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+hiver;S4_oxygene_dissous;pic;0;1.0;RF[+ coherence (10)];True;19.5;True;0.0
+hiver;S4_oxygene_dissous;pic;0;1.0;RF[13 completes];True;10.0;True;1.0362694300518136
+hiver;S4_oxygene_dissous;pic;1;1.0;RF[6 univariees];True;10.0;True;0.0
+hiver;S4_oxygene_dissous;pic;1;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+hiver;S4_oxygene_dissous;pic;1;1.0;RF[+ coherence (10)];True;19.5;True;0.0
+hiver;S4_oxygene_dissous;pic;1;1.0;RF[13 completes];True;10.0;True;1.0362694300518136
+hiver;S4_oxygene_dissous;pic;2;1.0;RF[6 univariees];True;10.0;True;0.0
+hiver;S4_oxygene_dissous;pic;2;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+hiver;S4_oxygene_dissous;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S4_oxygene_dissous;pic;2;1.0;RF[13 completes];True;10.0;True;1.0362694300518136
+hiver;S4_oxygene_dissous;bruit;0;1.0;RF[6 univariees];False;;;0.0
+hiver;S4_oxygene_dissous;bruit;0;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S4_oxygene_dissous;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S4_oxygene_dissous;bruit;0;1.0;RF[13 completes];False;;;1.0362694300518136
+hiver;S4_oxygene_dissous;bruit;1;1.0;RF[6 univariees];False;;;0.0
+hiver;S4_oxygene_dissous;bruit;1;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S4_oxygene_dissous;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S4_oxygene_dissous;bruit;1;1.0;RF[13 completes];False;;;1.0362694300518136
+hiver;S4_oxygene_dissous;bruit;2;1.0;RF[6 univariees];False;;;0.0
+hiver;S4_oxygene_dissous;bruit;2;1.0;RF[+ isolement (9)];True;5.5;True;0.0
+hiver;S4_oxygene_dissous;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S4_oxygene_dissous;bruit;2;1.0;RF[13 completes];True;5.0;True;1.0362694300518136
+hiver;S4_oxygene_dissous;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+hiver;S4_oxygene_dissous;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+hiver;S4_oxygene_dissous;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+hiver;S4_oxygene_dissous;blocage;0;1.0;RF[13 completes];True;6.5;True;1.0362694300518136
+hiver;S4_oxygene_dissous;blocage;1;1.0;RF[6 univariees];True;6.0;True;0.0
+hiver;S4_oxygene_dissous;blocage;1;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+hiver;S4_oxygene_dissous;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+hiver;S4_oxygene_dissous;blocage;1;1.0;RF[13 completes];True;6.0;True;1.0362694300518136
+hiver;S4_oxygene_dissous;blocage;2;1.0;RF[6 univariees];True;6.5;True;0.0
+hiver;S4_oxygene_dissous;blocage;2;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+hiver;S4_oxygene_dissous;blocage;2;1.0;RF[+ coherence (10)];True;6.0;True;0.0
+hiver;S4_oxygene_dissous;blocage;2;1.0;RF[13 completes];True;6.5;True;1.0362694300518136
+hiver;S5_redox;derive;0;1.0;RF[6 univariees];True;29.5;True;0.0
+hiver;S5_redox;derive;0;1.0;RF[+ isolement (9)];True;40.0;True;0.0
+hiver;S5_redox;derive;0;1.0;RF[+ coherence (10)];True;43.0;True;0.0
+hiver;S5_redox;derive;0;1.0;RF[13 completes];True;37.0;False;0.0
+hiver;S5_redox;derive;1;1.0;RF[6 univariees];True;39.5;True;0.0
+hiver;S5_redox;derive;1;1.0;RF[+ isolement (9)];True;33.5;True;0.0
+hiver;S5_redox;derive;1;1.0;RF[+ coherence (10)];True;38.5;True;0.0
+hiver;S5_redox;derive;1;1.0;RF[13 completes];True;32.0;False;0.0
+hiver;S5_redox;derive;2;1.0;RF[6 univariees];True;36.0;True;0.0
+hiver;S5_redox;derive;2;1.0;RF[+ isolement (9)];True;35.5;True;0.0
+hiver;S5_redox;derive;2;1.0;RF[+ coherence (10)];True;35.5;True;0.0
+hiver;S5_redox;derive;2;1.0;RF[13 completes];True;27.5;True;0.0
+hiver;S5_redox;biais;0;1.0;RF[6 univariees];True;6.5;True;0.0
+hiver;S5_redox;biais;0;1.0;RF[+ isolement (9)];True;20.0;True;0.0
+hiver;S5_redox;biais;0;1.0;RF[+ coherence (10)];True;5.0;True;0.0
+hiver;S5_redox;biais;0;1.0;RF[13 completes];True;11.5;True;0.0
+hiver;S5_redox;biais;1;1.0;RF[6 univariees];True;12.5;True;0.0
+hiver;S5_redox;biais;1;1.0;RF[+ isolement (9)];True;16.5;False;0.0
+hiver;S5_redox;biais;1;1.0;RF[+ coherence (10)];True;12.0;True;0.0
+hiver;S5_redox;biais;1;1.0;RF[13 completes];True;12.5;True;0.0
+hiver;S5_redox;biais;2;1.0;RF[6 univariees];False;;;0.0
+hiver;S5_redox;biais;2;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S5_redox;biais;2;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S5_redox;biais;2;1.0;RF[13 completes];True;5.5;True;0.0
+hiver;S5_redox;pic;0;1.0;RF[6 univariees];False;;;0.0
+hiver;S5_redox;pic;0;1.0;RF[+ isolement (9)];True;19.5;True;0.0
+hiver;S5_redox;pic;0;1.0;RF[+ coherence (10)];True;19.5;True;0.0
+hiver;S5_redox;pic;0;1.0;RF[13 completes];True;19.5;True;0.0
+hiver;S5_redox;pic;1;1.0;RF[6 univariees];False;;;0.0
+hiver;S5_redox;pic;1;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S5_redox;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S5_redox;pic;1;1.0;RF[13 completes];False;;;0.0
+hiver;S5_redox;pic;2;1.0;RF[6 univariees];False;;;0.0
+hiver;S5_redox;pic;2;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S5_redox;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S5_redox;pic;2;1.0;RF[13 completes];False;;;0.0
+hiver;S5_redox;bruit;0;1.0;RF[6 univariees];False;;;0.0
+hiver;S5_redox;bruit;0;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S5_redox;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S5_redox;bruit;0;1.0;RF[13 completes];False;;;0.0
+hiver;S5_redox;bruit;1;1.0;RF[6 univariees];False;;;0.0
+hiver;S5_redox;bruit;1;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S5_redox;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S5_redox;bruit;1;1.0;RF[13 completes];False;;;0.0
+hiver;S5_redox;bruit;2;1.0;RF[6 univariees];False;;;0.0
+hiver;S5_redox;bruit;2;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S5_redox;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S5_redox;bruit;2;1.0;RF[13 completes];False;;;0.0
+hiver;S5_redox;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+hiver;S5_redox;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+hiver;S5_redox;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+hiver;S5_redox;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+hiver;S5_redox;blocage;1;1.0;RF[6 univariees];True;6.0;True;0.0
+hiver;S5_redox;blocage;1;1.0;RF[+ isolement (9)];True;6.0;True;0.0
+hiver;S5_redox;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+hiver;S5_redox;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+hiver;S5_redox;blocage;2;1.0;RF[6 univariees];True;6.5;True;0.0
+hiver;S5_redox;blocage;2;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+hiver;S5_redox;blocage;2;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+hiver;S5_redox;blocage;2;1.0;RF[13 completes];True;6.5;True;0.0
+hiver;S7_niveau;derive;0;1.0;RF[6 univariees];True;22.5;False;0.0
+hiver;S7_niveau;derive;0;1.0;RF[+ isolement (9)];True;36.5;True;0.0
+hiver;S7_niveau;derive;0;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S7_niveau;derive;0;1.0;RF[13 completes];True;47.0;True;0.0
+hiver;S7_niveau;derive;1;1.0;RF[6 univariees];True;24.5;True;0.0
+hiver;S7_niveau;derive;1;1.0;RF[+ isolement (9)];True;30.0;True;0.0
+hiver;S7_niveau;derive;1;1.0;RF[+ coherence (10)];True;23.0;True;0.0
+hiver;S7_niveau;derive;1;1.0;RF[13 completes];True;39.5;True;0.0
+hiver;S7_niveau;derive;2;1.0;RF[6 univariees];True;18.0;True;0.0
+hiver;S7_niveau;derive;2;1.0;RF[+ isolement (9)];True;24.5;True;0.0
+hiver;S7_niveau;derive;2;1.0;RF[+ coherence (10)];True;34.5;True;0.0
+hiver;S7_niveau;derive;2;1.0;RF[13 completes];True;29.5;True;0.0
+hiver;S7_niveau;biais;0;1.0;RF[6 univariees];True;10.5;True;0.0
+hiver;S7_niveau;biais;0;1.0;RF[+ isolement (9)];True;22.0;True;0.0
+hiver;S7_niveau;biais;0;1.0;RF[+ coherence (10)];True;37.5;True;0.0
+hiver;S7_niveau;biais;0;1.0;RF[13 completes];True;36.5;False;0.0
+hiver;S7_niveau;biais;1;1.0;RF[6 univariees];False;;;0.0
+hiver;S7_niveau;biais;1;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S7_niveau;biais;1;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S7_niveau;biais;1;1.0;RF[13 completes];False;;;0.0
+hiver;S7_niveau;biais;2;1.0;RF[6 univariees];False;;;0.0
+hiver;S7_niveau;biais;2;1.0;RF[+ isolement (9)];False;;;0.0
+hiver;S7_niveau;biais;2;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S7_niveau;biais;2;1.0;RF[13 completes];False;;;0.0
+hiver;S7_niveau;pic;0;1.0;RF[6 univariees];True;10.0;True;0.0
+hiver;S7_niveau;pic;0;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+hiver;S7_niveau;pic;0;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S7_niveau;pic;0;1.0;RF[13 completes];False;;;0.0
+hiver;S7_niveau;pic;1;1.0;RF[6 univariees];True;10.0;True;0.0
+hiver;S7_niveau;pic;1;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+hiver;S7_niveau;pic;1;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S7_niveau;pic;1;1.0;RF[13 completes];True;38.5;True;0.0
+hiver;S7_niveau;pic;2;1.0;RF[6 univariees];True;10.0;True;0.0
+hiver;S7_niveau;pic;2;1.0;RF[+ isolement (9)];True;10.0;True;0.0
+hiver;S7_niveau;pic;2;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S7_niveau;pic;2;1.0;RF[13 completes];False;;;0.0
+hiver;S7_niveau;bruit;0;1.0;RF[6 univariees];True;12.0;True;0.0
+hiver;S7_niveau;bruit;0;1.0;RF[+ isolement (9)];True;9.0;True;0.0
+hiver;S7_niveau;bruit;0;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S7_niveau;bruit;0;1.0;RF[13 completes];False;;;0.0
+hiver;S7_niveau;bruit;1;1.0;RF[6 univariees];True;6.5;True;0.0
+hiver;S7_niveau;bruit;1;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+hiver;S7_niveau;bruit;1;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S7_niveau;bruit;1;1.0;RF[13 completes];False;;;0.0
+hiver;S7_niveau;bruit;2;1.0;RF[6 univariees];True;27.5;False;0.0
+hiver;S7_niveau;bruit;2;1.0;RF[+ isolement (9)];True;5.5;True;0.0
+hiver;S7_niveau;bruit;2;1.0;RF[+ coherence (10)];False;;;0.0
+hiver;S7_niveau;bruit;2;1.0;RF[13 completes];False;;;0.0
+hiver;S7_niveau;blocage;0;1.0;RF[6 univariees];True;6.5;True;0.0
+hiver;S7_niveau;blocage;0;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+hiver;S7_niveau;blocage;0;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+hiver;S7_niveau;blocage;0;1.0;RF[13 completes];True;6.5;True;0.0
+hiver;S7_niveau;blocage;1;1.0;RF[6 univariees];True;6.0;True;0.0
+hiver;S7_niveau;blocage;1;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+hiver;S7_niveau;blocage;1;1.0;RF[+ coherence (10)];True;6.5;True;0.0
+hiver;S7_niveau;blocage;1;1.0;RF[13 completes];True;6.5;True;0.0
+hiver;S7_niveau;blocage;2;1.0;RF[6 univariees];True;9.0;True;0.0
+hiver;S7_niveau;blocage;2;1.0;RF[+ isolement (9)];True;6.5;True;0.0
+hiver;S7_niveau;blocage;2;1.0;RF[+ coherence (10)];True;10.5;True;0.0
+hiver;S7_niveau;blocage;2;1.0;RF[13 completes];True;10.0;True;0.0

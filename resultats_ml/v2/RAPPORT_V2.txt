@@ -1,0 +1,66 @@
+==============================================================================
+ ECO-SENTINELLE - DETECTEUR v2 (contexte de pluie + localisation par vote)
+==============================================================================
+ Evenements de pluie lus : 25 (>= 10 mm : 25)
+
+ Construction des donnees (identiques a v1)...
+ Entrainement : 471184 lignes ; reference K1 avec contexte : 332592 lignes
+ v1 : RF_adapte seuil 0.605   |   v2 : RF + contexte, seuil calibre 0.543
+ Importance (v2) : bruit_rel 0.14, variab_rel 0.13, croise_moy_L 0.10, croise_moy_W 0.09, croise_med 0.08, pente_long 0.08, iso_pente 0.07, croise_best 0.07
+ Modele v2 ecrit : resultats_ml\modele_detection_pannes_v2.joblib (RF de v1 + masque de pluie + vote ; v1 inchange)
+
+ Protocole K1 : 4 conditions x 6 capteurs x 5 pannes x 3 repetitions
+
+ Taux de detection (%) par type de panne :
+variante         v1    v1+vote v1+contexte_RF  v1+masque         v2
+panne                                                              
+biais     73.611111  73.611111      70.833333  70.833333  70.833333
+blocage       100.0      100.0          100.0      100.0      100.0
+bruit          37.5       37.5      38.888889  34.722222  34.722222
+derive    70.833333  76.388889      70.833333  66.666667  66.666667
+pic       86.111111  86.111111      86.111111  86.111111  86.111111
+MOYENNE   73.611111  74.722222      73.333333  71.666667  71.666667
+
+ Taux de detection (%) par condition :
+variante           v1    v1+vote v1+contexte_RF  v1+masque         v2
+condition                                                            
+ete_normal  72.222222  72.222222      71.111111  72.222222  72.222222
+canicule    72.222222  72.222222      77.777778  72.222222  72.222222
+pluie       76.666667  81.111111           70.0  71.111111  71.111111
+hiver       73.333333  73.333333      74.444444  71.111111  71.111111
+
+ Fausses alertes sans panne (% du temps) par condition :
+variante      v1  v1+vote  v1+contexte_RF  v1+masque    v2
+condition                                                 
+ete_normal  0.00     0.00            0.00       0.00  0.00
+canicule    0.00     0.00            0.17       0.00  0.00
+pluie       2.76     2.76            2.50       0.00  0.00
+hiver       0.17     0.17            0.95       0.17  0.17
+
+ Bon capteur designe (% des detections) :
+variante
+v1                96.0
+v1+vote           96.0
+v1+contexte_RF    97.0
+v1+masque         96.0
+v2                96.0
+
+ Alertes nouvelles sur les AUTRES capteurs pendant une panne (moyenne par cas) :
+variante
+v1                1.07
+v1+vote           0.97
+v1+contexte_RF    2.04
+v1+masque         0.70
+v2                0.62
+
+ McNemar v2 contre v1 (memes cas) :
+   derive   v2 seul   0, v1 seul   3  ->  p = 0.25
+   biais    v2 seul   0, v1 seul   2  ->  p = 0.5
+   pic      v2 seul   0, v1 seul   0  ->  p = 1
+   bruit    v2 seul   0, v1 seul   2  ->  p = 0.5
+   blocage  v2 seul   0, v1 seul   0  ->  p = 1
+
+ Lecture : 'v1+vote', 'v1+masque' et 'v1+contexte_RF' isolent l'effet de chaque correction.
+ Une correction n'est retenue que si elle ne degrade pas les autres conditions.
+
+ Duree : 4 min

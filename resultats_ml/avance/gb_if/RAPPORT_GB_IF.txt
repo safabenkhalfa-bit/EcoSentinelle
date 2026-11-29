@@ -1,0 +1,77 @@
+
+==============================================================================
+ ECO-SENTINELLE - GRADIENT BOOSTING + ISOLATION FOREST
+==============================================================================
+ Protocole K1 : 4 conditions x 6 capteurs x 5 pannes x 10 repetitions
+ Seuil de chaque methode : quantile 99.5 % sur K1 normal jamais vu
+ Regle de decision fixee avant le calcul : GB+IF remplace RF+IF seulement si
+ detection plus haute, McNemar significatif (BH, p < 0,05) et FA canicule <= RF+IF.
+ Entrainement : 462147 lignes ; calibration K1 normale : 28158 lignes
+
+==============================================================================
+ 1. ENTRAINEMENT (memes reglages que l'etude avancee)
+==============================================================================
+   RF               entraine en   26 s  seuil 0.592
+   GradientBoosting entraine en   10 s  seuil 0.733
+   IsolationForest  entraine en    6 s  (414080 lignes normales)
+
+==============================================================================
+ 2. EVALUATION SUR LE PROTOCOLE K1 (memes cas que l'etude avancee)
+==============================================================================
+ Taux de detection (%) par type de panne :
+panne             derive  biais   pic  bruit  blocage  MOYENNE
+methode                                                       
+RF                  65.4   70.0  72.1   46.2    100.0     70.8
+GradientBoosting    80.4   81.7  90.0   60.0    100.0     82.4
+IsolationForest     65.8   64.2  99.2   70.4     25.8     65.1
+RF+IF               90.0   89.2  99.2   72.5    100.0     90.2
+GB+IF               93.3   94.6  99.2   73.8    100.0     92.2
+Regle_seuil         11.2   10.0  20.4   17.1      0.4     11.8
+
+ Fausses alertes (% du temps, sans panne) par condition :
+condition         ete_normal  canicule  pluie  hiver
+methode                                             
+RF                      0.00      0.00   1.99   0.26
+GradientBoosting        0.00      0.00   0.95   0.17
+IsolationForest         0.00      0.17   0.52   0.00
+RF+IF                   0.00      0.17   2.50   0.26
+GB+IF                   0.00      0.17   1.47   0.17
+Regle_seuil            19.17     34.54   0.00   0.00
+
+ CONTROLE : RF+IF = 90.2 % (memoire : 90,2 %) -> cadre identique, comparaison valable
+
+==============================================================================
+ 3. GB+IF CONTRE RF+IF : McNEMAR APPARIE (memes cas)
+==============================================================================
+   derive   GB+IF  93.3 %  RF+IF  90.0 %  GB+IF seul  12 cas, RF+IF seul   4 cas  p = 0.0768  (BH : 0.192)
+   biais    GB+IF  94.6 %  RF+IF  89.2 %  GB+IF seul  18 cas, RF+IF seul   5 cas  p = 0.0106  (BH : 0.0531)
+   pic      GB+IF  99.2 %  RF+IF  99.2 %  GB+IF seul   0 cas, RF+IF seul   0 cas  p = 1  (BH : 1)
+   bruit    GB+IF  73.8 %  RF+IF  72.5 %  GB+IF seul   3 cas, RF+IF seul   0 cas  p = 0.25  (BH : 0.417)
+   blocage  GB+IF 100.0 %  RF+IF 100.0 %  GB+IF seul   0 cas, RF+IF seul   0 cas  p = 1  (BH : 1)
+   TOTAL    GB+IF seul 33 cas, RF+IF seul 9 cas, p = 0.000272
+
+==============================================================================
+ 4. COUT SUR LA PASSERELLE
+==============================================================================
+   RF                32.68 Mo     45.7 ms par cycle
+   GradientBoosting   1.10 Mo      6.4 ms par cycle
+   IsolationForest    4.94 Mo     26.1 ms par cycle
+   RF+IF             37.62 Mo     71.7 ms par cycle
+   GB+IF              6.04 Mo     32.5 ms par cycle
+
+==============================================================================
+ 5. SYNTHESE
+==============================================================================
+                  detection_moy_pct  FA_canicule_pct  FA_max_pct  bon_capteur_pct  delai_median_h  taille_Mo  ms_par_cycle
+RF                            70.75             0.00        1.99            96.11            10.0      32.68         45.65
+GradientBoosting              82.42             0.00        0.95            98.38            10.0       1.10          6.41
+IsolationForest               65.08             0.17        0.52            98.98            10.0       4.94         26.06
+RF+IF                         90.17             0.17        2.50            96.21             9.5      37.62         71.71
+GB+IF                         92.17             0.17        1.47            96.29             8.0       6.04         32.46
+Regle_seuil                   11.83            34.54       34.54              NaN            10.0        NaN           NaN
+
+ CONCLUSION : GB+IF (92.2 %) fait significativement mieux que RF+IF (90.2 %), sans plus de fausses alertes en canicule.
+ -> a ecrire comme amelioration (section 3.5.3). Le modele CupCarbon n'est pas
+    change dans ce memoire : les campagnes ont ete evaluees avec RF+IF.
+
+ Duree totale : 9 min

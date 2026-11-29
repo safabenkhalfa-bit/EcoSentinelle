@@ -1,0 +1,21 @@
+2026-08-11 14:07:27  reset configuration de reference
+2026-08-11 14:08:39  collisions on ; macproba 0.60
+2026-08-11 14:29:51  macproba 0.90
+2026-08-11 14:59:59  macproba 0.10
+2026-08-11 16:47:12  collisions on ; macproba 0.60
+2026-08-12 16:19:22  collisions off
+2026-08-12 16:19:33  rayon 330.0 m sur 6 noeuds
+2026-08-12 16:24:28  collisions off
+2026-08-12 16:25:28  collisions off
+2026-08-14 19:38:49  rayon 500.0 m sur 6 noeuds
+2026-08-14 19:39:11  rayon 310.0 m sur 6 noeuds
+2026-08-14 19:40:32  rayon 500.0 m sur 6 noeuds
+2026-08-14 19:49:26  rayon 500.0 m sur 6 noeuds
+2026-08-17 11:48:39  collisions off
+2026-08-17 11:48:47  rayon 330.0 m sur 6 noeuds
+2026-08-17 11:52:30  collisions off
+2026-08-17 11:52:38  rayon 330.0 m sur 6 noeuds
+2026-08-19 11:23:46  reset configuration de reference
+2026-08-19 11:51:35  reset configuration de reference
+2026-08-19 11:52:29  reset configuration de reference
+2026-10-18 01:56:20  reset configuration de reference

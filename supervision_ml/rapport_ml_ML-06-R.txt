@@ -1,0 +1,17 @@
+==========================================================================
+ DETECTEUR ML SUR CUPCARBON - campagne ML-06-R
+==========================================================================
+ Mesures recues par S9 : 576 / 576  (doublons elimines : 0)
+ Modele : RF_adapte (seuil 0.605) + Isolation Forest
+ Verite terrain : panne derive sur S4 a partir du cycle 12 (t = 24 s)
+
+ Alarmes par capteur (cycle de la premiere alarme) :
+   S1 :  3 alarmes  premiere au cycle 74 (t = 148.5 s)
+   S2 :  0 alarmes  
+   S3 :  0 alarmes  
+   S4 :  0 alarmes  
+   S5 :  0 alarmes  
+   S7 :  0 alarmes  
+
+ RESULTAT : panne NON detectee pendant la periode simulee
+   fausses alertes (autres capteurs ou avant la panne) : 3

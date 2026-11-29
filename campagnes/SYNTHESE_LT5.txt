@@ -1,0 +1,177 @@
+==============================================================================
+ ECO-SENTINELLE - SYNTHESE EXPERIMENTALE DU LOT LT-5
+ Station K1, lagune de Korba
+==============================================================================
+
+------------------------------------------------------------------------------
+ 1. TRAITEMENT STATISTIQUE DES REPETITIONS
+------------------------------------------------------------------------------
+
+ Les campagnes fondees sur la couche MAC sont de nature
+ aleatoire : le taux de livraison depend du tirage de l'acces
+ au canal. Une execution unique constitue un echantillon de
+ taille un et ne permet aucune conclusion. Les valeurs
+ ci-dessous sont donc assorties de leur ecart-type.
+
+CONFIGURATION       N    PDR MOY ECART-TYPE        MIN        MAX
+------------------------------------------------------------------------------
+SC-4B-060           3     56.76%       2.49      55.20      59.64
+SC-4B-090           2     57.42%       1.39      56.44      58.41
+------------------------------------------------------------------------------
+
+ SC-4B-060 : PDR = 56.76 % +/- 2.49 % sur 3 executions.
+ L'etendue observee, de 55.20 a 59.64 %, quantifie la
+ variabilite intrinseque du mecanisme d'acces au canal.
+
+ SC-4B-090 : PDR = 57.42 % +/- 1.39 % sur 2 executions.
+ L'etendue observee, de 56.44 a 58.41 %, quantifie la
+ variabilite intrinseque du mecanisme d'acces au canal.
+
+------------------------------------------------------------------------------
+ 2. COURBES PARAMETRIQUES
+------------------------------------------------------------------------------
+
+ 2.1 Taux de livraison en fonction de la portee radio
+
+PORTEE (m)        N      PDR MOY   ECART-TYPE
+------------------------------------------------------------------------------
+290               1       20.00%         0.00
+330               1      100.00%         0.00
+500               1      100.00%         0.00
+------------------------------------------------------------------------------
+ Les paliers observes correspondent aux distances mesurees
+ entre chaque capteur et la passerelle : 279.7 m pour S1,
+ 299.7 m pour S3, 300.4 m pour S2 et S4, 319.7 m pour S5.
+ Chaque franchissement de seuil fait basculer un noeud hors
+ de portee, ce qui produit une decroissance en escalier et
+ non une degradation continue.
+
+ 2.2 Taux de livraison en fonction de la probabilite d'acces
+
+MACPROBA          N      PDR MOY   ECART-TYPE    THEORIQUE
+------------------------------------------------------------------------------
+0.10              1       55.45%         0.00          10%
+0.60              3       56.76%         2.49          60%
+0.90              2       57.42%         1.39          90%
+------------------------------------------------------------------------------
+ La relation attendue etait lineaire, le taux de livraison
+ devant suivre la probabilite d'acces declaree dans les
+ parametres de simulation.
+
+ La mesure l'infirme. Le taux reste stable quelle que soit la
+ valeur du parametre, y compris a 0.1 ou une chute a 10 %
+ etait attendue. L'ecart a la theorie atteint 45 points a 0.1
+ et 34 points a 0.9, alors que la dispersion mesuree a
+ configuration identique n'est que de 2.5 %. La variation
+ observee entre les trois valeurs, 2.0 points, est inferieure
+ a cette dispersion et n'est donc pas significative.
+
+ Le parametre macproba est par consequent sans effet sur le
+ modele de perte du simulateur. Ce constat a motive la
+ recherche d'un second levier, presentee en 2.3.
+
+ 2.3 Taux de livraison en fonction du decalage d'emission
+
+PAS (ms)          N      PDR MOY   ECART-TYPE    ETALEMENT
+------------------------------------------------------------------------------
+0                 1       58.55%         0.00         0 ms
+100               1       60.35%         0.00       400 ms
+200               1       60.61%         0.00       800 ms
+300               1       54.31%         0.00      1200 ms
+400               1       56.28%         0.00      1600 ms
+------------------------------------------------------------------------------
+ Le pas de decalage separe les instants d'emission de deux
+ capteurs consecutifs. L'etalement total, quatre fois le pas,
+ est a rapporter a la periode d'emission de 2000 ms.
+
+ Le decalage des emissions a ete retenu comme second levier
+ apres constat de l'inertie du parametre macproba, les journaux
+ montrant que les cinq capteurs emettaient au meme instant.
+ L'hypothese etait que l'etalement des emissions reduirait le
+ recouvrement des trames et ferait croitre le taux de livraison.
+
+ La mesure l'infirme egalement. Le taux ne croit pas avec le pas :
+ il augmente jusqu'a 200 ms, redescend a 300 ms puis remonte a
+ 400 ms, sans monotonie. L'amplitude totale, 6.3 points, est du
+ meme ordre que la dispersion de 2.5 % mesuree a configuration
+ identique. A 400 ms, l'etalement couvre 80 % de la periode et les
+ fenetres d'emission ne se recouvrent plus, sans que le taux de
+ livraison en soit modifie.
+
+ Deux leviers independants, la probabilite d'acces et la structure
+ temporelle du trafic, sont donc sans effet. La couche MAC de
+ CupCarbon Klines 7.2 applique un taux d'echec fixe a chaque
+ tentative d'emission, sans modeliser la collision comme un
+ phenomene dependant de la simultaneite des emissions. Elle
+ constitue de ce fait un generateur de pertes non parametrable :
+ utilisable pour eprouver la robustesse du systeme de supervision,
+ elle ne permet pas d'etudier le dimensionnement d'un plan
+ d'ordonnancement.
+
+------------------------------------------------------------------------------
+ 3. MATRICE DE CONFUSION DU SYSTEME DE DETECTION
+------------------------------------------------------------------------------
+
+                        SYSTEME EN ALERTE   SYSTEME SILENCIEUX
+  ------------------------------------------------------------------
+  DEFAILLANCE PRESENTE   8                   2
+  FONCTIONNEMENT NORMAL  0                   4
+  ------------------------------------------------------------------
+
+  vrai positif     : SC-1, SC-2, SC-3, SC-4B, SC-4B-010, SC-4B-060 (3 exec.), SC-4B-090 (2 exec.), SC-5-T
+  faux negatif     : SC-4A-290, SC-5
+  faux positif     : aucune
+  vrai negatif     : SC-0, SC-0-T, SC-4A-330, SC-4A-500
+
+  Sensibilite  = 8 / 10 = 80.0 %   proportion des defaillances
+                                        effectivement detectees
+  Specificite  = 4 / 4 = 100.0 %   proportion des campagnes
+                                        saines correctement
+                                        reconnues comme telles
+
+------------------------------------------------------------------------------
+ 4. ANALYSE DES DEFAILLANCES NON DETECTEES
+------------------------------------------------------------------------------
+
+ Les campagnes suivantes constituent des angles morts du
+ systeme de detection dans sa version actuelle :
+
+   SC-4A-290  Portee degradee          alerte attendue : SILENCE
+   SC-5       Derive pH S2             alerte attendue : DERIVE
+
+ Ces resultats negatifs ne traduisent pas un defaut de
+ reglage mais une limite structurelle de la detection fondee
+ sur la valeur instantanee. Ils fournissent la justification
+ experimentale de l'extension vers une detection par
+ apprentissage automatique annoncee dans l'etat de l'art.
+
+------------------------------------------------------------------------------
+ 5. TABLEAU RECAPITULATIF DE L'ENSEMBLE DES CAMPAGNES
+------------------------------------------------------------------------------
+CAMPAGNE         EMIS  RECUS      PDR    ENERGIE   SEUIL  SILENC  DERIVE
+------------------------------------------------------------------------------
+SC-0              260    260  100.00%     2.2992     260       5       0
+SC-0-T            260    260  100.00%     2.2875     260       5       0
+SC-1              236    236  100.00%     2.0801     252       6       0
+SC-2              233    233  100.00%     1.8931     206       5       0
+SC-3              248    248  100.00%     2.1926     260       6       0
+SC-4A-290         260     52   20.00%     2.3110     104       1       0
+SC-4A-330         260    260  100.00%     2.2992     260       5       0
+SC-4A-500         260    260  100.00%     2.2934     260       5       0
+SC-4B             223    135   60.54%     1.5472     146      13       0
+SC-4B-010         220    122   55.45%     1.4649     136      17       0
+SC-4B-060-R1      223    133   59.64%     1.5340     120      13       0
+SC-4B-060-R2      220    122   55.45%     1.4663     142      15       0
+SC-4B-060-R3      221    122   55.20%     1.4840     120       8       0
+SC-4B-090-R1      214    125   58.41%     1.4643     114      11       0
+SC-4B-090-R2      225    127   56.44%     1.5254     116      15       0
+SC-4C-000         234    137   58.55%     1.5879     146      12       0
+SC-4C-100         227    137   60.35%     1.5505     154      10       0
+SC-4C-200         231    140   60.61%     1.6066     142      11       0
+SC-4C-300         232    126   54.31%     1.5261     124      18       0
+SC-4C-400         215    121   56.28%     1.4497     130      13       0
+SC-5              260    260  100.00%     2.2992     260       5       0
+SC-5-T            300    300  100.00%     2.6665     308       5      11
+------------------------------------------------------------------------------
+
+==============================================================================

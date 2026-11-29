@@ -1,0 +1,136 @@
+==============================================================================
+ FICHE DE CAMPAGNE - SC-2
+ Eco-Sentinelle, station K1, lagune de Korba
+==============================================================================
+
+ Scenario      : Epuisement de la batterie du noeud S1 (temperature)
+ Classe        : B. Noeud et energie
+ Nature faute  : arret definitif
+ Verite terrain: vrai positif
+ Archive le    : 2026-08-09 16:06:21
+ Note          : batterie S1 = 1.1 J, cout S1 = 4.00, duree 102 s
+
+------------------------------------------------------------------------------
+ SENSCRIPTS ATTACHES AUX NOEUDS
+------------------------------------------------------------------------------
+   GW_passerelle.csc
+   S1_temperature.csc
+   S2_ph.csc
+   S3_conductivite.csc
+   S4_oxygene.csc
+   S5_redox.csc
+
+   Les SenScripts sont strictement identiques a ceux de SC-0. La
+   defaillance est obtenue uniquement par la configuration, sans aucune
+   modification de code capteur.
+
+------------------------------------------------------------------------------
+ VOLUMETRIE
+------------------------------------------------------------------------------
+   Journal de simulation : 6086 lignes
+   Mesures supervisees   : 336
+   Alertes journalisees  : 221
+
+------------------------------------------------------------------------------
+ REALITE MODELISEE
+------------------------------------------------------------------------------
+   Fin de campagne de mesure, defaillance de l'alimentation solaire ou
+   batterie sous-dimensionnee. Le noeud S1 a ete choisi parce qu'il porte
+   le capteur le plus econome du dispositif : demontrer que meme lui
+   finit par s'eteindre rend la demonstration plus convaincante.
+
+------------------------------------------------------------------------------
+ MISE EN OEUVRE
+------------------------------------------------------------------------------
+   a) CupCarbon, parametres du noeud S1
+      Batterie reduite de 19160 J a 1.1 J.
+
+      Justification du calcul : la campagne SC-0 consomme 2.2963 J en
+      102.39 s, soit un taux de 0.02243 J/s. Pour obtenir une coupure a
+      mi-campagne, vers t = 48 s, la capacite necessaire vaut
+      48 x 0.02271 = 1.09 J, arrondie a 1.1 J.
+
+   b) pont_mqtt_externe.py
+      COUTS_PAR_NOEUD = {"S1": 4.00}
+      Les quatre autres noeuds conservent le cout nominal de 0.35 %.
+
+      Justification : le tableau de bord affiche une batterie logique,
+      calculee par le pont, distincte de la batterie physique de
+      CupCarbon. Avec le cout nominal, la batterie affichee de S1 ne
+      descendrait qu'a 45 % au moment de l'extinction et l'alerte de
+      batterie faible, dont le seuil est de 15 %, ne serait jamais levee.
+      Le cout differencie par noeud garantit par ailleurs que les quatre
+      autres capteurs restent dans les conditions exactes de SC-0.
+
+   Aucun autre parametre n'a ete modifie.
+
+------------------------------------------------------------------------------
+ RESULTATS
+------------------------------------------------------------------------------
+   Instant reel de la panne (t_panne)  : 50 s   (25 messages x 2 s)
+   Instant de la premiere alerte       : 42 s   (BATTERIE sous 15 %)
+   Delai de detection                  : -8 s   (alerte preventive)
+
+   METRIQUES OBSERVEES
+     Duree analysee            : 102.00 s
+     Messages emis / recus     : 233 / 233
+     PDR                       : 100.00 %    Taux de perte : 0.00 %
+     Messages S1               : 25   (contre 52 en SC-0, soit -51.9 %)
+     Messages S2 a S5          : 52   (identiques a SC-0)
+     Batterie S1 finale        : 0.0000 J     Autonomie : 0.0 h
+     Batterie S2 a S5 finale   : 19157.91 J   Autonomie : 259.6 h
+     Alertes batterie          : 8, toutes sur S1
+     Alertes de seuil          : 206
+
+   CLASSEMENT DANS LA MATRICE DE CONFUSION
+     [X] vrai positif      [ ] faux negatif
+     [ ] faux positif      [ ] vrai negatif
+
+------------------------------------------------------------------------------
+ INTERPRETATION
+------------------------------------------------------------------------------
+   1. Validation experimentale du modele energetique
+      L'extinction observee a t = 50 s correspond a la prediction de
+      48 s calculee a partir du taux de consommation mesure en SC-0.
+      L'ecart de 2 s, soit 4 %, valide le modele energetique du
+      simulateur et, par extension, l'autonomie de 234 h annoncee au
+      LT-8. Le dimensionnement energetique du dispositif repose donc
+      sur une base verifiee et non sur une simple extrapolation.
+
+   2. Limite structurelle de la metrique de PDR
+      Le taux de livraison reste a 100.00 % alors qu'un noeud sur cinq
+      est definitivement hors service. Un noeud eteint n'emet plus,
+      donc ne perd aucun message : la metrique est structurellement
+      aveugle a la defaillance d'un emetteur. Le suivi du volume de
+      messages par noeud est indispensable pour la completer. Cette
+      limite concerne l'ensemble des travaux qui evaluent un reseau de
+      capteurs par le seul PDR, et constitue une contribution
+      methodologique de ce memoire.
+
+   3. Caractere preventif de la detection
+      L'alerte de batterie faible est levee 8 s avant l'extinction
+      effective du noeud. Le systeme avertit au lieu de constater :
+      c'est la seule campagne du lot ou la detection precede la panne.
+      Ce comportement, souhaitable en exploitation reelle puisqu'il
+      autorise une intervention de maintenance avant la perte de
+      donnees, depend entierement du seuil de batterie fixe a 15 %. Un
+      seuil plus eleve allongerait le preavis au prix d'alertes plus
+      frequentes.
+
+   4. Isolement correct de la variable independante
+      Les quatre autres noeuds presentent des metriques strictement
+      identiques a SC-0 : 52 messages chacun, meme energie consommee,
+      aucune alerte de batterie. La panne a donc bien ete isolee, et
+      l'ecart observe est entierement imputable a la defaillance
+      injectee. Une premiere execution, ou le cout d'emission avait ete
+      applique a l'ensemble des noeuds, avait produit 189 alertes de
+      batterie parasites ; elle a ete ecartee et la campagne rejouee.
+
+   5. Consequence pour un deploiement a la lagune de Korba
+      La perte du capteur de temperature prive la surveillance du
+      parametre le mieux correle a l'oxygene dissous (r = -0.885). En
+      exploitation, cette panne degraderait donc la capacite du systeme
+      a anticiper un episode d'hypoxie, alors meme que le reseau
+      afficherait un taux de livraison parfait.
+
+==============================================================================

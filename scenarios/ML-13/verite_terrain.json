@@ -1,0 +1,14 @@
+{
+  "campagne": "ML-13",
+  "condition": "canicule",
+  "debut_journee": "2026-07-20 00:00:00",
+  "capteur": "S7",
+  "colonne": "S7_niveau",
+  "panne": "derive",
+  "cycle_debut_panne": 12,
+  "t_sim_debut_panne_s": 24.0,
+  "nb_cycles": 96,
+  "pas_reel_min": 30,
+  "delai_ms": 2000,
+  "topologie": "directe"
+}

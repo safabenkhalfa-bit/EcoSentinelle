@@ -1,0 +1,202 @@
+[
+  {
+    "jour": 10.0,
+    "amplitude": -0.947,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 55.2,
+    "recurrence_sur_annees": 2,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 2 fois sur la periode"
+  },
+  {
+    "jour": 20.0,
+    "amplitude": -0.879,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 51.3,
+    "recurrence_sur_annees": 2,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 2 fois sur la periode"
+  },
+  {
+    "jour": 30.0,
+    "amplitude": -0.376,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 21.9,
+    "recurrence_sur_annees": 5,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 5 fois sur la periode"
+  },
+  {
+    "jour": 50.0,
+    "amplitude": -0.269,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 15.7,
+    "recurrence_sur_annees": 3,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 3 fois sur la periode"
+  },
+  {
+    "jour": 60.0,
+    "amplitude": -0.232,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 13.5,
+    "recurrence_sur_annees": 3,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 3 fois sur la periode"
+  },
+  {
+    "jour": 70.0,
+    "amplitude": -0.424,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 24.7,
+    "recurrence_sur_annees": 4,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 4 fois sur la periode"
+  },
+  {
+    "jour": 80.0,
+    "amplitude": -0.41,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 23.9,
+    "recurrence_sur_annees": 5,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 5 fois sur la periode"
+  },
+  {
+    "jour": 90.0,
+    "amplitude": -0.395,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 23.0,
+    "recurrence_sur_annees": 4,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 4 fois sur la periode"
+  },
+  {
+    "jour": 100.0,
+    "amplitude": -0.227,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 13.2,
+    "recurrence_sur_annees": 2,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 2 fois sur la periode"
+  },
+  {
+    "jour": 110.0,
+    "amplitude": -0.264,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 15.4,
+    "recurrence_sur_annees": 4,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 4 fois sur la periode"
+  },
+  {
+    "jour": 120.0,
+    "amplitude": -0.227,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 13.2,
+    "recurrence_sur_annees": 4,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 4 fois sur la periode"
+  },
+  {
+    "jour": 130.0,
+    "amplitude": -0.253,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 14.8,
+    "recurrence_sur_annees": 2,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 2 fois sur la periode"
+  },
+  {
+    "jour": 140.0,
+    "amplitude": -0.312,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 18.2,
+    "recurrence_sur_annees": 2,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 2 fois sur la periode"
+  },
+  {
+    "jour": 160.0,
+    "amplitude": -0.219,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 12.8,
+    "recurrence_sur_annees": 3,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 3 fois sur la periode"
+  },
+  {
+    "jour": 250.0,
+    "amplitude": -0.413,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 24.1,
+    "recurrence_sur_annees": 2,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 2 fois sur la periode"
+  },
+  {
+    "jour": 260.0,
+    "amplitude": -0.301,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 17.6,
+    "recurrence_sur_annees": 4,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 4 fois sur la periode"
+  },
+  {
+    "jour": 270.0,
+    "amplitude": -0.495,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 28.9,
+    "recurrence_sur_annees": 2,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 2 fois sur la periode"
+  },
+  {
+    "jour": 280.0,
+    "amplitude": -0.27,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 15.7,
+    "recurrence_sur_annees": 3,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 3 fois sur la periode"
+  },
+  {
+    "jour": 290.0,
+    "amplitude": -0.466,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 27.2,
+    "recurrence_sur_annees": 5,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 5 fois sur la periode"
+  },
+  {
+    "jour": 300.0,
+    "amplitude": -0.302,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 17.6,
+    "recurrence_sur_annees": 5,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 5 fois sur la periode"
+  },
+  {
+    "jour": 310.0,
+    "amplitude": -0.315,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 18.4,
+    "recurrence_sur_annees": 4,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 4 fois sur la periode"
+  },
+  {
+    "jour": 320.0,
+    "amplitude": -0.262,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 15.3,
+    "recurrence_sur_annees": 5,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 5 fois sur la periode"
+  },
+  {
+    "jour": 330.0,
+    "amplitude": -0.215,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 12.6,
+    "recurrence_sur_annees": 3,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 3 fois sur la periode"
+  },
+  {
+    "jour": 340.0,
+    "amplitude": -0.21,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 12.2,
+    "recurrence_sur_annees": 2,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 2 fois sur la periode"
+  },
+  {
+    "jour": 350.0,
+    "amplitude": -0.575,
+    "tau": 3.0,
+    "intensite_mm_moyenne": 33.6,
+    "recurrence_sur_annees": 3,
+    "cause": "Pluie reelle detectee (Open-Meteo) - recurrente 3 fois sur la periode"
+  }
+]

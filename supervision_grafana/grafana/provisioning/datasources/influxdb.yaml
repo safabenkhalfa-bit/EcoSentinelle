@@ -1,0 +1,18 @@
+# Source de donnees InfluxDB 2 (langage Flux), creee automatiquement par Grafana.
+# Le jeton vient de la variable d'environnement INFLUX_TOKEN (fichier .env).
+apiVersion: 1
+
+datasources:
+  - name: InfluxDB Éco-Sentinelle
+    uid: influxdb-k1
+    type: influxdb
+    access: proxy
+    url: http://influxdb:8086
+    isDefault: true
+    editable: false
+    jsonData:
+      version: Flux
+      organization: ${INFLUX_ORG}
+      defaultBucket: ${INFLUX_BUCKET}
+    secureJsonData:
+      token: ${INFLUX_TOKEN}

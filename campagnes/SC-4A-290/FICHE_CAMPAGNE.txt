@@ -1,0 +1,38 @@
+==============================================================================
+ FICHE DE CAMPAGNE - SC-4A
+ Eco-Sentinelle, station K1, lagune de Korba
+==============================================================================
+
+ Scenario      : (non repertorie)
+ Archive le    : 2026-08-10 21:23:59
+ Note          : portee 290 m sur les 6 noeuds, PDR 20 pourcent
+
+------------------------------------------------------------------------------
+ SENSCRIPTS ATTACHES AUX NOEUDS
+------------------------------------------------------------------------------
+   GW_passerelle.csc
+   S1_temperature.csc
+   S2_ph.csc
+   S3_conductivite.csc
+   S4_oxygene.csc
+   S5_potentiel.csc
+   S5_redox.csc
+
+------------------------------------------------------------------------------
+ VOLUMETRIE
+------------------------------------------------------------------------------
+   Journal de simulation : 5476 lignes
+   Mesures supervisees   : 104
+   Alertes journalisees  : 105
+
+------------------------------------------------------------------------------
+ A REMPLIR APRES LECTURE DU RAPPORT DE METRIQUES
+------------------------------------------------------------------------------
+   Instant reel de la panne (t_panne)  : ......... s
+   Instant de la premiere alerte       : ......... s
+   Delai de detection                  : ......... s
+   Interpretation de l'ecart avec SC-0 :
+     ....................................................
+     ....................................................
+
+==============================================================================

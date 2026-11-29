@@ -1,0 +1,136 @@
+{
+  "_documentation": {
+    "station": "K7 - site fictif de demonstration (profil oceanique, oppose a K1)",
+    "coordonnees": "37.100000 N / 11.500000 E",
+    "modele": "version 3 (modele B) - temperature et salinite generees librement, oxygene/conductivite/redox/pH CALCULES",
+    "particularite": "K7 est un site fictif de type 'ocean inlet' : peu d'apport d'eau douce, bien rince par la maree, eau plus froide et beaucoup plus salee que K1. Utilise uniquement pour verifier que le generateur repond bien a un jeu de parametres d'entree different.",
+    "usage": "Modifier les valeurs ci-dessous pour recalibrer le modele."
+  },
+  "simulation": {
+    "date_debut": "2026-01-01",
+    "duree_jours": 365,
+    "periode_minutes": 30,
+    "graine_aleatoire": 42
+  },
+  "temperature": {
+    "_ref_forme_annuelle": "Brahmey, McGlathery & Doney (2024), DOI 10.1017/cft.2024.6",
+    "_ref_forme_journaliere": "Lucas et al. (2006), Estuaries and Coasts 29:711-730",
+    "_ref_valeurs": "Valeurs fictives choisies pour ce test (site plus froid que K1)",
+    "noeud": "S1",
+    "capteur": "DS18B20",
+    "libelle": "Temperature",
+    "unite": "degC",
+    "T_base": 22.0,
+    "A_s": 3.0,
+    "phi_s": 105.0,
+    "A_j": 0.4,
+    "phi_j": 9.0,
+    "sigma": 0.15,
+    "mini": 12.0,
+    "maxi": 30.0,
+    "plage_publiee": [15.0, 27.0],
+    "seuil_alerte": {"type": "max", "valeur": 26.0, "gravite": "VIGILANCE"}
+  },
+  "salinite": {
+    "_ref_forme": "Brahmey et al. (2024) - site 'ocean inlet' : harmonique semi-annuelle dominante",
+    "_ref_phase": "Lagune d'Antinioti (Corfou), DOI 10.3390/jmse12071212",
+    "_ref_S_base": "Valeur fictive choisie pour ce test (site sans dilution d'eau douce, proche de la salinite marine)",
+    "_ref_evenements": "Aucun evenement de crue : site sans apport fluvial significatif",
+    "S_base": 37.5,
+    "A_S1": 0.4,
+    "phi_S1": 105.0,
+    "A_S2": 1.2,
+    "phi_S2": 60.0,
+    "sigma": 0.3,
+    "mini": 30.0,
+    "maxi": 45.0,
+    "evenements": []
+  },
+  "oxygene_dissous": {
+    "_ref_solubilite": "Benson & Krause (1984), DOI 10.4319/lo.1984.29.3.0620 ; Garcia & Gordon (1992), DOI 10.4319/lo.1992.37.6.1307",
+    "_ref_depression": "Loi de van 't Hoff, Q10 = 2.0",
+    "noeud": "S4",
+    "capteur": "SEN0237-A",
+    "libelle": "Oxygene dissous",
+    "unite": "mg/L",
+    "tau_base": 1.05,
+    "A_diel": 0.05,
+    "phi_diel": 14.0,
+    "D_ref": 0.15,
+    "T_ref": 20.0,
+    "Q10": 2.0,
+    "sigma": 0.2,
+    "mini": 0.0,
+    "maxi": 12.0,
+    "plage_publiee": [4.0, 8.0],
+    "seuil_alerte": {"type": "min", "valeur": 4.5, "gravite": "CRITIQUE"}
+  },
+  "conductivite": {
+    "_ref_forme": "Norme ISO 7888:1985 / EN 27888:1993 (pas de reference nominative, norme d'ingenierie)",
+    "noeud": "S3",
+    "capteur": "DFR0300-H",
+    "libelle": "Conductivite",
+    "unite": "mS/cm",
+    "k_S": 1.55,
+    "alpha": 0.0191,
+    "sigma": 0.5,
+    "mini": 40.0,
+    "maxi": 70.0,
+    "plage_publiee": [50.0, 65.0],
+    "seuil_alerte": {"type": "variation", "valeur": 20.0, "gravite": "ALERTE"}
+  },
+  "redox": {
+    "_ref_forme": "Equation de Nernst",
+    "_ref_k_empirique": "Whitfield (1974), DOI 10.4319/lo.1974.19.5.0857 ; USGS TWRI Book 9 Chap. A6.5 ; Lindberg & Runnells (1984), DOI 10.1126/science.225.4665.925",
+    "noeud": "S5",
+    "capteur": "SEN0165",
+    "libelle": "Potentiel redox",
+    "unite": "mV",
+    "E_ref": 98.0,
+    "OD_ref": 6.0,
+    "k": 15.0,
+    "sigma": 1.5,
+    "mini": 0.0,
+    "maxi": 200.0,
+    "plage_publiee": [85.0, 115.0],
+    "seuil_alerte": {"type": "min", "valeur": 85.0, "gravite": "ALERTE"}
+  },
+  "ph": {
+    "_ref": "Couplage photosynthese/temperature ; calage sur 0,88 unite de pH pour 5,45 mg/L d'O2 en periode estivale",
+    "noeud": "S2",
+    "capteur": "SEN0169-V2",
+    "libelle": "pH",
+    "unite": "-",
+    "pH_base": 8.10,
+    "k_s": 0.12,
+    "k_j": 0.05,
+    "phi_diel": 14.0,
+    "sigma": 0.03,
+    "mini": 7.0,
+    "maxi": 9.5,
+    "plage_publiee": [7.8, 8.6],
+    "seuil_alerte": {"type": "max", "valeur": 8.5, "gravite": "ALERTE"}
+  },
+  "correlations_attendues": [
+    {
+      "p1": "temperature", "p2": "oxygene_dissous",
+      "signe": "negatif", "min_abs": 0.6,
+      "justification": "La solubilite de l'oxygene decroit avec la temperature (Benson & Krause) ; l'hypoxie estivale en decoule."
+    },
+    {
+      "p1": "temperature", "p2": "conductivite",
+      "signe": "positif", "min_abs": 0.4,
+      "justification": "Compensation thermique standard (ISO 7888) : la conductivite croit avec la temperature."
+    },
+    {
+      "p1": "temperature", "p2": "ph",
+      "signe": "positif", "min_abs": 0.6,
+      "justification": "L'activite photosynthetique croit avec la temperature."
+    },
+    {
+      "p1": "oxygene_dissous", "p2": "redox",
+      "signe": "positif", "min_abs": 0.5,
+      "justification": "Un milieu bien oxygene presente un potentiel redox eleve (forme de Nernst)."
+    }
+  ]
+}

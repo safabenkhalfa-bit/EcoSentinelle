@@ -1,0 +1,124 @@
+==============================================================================
+ ECO-SENTINELLE - ETUDES COMPLEMENTAIRES (2026-11-03 14:07)
+==============================================================================
+ Campagnes : ML-01-R ML-02-R ML-03-R ML-04-R ML-05-R ML-06-R ML-07-R ML-08-R ML-09-R ML-10-R ML-11-R ML-12-R ML-13-R
+ Detecteurs : v1, v2
+
+==============================================================================
+ 1. METRIQUES PAR EVENEMENT (Tatbul et al. 2018)
+==============================================================================
+                        couverture        delai_h       detectee      fa_episodes   
+version                         v1     v2      v1    v2       v1   v2          v1 v2
+campagne panne_injectee                                                             
+ML-01-R  derive S4           0.048  0.048    23.0  23.0      1.0  1.0           0  0
+ML-02-R  biais S4            0.000  0.000     NaN   NaN      0.0  0.0           1  1
+ML-03-R  pic S4              0.024  0.024    17.0  17.0      1.0  1.0           0  0
+ML-04-R  blocage S1          0.845  0.845     6.5   6.5      1.0  1.0           0  0
+ML-05-R  bruit S2            0.000  0.000     NaN   NaN      0.0  0.0           0  0
+ML-06-R  derive S4           0.000  0.024     NaN  41.0      0.0  1.0           2  1
+ML-07-R  biais S3            0.000  0.000     NaN   NaN      0.0  0.0           0  0
+ML-08-R  derive S3           0.000  0.000     NaN   NaN      0.0  0.0           0  0
+ML-09-R  biais S2            0.298  0.298     8.5   8.5      1.0  1.0           4  0
+ML-10-R  blocage S5          0.845  0.845     6.5   6.5      1.0  1.0           0  0
+ML-11-R  temoin                NaN    NaN     NaN   NaN      NaN  NaN           0  0
+ML-12-R  pic S7              0.048  0.048     8.5   8.5      1.0  1.0           6  0
+ML-13-R  derive S7           0.321  0.321    19.0  19.0      1.0  1.0           0  0
+
+ Synthese :
+         detection_%  delai_median_h  couverture_%  fa_lignes  fa_episodes
+version                                                                   
+v1              58.3             8.5          20.2         61           13
+v2              66.7            12.8          20.4          3            2
+
+ couverture = part des cycles en panne ou le BON capteur est en alerte
+ fa_episodes = alertes consecutives regroupees (1 episode = 1 intervention de technicien)
+
+==============================================================================
+ 2. REGLES DE SEUIL CONTRE DETECTEUR APPRIS (memes journaux CupCarbon)
+==============================================================================
+ Regles : S1 max 30.0, S2 max 9.0, S3 variation 20.0, S4 min 3.0, S5 min 80.0, S7 max 45.0
+         detectee              fa_episodes             
+methode     ML v1 ML v2 regles       ML v1 ML v2 regles
+campagne                                               
+ML-01-R       1.0   1.0    1.0           0     0     10
+ML-02-R       0.0   0.0    0.0           1     1     10
+ML-03-R       1.0   1.0    1.0           0     0     10
+ML-04-R       1.0   1.0    0.0           0     0     11
+ML-05-R       0.0   0.0    0.0           0     0     11
+ML-06-R       0.0   1.0    0.0           2     1      0
+ML-07-R       0.0   0.0    1.0           0     0      0
+ML-08-R       0.0   0.0    0.0           0     0      0
+ML-09-R       1.0   1.0    0.0           4     0      0
+ML-10-R       1.0   1.0    0.0           0     0      7
+ML-11-R       NaN   NaN    NaN           0     0     11
+ML-12-R       1.0   1.0    0.0           6     0      0
+ML-13-R       1.0   1.0    0.0           0     0     11
+
+         detection_%  delai_median_h  couverture_%  fa_lignes  fa_episodes
+methode                                                                   
+ML v1           58.3             8.5          20.2         61           13
+ML v2           66.7            12.8          20.4          3            2
+regles          25.0            16.5           1.0       1216           81
+ McNemar ML v1 seul 5, regles seules 1    p = 0.219  (Benjamini-Hochberg : 0.219)
+ McNemar ML v2 seul 6, regles seules 1    p = 0.125  (Benjamini-Hochberg : 0.219)
+
+ Lecture : une panne n'est comptee detectee par les regles que si l'alarme ne se
+ serait PAS declenchee sur la valeur sans panne (sinon, S4 < 3 mg/L en juillet
+ 'detecterait' toute panne de S4). Les alertes de regle hors panne ne sont pas
+ toutes des erreurs (vraie hypoxie) ; mais elles ne designent pas une panne de
+ capteur, qui est la question posee au detecteur.
+
+==============================================================================
+ 3. SENSIBILITE A LA PERSISTANCE (k alarmes sur n cycles)
+==============================================================================
+ Regle utilisee : 2/3 (fixee a l'entrainement, AVANT les campagnes)
+
+ Detecteur v1 :
+             detection_%  delai_median_h  couverture_%  fa_lignes  fa_episodes
+persistance                                                                   
+1/1                 83.3             8.0          22.2         70           29
+2/2                 58.3            10.0          17.8         41            7
+2/3                 58.3             8.5          20.2         61           13
+3/3                 41.7            15.5          16.1         34            4
+3/5                 41.7             9.5          19.4         54            5
+
+ Detecteur v2 :
+             detection_%  delai_median_h  couverture_%  fa_lignes  fa_episodes
+persistance                                                                   
+1/1                 91.7             8.0          22.3         10            9
+2/2                 66.7            13.5          17.9          1            1
+2/3                 66.7            12.8          20.4          3            2
+3/3                 41.7            15.5          16.1          0            0
+3/5                 41.7             9.5          19.4          0            0
+
+ Lecture : 1/1 detecte plus tot mais multiplie les episodes de fausses alertes ;
+ 3/5 les supprime mais retarde (et perd) des pannes. Le choix se justifie par ce
+ compromis, et non a posteriori : il a ete fixe sur le protocole K1.
+
+==============================================================================
+ 4. ROBUSTESSE AUX PERTES DE PAQUETS (pertes aleatoires independantes)
+==============================================================================
+ Taux : 0 %, 5 %, 10 %, 20 %, 30 % ; 10 tirages par taux et par campagne
+
+ Detecteur v1 (fa_episodes : moyenne par tirage, toutes campagnes) :
+            detection_%  delai_median_h  couverture_%  fa_lignes  fa_episodes IC95_detection
+taux_perte                                                                                  
+0.00               58.3             8.5          20.2         61         13.0      [33 ; 83]
+0.05               63.3             8.5          20.1        609         11.7      [38 ; 88]
+0.10               69.2            17.0          20.2        601          9.2      [44 ; 92]
+0.20               73.3            17.0          20.7        622         10.9      [48 ; 92]
+0.30               66.7            17.0          19.4        604          8.1      [42 ; 88]
+
+ Detecteur v2 (fa_episodes : moyenne par tirage, toutes campagnes) :
+            detection_%  delai_median_h  couverture_%  fa_lignes  fa_episodes IC95_detection
+taux_perte                                                                                  
+0.00               66.7            12.8          20.4          3          2.0      [42 ; 92]
+0.05               67.5            17.0          20.2         39          2.5      [43 ; 88]
+0.10               70.0            17.0          20.2         44          2.8      [45 ; 91]
+0.20               74.2            17.0          20.7        111          5.4      [50 ; 97]
+0.30               67.5            17.0          19.4        139          5.1      [46 ; 88]
+
+ Lecture : une mesure perdue est une case vide ; les caracteristiques sont
+ calculees sur les mesures restantes. Pas de reentrainement.
+
+ Duree : 10 min

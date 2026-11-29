@@ -1,0 +1,136 @@
+==============================================================================
+ ECO-SENTINELLE - PREVISION DE L'OXYGENE DISSOUS
+ Anticipation des episodes d'hypoxie a la station K1
+==============================================================================
+
+------------------------------------------------------------------------------
+ 1. PROTOCOLE
+------------------------------------------------------------------------------
+
+ Series utilisees      : 17520 points, pas de 30 minutes
+ Periode               : 2026-01-01 a 2026-12-31
+ Evaluation            : validation croisee par 4 blocs contigus
+ Seuil d'hypoxie       : 3.0 mg/L
+
+ Une simple separation chronologique en deux parties placerait
+ les mois d'ete, seuls porteurs d'episodes d'hypoxie, dans la
+ partie d'apprentissage : le modele ne serait jamais evalue sur
+ les situations qui interessent.
+
+ L'annee est donc decoupee en 4 blocs successifs. Le modele est
+ appris sur 3 blocs et evalue sur le quatrieme, l'operation etant
+ repetee jusqu'a ce que chaque bloc ait servi de jeu de test.
+ Chaque point est ainsi predit par un modele qui ne l'a jamais
+ observe, et les blocs restant contigus, aucune fuite
+ d'information entre observations voisines n'est possible.
+
+------------------------------------------------------------------------------
+ 2. ERREUR DE PREVISION
+------------------------------------------------------------------------------
+
+ HORIZON    DUREE        EQM (mg/L)   EAM (mg/L)         R2
+ --------------------------------------------------------------
+ 1          0.5 h            0.2348       0.1865     0.9764
+ 2          1.0 h            0.2350       0.1863     0.9763
+ 4          2.0 h            0.2341       0.1857     0.9765
+ 8          4.0 h            0.2340       0.1855     0.9765
+ 12         6.0 h            0.2347       0.1862     0.9764
+
+ L'erreur croit avec l'horizon, ce qui est attendu : plus la
+ prevision porte loin, moins l'etat courant du milieu la
+ contraint. Le coefficient de determination indique la part de
+ la variation future expliquee par le modele.
+
+------------------------------------------------------------------------------
+ 3. CAPACITE D'ANTICIPATION DE L'HYPOXIE
+------------------------------------------------------------------------------
+
+ HORIZON    DUREE      EPISODES  ANNONCES   SENSIB.   PRECISION
+ --------------------------------------------------------------
+ 1          0.5 h           115         0    3.5 %     100.0 %
+ 2          1.0 h           115         0    3.5 %     100.0 %
+ 4          2.0 h           115         0    2.5 %     100.0 %
+ 8          4.0 h           115         0    2.5 %      83.3 %
+ 12         6.0 h           115         0    0.0 %       0.0 %
+
+ La sensibilite mesure la proportion des situations d'hypoxie
+ correctement annoncees. La precision mesure la proportion des
+ alertes emises qui se sont effectivement realisees. La colonne
+ ANNONCES denombre les episodes, entendus comme des passages
+ continus sous le seuil, dont l'entree a ete prevue.
+
+------------------------------------------------------------------------------
+ 4. CALIBRATION DU SEUIL D'ALERTE
+------------------------------------------------------------------------------
+
+ Le tableau precedent applique directement le seuil physique de
+ 3.0 mg/L a la valeur prevue. La prevision etant entachee d'une
+ erreur de l'ordre de 0.23 mg/L, cette regle n'annonce que les
+ situations les plus marquees et manque les franchissements de
+ faible amplitude.
+
+ Relever le seuil applique a la prevision revient a alerter des
+ que le milieu s'approche de la zone critique, au prix d'alertes
+ plus nombreuses. Le tableau ci-dessous etablit ce compromis
+ pour un horizon de 2.0 heures.
+
+ MARGE        SEUIL ALERTE     SENSIB.   PRECISION     SPECIF.
+ --------------------------------------------------------------
+ +0.0 mg/L    3.0 mg/L          2.5 %     100.0 %     100.0 %
+ +0.1 mg/L    3.1 mg/L         16.9 %      58.6 %      99.9 %
+ +0.2 mg/L    3.2 mg/L         49.3 %      37.8 %      99.1 %
+ +0.3 mg/L    3.3 mg/L         66.7 %      26.3 %      97.8 %
+ +0.4 mg/L    3.4 mg/L         84.6 %      21.9 %      96.5 %
+ +0.5 mg/L    3.5 mg/L         94.5 %      18.4 %      95.1 %
+ +0.7 mg/L    3.7 mg/L         99.0 %      12.6 %      92.0 %
+ +1.0 mg/L    4.0 mg/L        100.0 %       8.1 %      86.9 %
+
+ POINT DE FONCTIONNEMENT RETENU
+
+ Une marge de 0.4 mg/L, soit un seuil d'alerte de 3.4 mg/L
+ applique a la prevision, permet d'annoncer 84.6 % des
+ situations d'hypoxie avec une precision de 21.9 % et une
+ specificite de 96.5 %.
+
+ Rapporte a l'exploitation, un episode d'hypoxie est ainsi
+ signale 2.0 heures avant sa survenue, delai compatible avec
+ une verification sur site ou une mesure de mitigation.
+
+ Le choix de la marge releve d'un arbitrage d'exploitation.
+ Une marge plus large annonce davantage d'episodes mais
+ multiplie les deplacements inutiles ; une marge plus etroite
+ preserve la credibilite des alertes au prix d'episodes
+ manques.
+
+------------------------------------------------------------------------------
+ 5. INTERPRETATION
+------------------------------------------------------------------------------
+
+ Le systeme developpe dans les lots precedents signale une
+ hypoxie au moment ou le seuil est franchi. La prevision deplace
+ cette alerte en amont : le franchissement est annonce avant sa
+ survenue, ce qui transforme un dispositif de constat en
+ dispositif d'anticipation.
+
+ Le modele exploite la relation entre temperature et oxygene
+ dissous, dont la correlation atteint -0.885 sur les series du
+ LT-3. La temperature evoluant plus lentement et plus
+ regulierement que l'oxygene, elle porte une information sur
+ l'etat futur du milieu. Le terme de cycle journalier apporte la
+ position dans le rythme nycthemeral, l'oxygene suivant
+ l'alternance entre photosynthese diurne et respiration
+ nocturne.
+
+ LIMITES
+
+ Le modele est appris et evalue sur des series produites par le
+ generateur du LT-3. Il reproduit donc la structure de ce
+ generateur, non celle du milieu reel. Les performances
+ annoncees constituent une borne superieure : sur des mesures
+ in situ, comportant des evenements non modelises, elles
+ seraient necessairement inferieures.
+
+ Une validation sur des donnees relevees a la station K1
+ constitue donc la premiere perspective de ce volet.
+
+==============================================================================

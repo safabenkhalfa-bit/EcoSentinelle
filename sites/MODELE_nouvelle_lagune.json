@@ -1,0 +1,67 @@
+{
+  "_description": "MODELE pour une nouvelle lagune. Copier ce fichier en sites/<NOM>.json (ex. sites/K7.json), remplacer chaque valeur A_REMPLIR / 0.0, puis lancer les scripts avec --site <NOM>. Les cles commencant par '_' sont des commentaires et sont ignorees. Voir ADAPTER_A_UNE_AUTRE_LAGUNE.md.",
+
+  "_nom": "Code court du site, identique au nom du fichier (sites/<nom>.json). Sans espace ni accent. Ex. : K7",
+  "nom": "A_REMPLIR",
+  "_lagune": "Nom de la lagune, pour les rapports et le tableau de bord. Ex. : Lagune de Ghar El Melh",
+  "lagune": "A_REMPLIR",
+  "_description_site": "Libelle long de la station.",
+  "description": "Station A_REMPLIR, lagune A_REMPLIR",
+  "_latitude": "Latitude de la station en degres decimaux (WGS84, nord positif). Sert a l'API Open-Meteo (air, pluie) et a la carte.",
+  "latitude": 0.0,
+  "_longitude": "Longitude en degres decimaux (WGS84, est positif).",
+  "longitude": 0.0,
+  "_carte": "Vue initiale de la carte du tableau de bord : centre [latitude, longitude] et niveau de zoom Leaflet (12 = environ 10 km de large).",
+  "carte": {
+    "centre": [0.0, 0.0],
+    "zoom": 12
+  },
+
+  "_fichier_config_generateur": "Fichier de configuration du generateur (meme schema que config_K1_v3.json : copier ce dernier puis adapter T_base, pH_base, S_base...). Ex. : config_K7.json",
+  "fichier_config_generateur": "config_A_REMPLIR.json",
+  "_dossier_series": "Dossier ecrit par le generateur : TOUJOURS 'series_' + nom du fichier de config sans .json. Ex. : series_config_K7",
+  "dossier_series": "series_config_A_REMPLIR",
+  "_fichier_evenements_pluie": "Evenements de pluie reels du site (format de series_v3/evenements_pluie_K1.json). Utilise par le masque de pluie du detecteur v2.",
+  "fichier_evenements_pluie": "series_v3/evenements_pluie_A_REMPLIR.json",
+  "_fichier_anomalies_air": "Anomalies journalieres d'air ecrites par ajouter_terme_air_K1.py --site <nom> ; le chemin est aussi recopie dans la config du generateur (cle fichier_anomalies_air).",
+  "fichier_anomalies_air": "series_v3/anomalies_air_A_REMPLIR.json",
+  "_fichier_air_brut": "Temperature de l'air ERA5 brute (facultatif) pour valider_generateur.py ; a defaut, l'air observe est relu dans le fichier d'anomalies.",
+  "fichier_air_brut": "series_v3/air_brut_A_REMPLIR.json",
+
+  "_seuil_pluie_mm": "Pluie journaliere a partir de laquelle un evenement est 'significatif' (mm). K1 : 10.0. A garder sauf raison hydrologique.",
+  "seuil_pluie_mm": 10.0,
+  "_duree_masque_pluie_j": "Duree (jours) pendant laquelle, apres une pluie significative, une derive lente de S3/S7 est attribuee a la pluie : 3 x constante de recession (K1 : 3 x 3 j = 9). Adapter si la recession du site est differente.",
+  "duree_masque_pluie_j": 9,
+
+  "_validation": "Valeurs reelles PUBLIEES pour le site, utilisees par valider_generateur.py. Mettre null pour une grandeur inconnue (la ligne est alors ignoree).",
+  "validation": {
+    "_source": "Reference bibliographique des valeurs (auteur, annee).",
+    "source": "A_REMPLIR",
+    "_salinite_g_L": "Salinite mesuree (g/L) et nature de la mesure (ex. 'mesure ponctuelle K7').",
+    "salinite_g_L": {"valeur": null, "nature": "mesure ponctuelle A_REMPLIR"},
+    "_temperature_degC": "Plage de temperature de l'eau publiee [min, max] en degC.",
+    "temperature_degC": {"plage": null, "nature": "plage A_REMPLIR"},
+    "_ph": "Plage de pH publiee [min, max].",
+    "ph": {"plage": null, "nature": "plage A_REMPLIR"}
+  },
+
+  "_prefixe_mqtt": "Racine des sujets MQTT du site (doit etre unique sur le broker public). Ex. : ecosentinelle/k7-123456",
+  "prefixe_mqtt": "ecosentinelle/A_REMPLIR",
+
+  "_journees_scenarios": "Debut (AAAA-MM-JJ) de la periode simulee pour chaque condition des scenarios ML : a choisir DANS la serie generee du site (une vraie canicule, un vrai episode de pluie, etc.).",
+  "journees_scenarios": {
+    "ete_normal": "2026-06-23",
+    "canicule": "2026-07-20",
+    "pluie": "2026-10-17",
+    "hiver": "2026-01-25"
+  },
+
+  "_sorties": "Dossiers de sortie du site. Ne JAMAIS reutiliser ceux de K1 (scenarios, supervision_ml, ...) pour ne pas ecraser ses resultats.",
+  "sorties": {
+    "scenarios": "scenarios_A_REMPLIR",
+    "supervision": "supervision_ml_A_REMPLIR",
+    "validation": "resultats_ml/sites/A_REMPLIR/validation_generateur",
+    "dashboard": "dashboard_cloud/index_A_REMPLIR.html",
+    "calibration": "resultats_ml/sites/A_REMPLIR"
+  }
+}

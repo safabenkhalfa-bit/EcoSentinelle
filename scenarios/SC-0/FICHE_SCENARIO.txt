@@ -1,0 +1,46 @@
+==============================================================================
+ FICHE DE SCENARIO - SC-0
+ Fonctionnement nominal
+==============================================================================
+
+ Classe             : 0. Reference
+ Nature de la faute : aucune
+ Support technique  : aucun
+ Niveau de priorite : noyau
+ Verite terrain     : vrai negatif
+
+------------------------------------------------------------------------------
+ REALITE MODELISEE
+------------------------------------------------------------------------------
+ Dispositif en bon etat, conditions estivales normales du 20 juillet.
+
+------------------------------------------------------------------------------
+ COMPORTEMENT ATTENDU DU SYSTEME DE DETECTION
+------------------------------------------------------------------------------
+ Aucune alerte de panne. Seules subsistent les alertes de seuil legitimes
+ liees a l'hypoxie estivale sur S4, a la temperature sur S1 et au redox sur
+ S5. Sert de test de non-regression et de point de comparaison.
+
+------------------------------------------------------------------------------
+ MISE EN OEUVRE
+------------------------------------------------------------------------------
+ Scripts du dossier scripts/, aucune modification.
+
+------------------------------------------------------------------------------
+ RESULTAT OBSERVE  (a completer apres execution)
+------------------------------------------------------------------------------
+   Instant reel de la panne t_panne      : ......... s
+   Instant de la premiere alerte         : ......... s
+   Delai de detection                    : ......... s
+   Type d'alerte levee                   : ..................
+   PDR observe                           : ......... %
+   Energie moyenne consommee             : ......... J
+   Classement dans la matrice de confusion :
+     [ ] vrai positif   [ ] faux negatif
+     [ ] faux positif   [ ] vrai negatif
+   Interpretation (ecart, cause mecanique, consequence terrain) :
+     ........................................................
+     ........................................................
+     ........................................................
+
+==============================================================================

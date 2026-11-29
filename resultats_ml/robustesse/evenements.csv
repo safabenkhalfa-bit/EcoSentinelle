@@ -1,0 +1,27 @@
+panne;detectee;delai_h;bon_capteur;couverture;fa_lignes;fa_episodes;campagne;version;panne_injectee
+True;1.0;23.0;1.0;0.048;0;0;ML-01;v1;derive S4
+True;1.0;23.0;1.0;0.048;0;0;ML-01;v2;derive S4
+True;0.0;;;0.0;2;1;ML-02;v1;biais S4
+True;0.0;;;0.0;2;1;ML-02;v2;biais S4
+True;1.0;17.0;1.0;0.024;0;0;ML-03;v1;pic S4
+True;1.0;17.0;1.0;0.024;0;0;ML-03;v2;pic S4
+True;1.0;6.5;1.0;0.845;0;0;ML-04;v1;blocage S1
+True;1.0;6.5;1.0;0.845;0;0;ML-04;v2;blocage S1
+True;0.0;;;0.0;0;0;ML-05;v1;bruit S2
+True;0.0;;;0.0;0;0;ML-05;v2;bruit S2
+True;0.0;;;0.0;3;2;ML-06;v1;derive S4
+True;1.0;41.0;1.0;0.024;1;1;ML-06;v2;derive S4
+True;0.0;;;0.0;0;0;ML-07;v1;biais S3
+True;0.0;;;0.0;0;0;ML-07;v2;biais S3
+True;0.0;;;0.0;0;0;ML-08;v1;derive S3
+True;0.0;;;0.0;0;0;ML-08;v2;derive S3
+True;1.0;8.5;1.0;0.298;26;4;ML-09;v1;biais S2
+True;1.0;8.5;1.0;0.298;0;0;ML-09;v2;biais S2
+True;1.0;6.5;1.0;0.845;0;0;ML-10;v1;blocage S5
+True;1.0;6.5;1.0;0.845;0;0;ML-10;v2;blocage S5
+False;;;;;0;0;ML-11;v1;temoin 
+False;;;;;0;0;ML-11;v2;temoin 
+True;1.0;8.5;1.0;0.048;30;6;ML-12;v1;pic S7
+True;1.0;8.5;1.0;0.048;0;0;ML-12;v2;pic S7
+True;1.0;19.0;1.0;0.321;0;0;ML-13;v1;derive S7
+True;1.0;19.0;1.0;0.321;0;0;ML-13;v2;derive S7

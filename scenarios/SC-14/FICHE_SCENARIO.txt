@@ -1,0 +1,63 @@
+==============================================================================
+ FICHE DE SCENARIO - SC-14
+ Crise d'hypoxie severe
+==============================================================================
+
+ Classe             : F. Validation
+ Nature de la faute : aucune - evenement reel
+ Support technique  : senscript
+ Niveau de priorite : recommande
+ Verite terrain     : vrai positif environnemental
+
+------------------------------------------------------------------------------
+ REALITE MODELISEE
+------------------------------------------------------------------------------
+ Episode de canicule avec stratification thermique et effondrement de
+ l'oxygene dissous, coherent avec la correlation temperature / oxygene
+ mesuree a K1 (r = -0.885). Ce n'est PAS une panne : c'est l'evenement que
+ le systeme existe pour detecter.
+
+------------------------------------------------------------------------------
+ COMPORTEMENT ATTENDU DU SYSTEME DE DETECTION
+------------------------------------------------------------------------------
+ Alertes CRITIQUE soutenues sur S4, alertes sur S1 et S5. Fournit les vrais
+ positifs indispensables au calcul de la sensibilite du systeme : sans ce
+ scenario, la matrice de confusion est incomplete.
+
+------------------------------------------------------------------------------
+ MISE EN OEUVRE
+------------------------------------------------------------------------------
+ Attacher aux capteurs les scripts du dossier scenarios/SC-14/.
+ Ne modifier aucun autre parametre.
+
+------------------------------------------------------------------------------
+ PARAMETRES EFFECTIFS DE L'INJECTION
+------------------------------------------------------------------------------
+   S1   transformation : offset
+        delta_final              : 2.0
+        emissions                : 48
+   S4   transformation : crise
+        emissions                : 48
+        valeur_finale            : 1.2
+   S5   transformation : offset
+        delta_final              : -25.0
+        emissions                : 48
+
+------------------------------------------------------------------------------
+ RESULTAT OBSERVE  (a completer apres execution)
+------------------------------------------------------------------------------
+   Instant reel de la panne t_panne      : ......... s
+   Instant de la premiere alerte         : ......... s
+   Delai de detection                    : ......... s
+   Type d'alerte levee                   : ..................
+   PDR observe                           : ......... %
+   Energie moyenne consommee             : ......... J
+   Classement dans la matrice de confusion :
+     [ ] vrai positif   [ ] faux negatif
+     [ ] faux positif   [ ] vrai negatif
+   Interpretation (ecart, cause mecanique, consequence terrain) :
+     ........................................................
+     ........................................................
+     ........................................................
+
+==============================================================================

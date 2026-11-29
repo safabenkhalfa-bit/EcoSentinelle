@@ -1,0 +1,97 @@
+==============================================================================
+ FICHE DE CAMPAGNE - SC-5
+ Eco-Sentinelle, station K1, lagune de Korba
+==============================================================================
+
+ Scenario      : Derive du capteur S2 (pH)
+ Archive le    : 2026-08-10 14:13:54
+ Note          : derive pH sur S2, max 8.90
+
+------------------------------------------------------------------------------
+ SENSCRIPTS ATTACHES AUX NOEUDS
+------------------------------------------------------------------------------
+   GW_passerelle.csc
+   S1_temperature.csc
+   S2_ph.csc
+   S3_conductivite.csc
+   S4_oxygene.csc
+   S5_potentiel.csc
+   S5_redox.csc
+
+------------------------------------------------------------------------------
+ VOLUMETRIE
+------------------------------------------------------------------------------
+   Journal de simulation : 6900 lignes
+   Mesures supervisees   : 390
+   Alertes journalisees  : 267
+
+------------------------------------------------------------------------------
+ A REMPLIR APRES LECTURE DU RAPPORT DE METRIQUES
+------------------------------------------------------------------------------
+   Instant reel de la panne (t_panne)  : ......... s
+   Instant de la premiere alerte       : ......... s
+   Delai de detection                  : ......... s
+   Interpretation de l'ecart avec SC-0 :
+     ....................................................
+     ....................................................
+Instant reel de la panne (t_panne)  : 48 s
+   Instant de la premiere alerte       : AUCUNE
+   Delai de detection                  : non defini (panne non detectee)
+
+   METRIQUES OBSERVEES
+     Duree analysee     : 102.39 s
+     Messages           : 260 (52 par noeud) - identique a SC-0
+     PDR                : 100.00 % - identique a SC-0
+     Energie moyenne    : 2.299249 J - identique a SC-0
+     Autonomie          : 237.0 h - identique a SC-0
+     pH de S2           : min 8.46 / moy 8.67 / max 8.90
+     pH de S2 en SC-0   : min 8.46 / moy 8.59 / max 8.73
+     Alertes pH         : 0
+
+   CLASSEMENT DANS LA MATRICE DE CONFUSION
+     [ ] vrai positif      [X] FAUX NEGATIF
+     [ ] faux positif      [ ] vrai negatif
+
+   INTERPRETATION
+     1. Indiscernabilite complete de SC-0
+        Toutes les metriques techniques sont rigoureusement
+        identiques a la campagne de reference : meme nombre de
+        messages, meme PDR, meme energie consommee au millieme de
+        joule, meme nombre d'alertes de seuil. Aucun indicateur du
+        systeme ne permet de distinguer SC-5 de SC-0. La seule
+        difference mesurable est la moyenne du pH, qui passe de 8.59
+        a 8.67, et son maximum, de 8.73 a 8.90.
+
+     2. Faux negatif structurel de la detection par seuils
+        La derive est construite pour culminer a 8.90, sous le seuil
+        d'alerte de 9.0, et reste dans la plage documentee a K1
+        (8.0 a 9.25). Aucune regle instantanee ne peut donc la
+        detecter : la panne n'est pas manquee par defaut de reglage,
+        elle est indetectable par principe avec une detection fondee
+        sur la valeur instantanee.
+
+     3. Gravite operationnelle
+        Contrairement a SC-1, SC-2 et SC-3 ou l'absence de donnee
+        finit par etre remarquee, SC-5 produit des donnees continues,
+        plausibles et fausses. Un operateur consultant le tableau de
+        bord verrait un systeme en parfait etat de fonctionnement.
+        Les mesures corrompues alimenteraient les analyses
+        environnementales et les rapports de suivi de la lagune sans
+        que rien ne signale leur invalidite.
+
+     4. Justification experimentale de la perspective d'extension
+        Ce resultat negatif fournit la justification quantifiee de
+        l'extension vers une detection par apprentissage automatique
+        annoncee dans l'etat de l'art. Une methode fondee sur la
+        tendance temporelle, sur la coherence inter-parametres ou sur
+        un modele appris du comportement nominal pourrait detecter
+        une derive de 0.32 unite pH sur 24 cycles, la ou une regle de
+        seuil est structurellement aveugle.
+
+     5. Sensibilite du systeme de detection
+        Sur les quatre campagnes de panne realisees, trois sont
+        detectees (SC-1, SC-2, SC-3) et une ne l'est pas (SC-5),
+        soit une sensibilite de 75 %. La campagne de reference SC-0
+        ne produit aucune fausse alerte de panne, ce qui confirme une
+        specificite satisfaisante vis-a-vis des pannes materielles.
+==============================================================================

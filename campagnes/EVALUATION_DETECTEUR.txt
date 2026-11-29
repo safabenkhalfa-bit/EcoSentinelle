@@ -1,0 +1,114 @@
+==============================================================================
+ ECO-SENTINELLE - EVALUATION DU DETECTEUR MULTIVARIE
+ Station K1, lagune de Korba
+==============================================================================
+
+------------------------------------------------------------------------------
+ 1. MODELE APPRIS SUR LA CAMPAGNE DE REFERENCE
+------------------------------------------------------------------------------
+
+ PARAMETRE                R2   SEUIL RESIDU   SEUIL DERIVE
+ ------------------------------------------------------------
+ temperature          0.7081         0.9851         2.2677
+ ph                   0.6437         0.1351         0.2436
+ conductivite         0.0503         0.5324         0.3894
+ oxygene_dissous      0.7392         1.1406         2.8599
+ redox                0.4208         9.0189        10.4682
+
+ Les seuils sont fixes a 4 ecarts-types du residu pour la
+ coherence et a 3 fois la derive maximale observee en
+ fonctionnement nominal pour la tendance. Ces marges garantissent
+ l'absence de fausse alerte sur la campagne de reference.
+
+------------------------------------------------------------------------------
+ 2. RESULTATS PAR CAMPAGNE
+------------------------------------------------------------------------------
+
+ CAMPAGNE     t 1re    REGLES          MULTIVARIE      COMBINAISON    
+ --------------------------------------------------------------------------
+ SC-0         -        vrai negatif    vrai negatif    vrai negatif   
+ SC-0-T       -        vrai negatif    vrai negatif    vrai negatif   
+ SC-1         -        vrai positif    faux negatif    vrai positif   
+ SC-2         -        vrai positif    faux negatif    vrai positif   
+ SC-3         -        vrai positif    faux negatif    vrai positif   
+ SC-4A-290    16.0 s   faux negatif    vrai positif    vrai positif   
+ SC-4A-330    -        vrai negatif    vrai negatif    vrai negatif   
+ SC-4A-500    -        vrai negatif    vrai negatif    vrai negatif   
+ SC-4B        -        vrai positif    faux negatif    vrai positif   
+ SC-4B-010    -        vrai positif    faux negatif    vrai positif   
+ SC-4B-060-R1 6.6 s    vrai positif    vrai positif    vrai positif   
+ SC-4B-060-R2 7.3 s    vrai positif    vrai positif    vrai positif   
+ SC-4B-060-R3 -        vrai positif    faux negatif    vrai positif   
+ SC-4B-090-R1 -        vrai positif    faux negatif    vrai positif   
+ SC-4B-090-R2 7.8 s    vrai positif    vrai positif    vrai positif   
+ SC-4C-000    6.0 s    vrai positif    vrai positif    vrai positif   
+ SC-4C-100    5.5 s    vrai positif    vrai positif    vrai positif   
+ SC-4C-200    7.3 s    vrai positif    vrai positif    vrai positif   
+ SC-4C-300    6.0 s    vrai positif    vrai positif    vrai positif   
+ SC-4C-400    7.2 s    vrai positif    vrai positif    vrai positif   
+ SC-5         66.0 s   faux negatif    vrai positif    vrai positif   
+ SC-5-T       66.0 s   faux negatif    vrai positif    vrai positif   
+
+------------------------------------------------------------------------------
+ 3. COMPARAISON DES DEUX APPROCHES
+------------------------------------------------------------------------------
+
+                               REGLES    MULTIVARIE   COMBINAISON
+ ------------------------------------------------------------------
+ Vrais positifs                    15            11            18
+ Faux negatifs                      3             7             0
+ Faux positifs                      0             0             0
+ Vrais negatifs                     4             4             4
+ ------------------------------------------------------------------
+ Sensibilite                   83.3 %        61.1 %       100.0 %
+ Specificite                  100.0 %       100.0 %       100.0 %
+
+------------------------------------------------------------------------------
+ COMPLEMENTARITE DES DEUX APPROCHES
+------------------------------------------------------------------------------
+
+ Detectees par les seules regles de seuil : SC-1, SC-2, SC-3, SC-4B, SC-4B-010, SC-4B-060-R3, SC-4B-090-R1
+   Ces campagnes correspondent a des defaillances de
+   noeud : le capteur cesse d'emettre. Le detecteur
+   multivarie, qui exige la presence simultanee des cinq
+   parametres, ne peut alors rien evaluer. L'absence de
+   donnee releve de la regle de silence.
+
+ Detectees par le seul detecteur multivarie : SC-4A-290, SC-5, SC-5-T
+   Ces campagnes correspondent a des defaillances de
+   donnee : le capteur emet, mais sa valeur est fausse
+   tout en restant dans sa plage normale. Aucune regle
+   de seuil ne peut les detecter.
+
+ Les deux approches ne se substituent donc pas l'une a
+ l'autre : elles couvrent deux familles disjointes de
+ defaillances. Leur combinaison porte la sensibilite a 100.0 %,
+ contre 83.3 % pour les regles seules.
+
+ Defaillances detectees par le detecteur multivarie et
+ ignorees par les regles de seuil :
+   SC-4A-290, SC-5, SC-5-T
+
+------------------------------------------------------------------------------
+ 4. INTERPRETATION
+------------------------------------------------------------------------------
+
+ Le detecteur multivarie ne surveille pas la valeur d'un capteur
+ mais sa coherence avec les quatre autres. Cette approche repose
+ sur le fait que les parametres physico-chimiques d'une lagune
+ ne varient pas independamment : la temperature gouverne la
+ solubilite de l'oxygene, l'activite photosynthetique lie le pH
+ a l'oxygene, et la conductivite suit la temperature.
+
+ Une defaillance qui maintient la valeur dans sa plage normale,
+ comme une derive lente ou un blocage, rompt neanmoins ces
+ relations. Elle devient donc detectable, alors qu'elle echappe
+ par construction a toute regle portant sur la valeur seule.
+
+ L'apprentissage ne porte que sur la campagne de reference :
+ le detecteur ne connait que le fonctionnement nominal et
+ signale ce qui s'en ecarte. Cette approche, dite de detection
+ de nouveaute, ne suppose pas de disposer d'exemples de pannes,
+ ce qui correspond a la situation d'un deploiement reel.
+
+==============================================================================

@@ -1,0 +1,56 @@
+==============================================================================
+ FICHE DE SCENARIO - SC-5
+ Derive lente lineaire (S2) - biofouling
+==============================================================================
+
+ Classe             : A. Perception
+ Nature de la faute : valeur
+ Support technique  : senscript
+ Niveau de priorite : noyau
+ Verite terrain     : faux negatif
+
+------------------------------------------------------------------------------
+ REALITE MODELISEE
+------------------------------------------------------------------------------
+ Colonisation biologique de l'electrode et vieillissement de la membrane.
+ Probleme numero un des capteurs immerges en milieu lagunaire,
+ particulierement en ete. Les valeurs restent plausibles mais sont fausses.
+
+------------------------------------------------------------------------------
+ COMPORTEMENT ATTENDU DU SYSTEME DE DETECTION
+------------------------------------------------------------------------------
+ AUCUNE alerte : la derive s'arrete a 8.90, sous le seuil de 9.0. Faux
+ negatif structurel de la detection par seuils, a documenter tel quel.
+
+------------------------------------------------------------------------------
+ MISE EN OEUVRE
+------------------------------------------------------------------------------
+ Attacher aux capteurs les scripts du dossier scenarios/SC-5/.
+ Ne modifier aucun autre parametre.
+
+------------------------------------------------------------------------------
+ PARAMETRES EFFECTIFS DE L'INJECTION
+------------------------------------------------------------------------------
+   S2   transformation : derive
+        coefficient_par_cycle    : 0.0131
+        emissions                : 48
+        valeur_maximale          : 8.9
+
+------------------------------------------------------------------------------
+ RESULTAT OBSERVE  (a completer apres execution)
+------------------------------------------------------------------------------
+   Instant reel de la panne t_panne      : ......... s
+   Instant de la premiere alerte         : ......... s
+   Delai de detection                    : ......... s
+   Type d'alerte levee                   : ..................
+   PDR observe                           : ......... %
+   Energie moyenne consommee             : ......... J
+   Classement dans la matrice de confusion :
+     [ ] vrai positif   [ ] faux negatif
+     [ ] faux positif   [ ] vrai negatif
+   Interpretation (ecart, cause mecanique, consequence terrain) :
+     ........................................................
+     ........................................................
+     ........................................................
+
+==============================================================================

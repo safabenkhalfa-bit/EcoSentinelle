@@ -1,0 +1,13 @@
+List of parameters
+------------------------------------------
+device_type:1
+device_id:10
+device_longitude:10.908871293067932
+device_latitude:36.64231785397711
+device_elevation:0.0
+device_radius:200.0
+device_hide:0
+device_pic:0
+device_draw_battery:false
+device_sensor_unit_radius:20.0
+device_script_file_name:S7_niveau.csc

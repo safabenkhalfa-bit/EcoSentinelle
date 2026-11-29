@@ -1,0 +1,31 @@
+==============================================================================
+ VALIDATION DU GENERATEUR K1 CONTRE DES DONNEES REELLES
+ Serie : series_config_K1_v3\K1_complet.csv  (17520 mesures, 2026-01-01 -> 2026-12-31)
+==============================================================================
+
+A. VALEURS PUBLIEES A K1 (Rahmouni et al., 2016) - controle de coherence
+   (ces valeurs ont servi a la calibration : accord attendu)
+   Grandeur     Reference              Genere moy (P5-P95)      Rang %     z          Dans plage
+   Salinite     4.06 g/L (mesure ponct 3.98 (2.65-4.86)         44.7       +0.10      -
+   Temperature  21.0-32.0 degC (plage  27.00 (21.38-33.25)      -          -          81.4 %
+   pH           8.0-8.5 - (plage K1 es 8.39 (8.19-8.62)         -          -          75.2 %
+
+B. CONTROLE PHYSIQUE INDEPENDANT : conductivite a 25 degC (PSS-78)
+   Generateur : C25 = k_S x S = 1.55 x 4.06 = 6.29 mS/cm
+   PSS-78     : C25(S = 4.06) = 7.38 mS/cm  -> ecart -14.7 %
+   k_S equivalent PSS-78 a S = 4.06 : 1.817 mS/cm par g/L
+   (approximation : salinite en g/L assimilee a la salinite pratique)
+
+C. DONNEES REELLES A LA COORDONNEE K1 : air ERA5 (Open-Meteo)
+   Fichier air : series_v3\anomalies_air_K1.json
+   Periode commune : 274 jours (2026-01-01 -> 2026-10-01)
+   Correlation eau/air (meme jour)      : r = 0.956
+   Decalage optimal (0-15 j)            : 1 j (r = 0.969)
+   Pente de regression eau ~ air        : 0.55 degC/degC
+   Cycle annuel eau : amplitude 4.96 degC, maximum jour 207
+   Cycle annuel air : amplitude 8.41 degC, maximum jour 226
+   Rapport d'amplitude eau/air          : 0.59 ; retard de phase -20 j
+   Moyenne eau - moyenne air            : +7.47 degC
+   Ecart-type du residu eau|air         : 1.14 degC
+
+Figure : resultats_ml\validation_generateur\N13_validation_generateur.png

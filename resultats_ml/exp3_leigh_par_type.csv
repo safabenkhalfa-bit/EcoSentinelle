@@ -1,0 +1,13 @@
+site_test;capteur;type;points;detectes_pct
+Pioneer;Level;pic;2;100.0
+Pioneer;Cond;autre;114;78.94736842105263
+Pioneer;Cond;biais;2;100.0
+Pioneer;Cond;derive;397;0.0
+Pioneer;Cond;pic;2;50.0
+Pioneer;Tur;autre;718;7.242339832869081
+Pioneer;Tur;biais;3;33.33333333333333
+Pioneer;Tur;pic;6;16.666666666666664
+Sandy;Level;autre;1;0.0
+Sandy;Tur;biais;1;0.0
+Sandy;Tur;bruit;914;2.735229759299781
+Sandy;Tur;pic;3;0.0

@@ -1,0 +1,407 @@
+{
+ "cartes": {
+  "fr ML-01": [
+   "Résultat de l'analyse",
+   "Dernière analyse enregistrée pour cette campagne (relancez « Analyser la campagne » pour la refaire).",
+   "Détectée",
+   "En bref",
+   "Le système a trouvé la panne 23 h après son début, sur le bon capteur, sans fausse alerte.",
+   "Délai de détection",
+   "(?)",
+   "23 h",
+   "46 cycles",
+   "Fausses alertes",
+   "(?)",
+   "0",
+   "Capteur désigné",
+   "(?)",
+   "S4",
+   "(correct)",
+   "Type majoritaire",
+   "(?)",
+   "dérive",
+   "Explication",
+   "coherence avec S5 rompue; incoherent avec l'ensemble des autres capteurs; variabilite inhabituelle de la mesure",
+   "Source : supervision_ml\\historique_ML-01.json (exécutée le 2026-11-27 23:25)"
+  ],
+  "fr ML-09-R": [
+   "Résultat de l'analyse",
+   "Dernière analyse enregistrée pour cette campagne (relancez « Analyser la campagne » pour la refaire).",
+   "Détectée, avec fausses alertes",
+   "En bref",
+   "Le système a trouvé la panne 8,5 h après son début, sur le bon capteur, avec 26 fausses alertes.",
+   "Délai de détection",
+   "(?)",
+   "8,5 h",
+   "17 cycles",
+   "Fausses alertes",
+   "(?)",
+   "26",
+   "Capteur désigné",
+   "(?)",
+   "S2",
+   "(correct)",
+   "Type majoritaire",
+   "(?)",
+   "dérive  (réel : biais)",
+   "Explication",
+   "ecart avec S1 qui s'accumule depuis 6 h; pente anormale sur 2 jours; ecart avec S1 qui s'accumule depuis 2 jours",
+   "Source : supervision_ml\\historique_ML-09-R.json (exécutée le 2026-11-01 02:57)"
+  ],
+  "fr ML-09-R-v2": [
+   "Résultat de l'analyse",
+   "Dernière analyse enregistrée pour cette campagne (relancez « Analyser la campagne » pour la refaire).",
+   "Détectée",
+   "En bref",
+   "Le système a trouvé la panne 8,5 h après son début, sur le bon capteur, sans fausse alerte.",
+   "Délai de détection",
+   "(?)",
+   "8,5 h",
+   "17 cycles",
+   "Fausses alertes",
+   "(?)",
+   "0",
+   "Capteur désigné",
+   "(?)",
+   "S2",
+   "(correct)",
+   "Type majoritaire",
+   "(?)",
+   "dérive  (réel : biais)",
+   "Explication",
+   "ecart avec S1 qui s'accumule depuis 6 h; pente anormale sur 2 jours; ecart avec S1 qui s'accumule depuis 2 jours",
+   "Source : supervision_ml\\historique_ML-09-R-v2.json (exécutée le 2026-11-03 00:21)"
+  ],
+  "en ML-01": [
+   "Analysis result",
+   "Last recorded analysis of this campaign (run “Analyse the campaign” again to redo it).",
+   "Detected",
+   "In short",
+   "The system found the fault 23 h after it started, on the right sensor, with no false alarm.",
+   "Detection delay",
+   "(?)",
+   "23 h",
+   "46 cycles",
+   "False alarms",
+   "(?)",
+   "0",
+   "Identified sensor",
+   "(?)",
+   "S4",
+   "(correct)",
+   "Majority type",
+   "(?)",
+   "drift",
+   "Explanation",
+   "coherence with S5 broken; inconsistent with all the other sensors; unusual variability of the reading",
+   "Source: supervision_ml\\historique_ML-01.json (run on 2026-11-27 23:25)"
+  ],
+  "en ML-09-R": [
+   "Analysis result",
+   "Last recorded analysis of this campaign (run “Analyse the campaign” again to redo it).",
+   "Detected, with false alarms",
+   "In short",
+   "The system found the fault 8.5 h after it started, on the right sensor, with 26 false alarms.",
+   "Detection delay",
+   "(?)",
+   "8.5 h",
+   "17 cycles",
+   "False alarms",
+   "(?)",
+   "26",
+   "Identified sensor",
+   "(?)",
+   "S2",
+   "(correct)",
+   "Majority type",
+   "(?)",
+   "drift  (actual: bias)",
+   "Explanation",
+   "deviation from S1 building up for 6 h; abnormal slope over 2 days; deviation from S1 building up for 2 days",
+   "Source: supervision_ml\\historique_ML-09-R.json (run on 2026-11-01 02:57)"
+  ],
+  "en ML-09-R-v2": [
+   "Analysis result",
+   "Last recorded analysis of this campaign (run “Analyse the campaign” again to redo it).",
+   "Detected",
+   "In short",
+   "The system found the fault 8.5 h after it started, on the right sensor, with no false alarm.",
+   "Detection delay",
+   "(?)",
+   "8.5 h",
+   "17 cycles",
+   "False alarms",
+   "(?)",
+   "0",
+   "Identified sensor",
+   "(?)",
+   "S2",
+   "(correct)",
+   "Majority type",
+   "(?)",
+   "drift  (actual: bias)",
+   "Explanation",
+   "deviation from S1 building up for 6 h; abnormal slope over 2 days; deviation from S1 building up for 2 days",
+   "Source: supervision_ml\\historique_ML-09-R-v2.json (run on 2026-11-03 00:21)"
+  ]
+ },
+ "restes_francais_en": [
+  "Lagune de Korba",
+  "Rahmouni et al., 2016",
+  "Schematic positions: sectors after Rahmouni et al. (2016). Only K1 has measured coordinates."
+ ],
+ "explorer": {
+  "fr": [
+   [
+    "PANNES DE CAPTEURS",
+    [
+     [
+      "PM-01",
+      "Détectée"
+     ],
+     [
+      "PM-02",
+      "Non détectée"
+     ],
+     [
+      "PM-03",
+      "Détectée"
+     ],
+     [
+      "PM-04",
+      "Détectée"
+     ],
+     [
+      "PM-05",
+      "Non détectée"
+     ],
+     [
+      "PM-06",
+      "Non détectée"
+     ],
+     [
+      "PM-07",
+      "Non détectée"
+     ],
+     [
+      "PM-08",
+      "Non détectée"
+     ],
+     [
+      "PM-09",
+      "Détectée, avec fausses alertes"
+     ],
+     [
+      "PM-10",
+      "Détectée"
+     ],
+     [
+      "PM-11",
+      "Témoin"
+     ],
+     [
+      "PM-12",
+      "Détectée, avec fausses alertes"
+     ],
+     [
+      "PM-13",
+      "Détectée"
+     ]
+    ]
+   ],
+   [
+    "PROBLÈMES DE RÉSEAU ET D'ÉNERGIE",
+    [
+     [
+      "DR-00",
+      "voir la fiche"
+     ],
+     [
+      "DR-00T",
+      "voir la fiche"
+     ],
+     [
+      "DR-01",
+      "voir la fiche"
+     ],
+     [
+      "DR-01P",
+      "voir la fiche"
+     ],
+     [
+      "DR-02",
+      "voir la fiche"
+     ],
+     [
+      "DR-03",
+      "voir la fiche"
+     ],
+     [
+      "DR-04",
+      "voir la fiche"
+     ],
+     [
+      "DR-05",
+      "voir la fiche"
+     ],
+     [
+      "DR-06",
+      "voir la fiche"
+     ],
+     [
+      "DR-07",
+      "voir la fiche"
+     ],
+     [
+      "DR-07T",
+      "voir la fiche"
+     ],
+     [
+      "DR-08",
+      "voir la fiche"
+     ],
+     [
+      "DR-09",
+      "voir la fiche"
+     ],
+     [
+      "DR-10",
+      "voir la fiche"
+     ]
+    ]
+   ]
+  ],
+  "en": [
+   [
+    "SENSOR FAULTS",
+    [
+     [
+      "PM-01",
+      "Detected"
+     ],
+     [
+      "PM-02",
+      "Not detected"
+     ],
+     [
+      "PM-03",
+      "Detected"
+     ],
+     [
+      "PM-04",
+      "Detected"
+     ],
+     [
+      "PM-05",
+      "Not detected"
+     ],
+     [
+      "PM-06",
+      "Not detected"
+     ],
+     [
+      "PM-07",
+      "Not detected"
+     ],
+     [
+      "PM-08",
+      "Not detected"
+     ],
+     [
+      "PM-09",
+      "Detected, with false alarms"
+     ],
+     [
+      "PM-10",
+      "Detected"
+     ],
+     [
+      "PM-11",
+      "Control"
+     ],
+     [
+      "PM-12",
+      "Detected, with false alarms"
+     ],
+     [
+      "PM-13",
+      "Detected"
+     ]
+    ]
+   ],
+   [
+    "NETWORK AND POWER PROBLEMS",
+    [
+     [
+      "DR-00",
+      "see details"
+     ],
+     [
+      "DR-00T",
+      "see details"
+     ],
+     [
+      "DR-01",
+      "see details"
+     ],
+     [
+      "DR-01P",
+      "see details"
+     ],
+     [
+      "DR-02",
+      "see details"
+     ],
+     [
+      "DR-03",
+      "see details"
+     ],
+     [
+      "DR-04",
+      "see details"
+     ],
+     [
+      "DR-05",
+      "see details"
+     ],
+     [
+      "DR-06",
+      "see details"
+     ],
+     [
+      "DR-07",
+      "see details"
+     ],
+     [
+      "DR-07T",
+      "see details"
+     ],
+     [
+      "DR-08",
+      "see details"
+     ],
+     [
+      "DR-09",
+      "see details"
+     ],
+     [
+      "DR-10",
+      "see details"
+     ]
+    ]
+   ]
+  ]
+ },
+ "selecteur_fr": [
+  "Korba — station K1",
+  "Site d'essai fictif (profil océanique)"
+ ],
+ "page_K7_fr": "accueil",
+ "cles_non_traduites_fr": [],
+ "selecteur_en": [
+  "Korba — K1 station",
+  "Fictitious test site (oceanic profile)"
+ ],
+ "page_K7_en": "accueil",
+ "cles_non_traduites_en": []
+}

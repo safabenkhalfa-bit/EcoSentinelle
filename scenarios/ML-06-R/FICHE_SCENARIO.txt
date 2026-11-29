@@ -1,0 +1,13 @@
+CAMPAGNE ML-06-R
+hiver - S4 - derive
+
+Periode simulee : 2 jour(s) a partir du 2026-01-25 00:00:00 (96 mesures, 30 min reelles = 2 s simulees, 192 s dans CupCarbon)
+Topologie : capteurs -> S6 (relais) -> SINK_9 ; S6 doit avoir S6_relais.csc
+Panne : derive sur S4 a partir du cycle 12 (t = 24 s simule, 2026-01-25 +6 h)
+Amplitude (Ghinea et al. 2023) en ecart-type annuel : 1.41
+
+Etapes :
+  1. CupCarbon ferme : Copy-Item scenarios\ML-06-R\*.csc scripts\ -Force
+  2. Ouvrir CupCarbon, lancer la simulation, attendre la fin + 5 s
+  3. py detecteur_ml_cupcarbon.py ML-06-R
+  4. py archiver_campagne.py ML-06-R

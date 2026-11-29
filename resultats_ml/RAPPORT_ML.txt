@@ -1,0 +1,206 @@
+==============================================================================
+ ECO-SENTINELLE - DETECTION D'ANOMALIES DE CAPTEURS (apprentissage)
+==============================================================================
+
+ Construction des donnees d'entrainement...
+   Ponds reel  : 357540 lignes (instant x capteur), 8468 anormales (experts)
+   Ponds synth : 715080 lignes, 12050 en panne injectee
+   Agua Hedionda 2018 synth : 16800 lignes, 829 en panne
+
+==============================================================================
+ EXPERIENCE 1 - Ponds : entrainer sur 3 sondes, tester sur la 4e
+   Test UNIQUEMENT sur les etiquettes reelles des experts.
+   Deux modeles : RF_reel+synth (etiquettes experts + pannes injectees)
+                  RF_synth      (pannes injectees seulement)
+==============================================================================
+
+ Test sur Sonde04 : 22550 instants (235 jours), 0 anormaux   [seuils RF 0.73 / 0.55]
+   RF_reel+synth  episodes detectes 0/0   fausses alarmes 0.25/jour   
+   RF_synth       episodes detectes 0/0   fausses alarmes 0.25/jour   
+   IF             episodes detectes 0/0   fausses alarmes 0.11/jour   
+
+ Test sur Sonde07 : 22550 instants (235 jours), 962 anormaux   [seuils RF 0.71 / 0.56]
+   RF_reel+synth  episodes detectes 2/2   fausses alarmes 0.32/jour   precision=0.174  rappel=0.088  F1=0.117  AUC=0.692
+   RF_synth       episodes detectes 1/2   fausses alarmes 0.27/jour   precision=0.030  rappel=0.007  F1=0.012  AUC=0.304
+   IF             episodes detectes 2/2   fausses alarmes 0.11/jour   precision=0.020  rappel=0.005  F1=0.008  AUC=0.618
+
+ Test sur Sonde10 : 21735 instants (226 jours), 97 anormaux   [seuils RF 0.71 / 0.59]
+   RF_reel+synth  episodes detectes 1/1   fausses alarmes 0.39/jour   precision=0.020  rappel=0.165  F1=0.035  AUC=0.860
+   RF_synth       episodes detectes 1/1   fausses alarmes 0.70/jour   precision=0.012  rappel=0.082  F1=0.020  AUC=0.528
+   IF             episodes detectes 0/1   fausses alarmes 0.23/jour   precision=0.000  rappel=0.000  F1=0.000  AUC=0.498
+
+ Test sur Sonde15 : 22550 instants (235 jours), 1058 anormaux   [seuils RF 0.59 / 0.58]
+   RF_reel+synth  episodes detectes 2/2   fausses alarmes 0.37/jour   precision=0.316  rappel=0.193  F1=0.240  AUC=0.779
+   RF_synth       episodes detectes 2/2   fausses alarmes 0.29/jour   precision=0.108  rappel=0.026  F1=0.043  AUC=0.461
+   IF             episodes detectes 2/2   fausses alarmes 0.18/jour   precision=0.043  rappel=0.017  F1=0.024  AUC=0.624
+
+ TOTAL (4 sondes, niveau point) :
+   RF_reel+synth  precision=0.138  rappel=0.144  F1=0.141  AUC=0.704
+   RF_synth       precision=0.031  rappel=0.020  F1=0.025  AUC=0.407
+   IF             precision=0.017  rappel=0.011  F1=0.013  AUC=0.610
+
+==============================================================================
+ EXPERIENCE 2 - LeXPLORE : etiquettes par capteur (temperature, conductivite)
+   80 % des profils pour entrainer, 20 % pour tester (separation par profil)
+==============================================================================
+ Temperature   : precision=0.472  rappel=0.910  F1=0.621  AUC=0.997   (357 anomalies / 61817 points)
+ Conductivity  : precision=0.828  rappel=0.067  F1=0.124  AUC=0.817   (10857 anomalies / 61817 points)
+  Limite : profileur vertical (0-53 m). Beaucoup d'anomalies sont liees a la
+  position (surface hors de l'eau, fond) : non transposable a K1 (capteur fixe).
+
+ Leigh et al. 2019 : 33888 lignes, 2163 anormales (etiquettes par capteur)
+
+==============================================================================
+ EXPERIENCE 3 - Leigh et al. 2019 : etiquettes par capteur ET par type
+   entrainer sur un site (+ Ponds + AHL), tester sur l'autre site
+==============================================================================
+ Test sur Pioneer :
+   Level    2 anomalies  episodes detectes 2/2  fausses alarmes 0.41/jour  precision=0.001  rappel=1.000  F1=0.002  AUC=0.996
+         type pic      :   2 points, 100 % detectes
+   Cond   515 anomalies  episodes detectes 3/3  fausses alarmes 0.14/jour  precision=0.134  rappel=0.181  F1=0.154  AUC=0.397
+         type autre    : 114 points,  79 % detectes
+         type biais    :   2 points, 100 % detectes
+         type derive   : 397 points,   0 % detectes
+         type pic      :   2 points,  50 % detectes
+   Tur    727 anomalies  episodes detectes 4/7  fausses alarmes 0.09/jour  precision=0.112  rappel=0.074  F1=0.089  AUC=0.429
+         type autre    : 718 points,   7 % detectes
+         type biais    :   3 points,  33 % detectes
+         type pic      :   6 points,  17 % detectes
+ Test sur Sandy :
+   Level    1 anomalies  episodes detectes 0/1  fausses alarmes 0.10/jour  precision=0.000  rappel=0.000  F1=0.000  AUC=0.997
+         type autre    :   1 points,   0 % detectes
+   Tur    918 anomalies  episodes detectes 2/3  fausses alarmes 0.06/jour  precision=0.065  rappel=0.027  F1=0.038  AUC=0.424
+         type biais    :   1 points,   0 % detectes
+         type bruit    : 914 points,   3 % detectes
+         type pic      :   3 points,   0 % detectes
+  Lecture : derive reelle (type H) et forte variabilite reelle (type E)
+  completent les pannes injectees ; sites jamais vus a l'entrainement.
+
+==============================================================================
+ MODELES FINAUX
+==============================================================================
+ RF_transfert (Ponds + AHL + Leigh)  : seuil calibre 0.695
+ Reference K1 : 332592 lignes, 8768 en panne injectee (hors fenetres de test)
+ RF_adapte (+ reference K1)          : seuil calibre 0.605
+ Classifieur du type de panne : 22977 lignes en panne (bruit 7040, derive 5613, blocage 5493, biais 4344, pic 487)
+ Importance des caracteristiques : bruit_rel 0.15, variab_rel 0.12, croise_moy_L 0.11, croise_moy_W 0.10, pente_long 0.08, croise_med 0.08, iso_pente 0.08, croise_best 0.07, ecart_long 0.07, iso_ecart 0.06, saut 0.04, residu 0.03, iso_residu 0.02
+
+==============================================================================
+ TEST EXTERNE - GECCO 2018 (eau potable, autre site, jamais vu)
+==============================================================================
+ 9301 pas de 15 min, 164 avec evenement
+   Random Forest    episodes detectes 5/10  fausses alarmes 1.16/jour  precision=0.015  rappel=0.098  F1=0.026  AUC=0.605
+   Isolation Forest episodes detectes 8/10  fausses alarmes 0.15/jour  precision=0.361  rappel=0.262  F1=0.304  AUC=0.819
+  Lecture : les evenements GECCO sont surtout des changements de qualite
+  d'eau, pas seulement des pannes : score attendu plus faible.
+
+==============================================================================
+ TEST FAUSSES ALERTES - Agua Hedionda (lagune reelle, aucune panne connue)
+==============================================================================
+ 2018 normal                        alarmes panne RF  6.87 %  IF  0.16 %  | regle OD<3  0.00 %
+     RF par capteur : Temperature (C) 4.2 %, Salinity 0.2 %, pH 3.1 %, DO (mg/L) 0.0 %
+ 2020 maree rouge (anoxie reelle)   alarmes panne RF  1.85 %  IF  0.61 %  | regle OD<3  7.77 %
+     RF par capteur : Temperature (C) 0.0 %, Salinity 0.6 %, pH 1.0 %, DO (mg/L) 0.3 %
+  Lecture : pendant la maree rouge l'oxygene tombe reellement a 0. La regle
+  OD<3 sonne (vrai evenement). Un detecteur de PANNE ideal ne sonne pas,
+  car plusieurs capteurs bougent ensemble (caracteristiques d'isolement).
+
+==============================================================================
+ EXPERIENCE 4 - Logan River Observatory : VRAIES pannes corrigees par
+   des techniciens (Jones et al. 2022). Test independant : aucune de ces
+   donnees n'a servi a l'entrainement. Pas ramene a 30 min (comme K1).
+==============================================================================
+ Codes qualite des techniciens sur les points corriges (les plus frequents) :
+   ph:2.0 (22909), stage:5.0 (22773), cond:10.0 (16611), do:10.0 (14577), ph:4.0 (13872), stage:16.0 (13156), cond:2.0 (9376), stage:4.0 (8290)
+
+ Modele RF_transfert (+ Isolation Forest), alarme = persistance 2 sur 3
+   'hasard' = memes alarmes decalees dans le temps (20 tirages) : part des
+   episodes qu'on 'detecterait' par simple coincidence avec ce taux d'alarmes.
+   variable      episodes  detectes   hasard bon capteur fausses/jour   rappel    AUC
+   Temperature        527       75 %      8 %         89 %         0.07       7 %   0.51
+   Conductivite       366       67 %     44 %         71 %         0.04       2 %   0.49
+   pH                 416       58 %     46 %         62 %         0.03       2 %   0.49
+   Oxygene            407       41 %     11 %         49 %         0.02       2 %   0.51
+   Niveau             197       81 %     52 %         92 %         0.05       2 %   0.51
+   Par type d'episode (toutes variables) :
+     court (<= 1 h)           889 episodes   56 % detectes  (hasard   4 %)
+     long (> 1 jour)          753 episodes   76 % detectes  (hasard  66 %)
+     moyen (< 1 jour)         271 episodes   51 % detectes  (hasard   3 %)
+
+ Modele RF_adapte (+ Isolation Forest), alarme = persistance 2 sur 3
+   'hasard' = memes alarmes decalees dans le temps (20 tirages) : part des
+   episodes qu'on 'detecterait' par simple coincidence avec ce taux d'alarmes.
+   variable      episodes  detectes   hasard bon capteur fausses/jour   rappel    AUC
+   Temperature        527       77 %     11 %         85 %         0.13       8 %   0.52
+   Conductivite       366       81 %     57 %         85 %         0.10       5 %   0.50
+   pH                 416       76 %     63 %         81 %         0.07       4 %   0.49
+   Oxygene            407       49 %     18 %         56 %         0.07       3 %   0.51
+   Niveau             197       89 %     64 %         97 %         0.14       8 %   0.51
+   Par type d'episode (toutes variables) :
+     court (<= 1 h)           889 episodes   59 % detectes  (hasard   7 %)
+     long (> 1 jour)          753 episodes   94 % detectes  (hasard  86 %)
+     moyen (< 1 jour)         271 episodes   59 % detectes  (hasard   7 %)
+  Lecture : episode = suite de points modifies par le technicien. 'Detecte' si
+  une alarme tombe dedans sur CETTE variable ; 'bon capteur' : parmi les episodes
+  ou la station a sonne, part ou l'alarme designe bien la variable corrigee.
+  La detection n'est un resultat que si elle depasse nettement le 'hasard'.
+  Limites : riviere de montagne (pas une lagune) ; certaines corrections sont
+  des ajustements infimes (debut de derive) ou des periodes d'entretien.
+
+==============================================================================
+ APPLICATION A K1 - pannes injectees dans UN capteur, 4 conditions
+   fenetre 4 jours ; panne de 2 jours a partir de 1.5 jours
+   RF_transfert : appris sur Ponds + Agua Hedionda + Leigh seulement
+   RF_adapte    : + periode de reference K1 (hors fenetres de test)
+==============================================================================
+   Amplitudes (Ghinea) en ecart-type annuel : S1_temperature 3.97, S2_ph 0.136, S3_conductivite 1.66, S4_oxygene_dissous 1.41, S5_redox 4.87, S7_niveau 5.66
+
+ Taux de detection (%) - 6 capteurs x 4 conditions x 3 repetitions = 72 cas par panne
+ (detection = alarme NOUVELLE pendant la panne, absente de la meme fenetre sans panne)
+methode  RF_transfert  RF_adapte    IF  RF_adapte+IF  Regle_seuil  Regle_tendance
+panne                                                                            
+derive           17.0       58.0  19.0          71.0         10.0             0.0
+biais            11.0       58.0  28.0          74.0         11.0            11.0
+pic               0.0       32.0  86.0          86.0         18.0             0.0
+bruit             8.0       31.0  29.0          38.0         17.0             0.0
+blocage         100.0      100.0   1.0         100.0          1.0             0.0
+
+ Delai median de detection (heures apres le debut de la panne) :
+methode  RF_transfert  RF_adapte    IF  RF_adapte+IF  Regle_seuil  Regle_tendance
+panne                                                                            
+derive           36.5       27.0  44.5          31.5         39.0             NaN
+biais            43.2       18.5   1.0           4.0          1.0             4.5
+pic               NaN       14.0  10.0          10.0         10.0             NaN
+bruit            33.5       11.2   3.5           4.5          7.8             NaN
+blocage           7.0        6.5  48.5           6.5          0.5             NaN
+
+ Fausses alertes (% du temps) SANS panne, selon la condition :
+methode     RF_transfert  RF_adapte   IF  RF_adapte+IF  Regle_seuil  Regle_tendance
+condition                                                                          
+ete_normal           0.0       0.00  0.0          0.00        19.17             0.0
+canicule             0.0       0.00  0.0          0.00        34.54             0.0
+pluie                0.0       2.76  0.0          2.76         0.00             0.0
+hiver                0.0       0.17  0.0          0.17         0.00             0.0
+
+ RF_adapte - detection (%) par condition et type de panne :
+panne       derive  biais   pic  bruit  blocage
+condition                                      
+ete_normal    33.0   72.0  39.0   33.0    100.0
+canicule      72.0   44.0  22.0   22.0    100.0
+pluie         56.0   67.0  22.0   33.0    100.0
+hiver         72.0   50.0  44.0   33.0    100.0
+
+ RF_adapte - capteur en panne correctement designe : 96 % des detections
+
+ Type de panne nomme par le classifieur (au moment de l'alerte, RF_adapte+IF) :
+   correct : 71 % des detections
+   matrice de confusion (lignes = vraie panne, colonnes = type predit) :
+type_predit  derive  biais  pic  bruit  blocage
+panne                                          
+derive           46      0    3      2        0
+biais            24      8    1     17        3
+pic               1      0   61      0        0
+bruit             1      0   25      1        0
+blocage           0      0    0      0       72
+
+ Duree totale : 318 s

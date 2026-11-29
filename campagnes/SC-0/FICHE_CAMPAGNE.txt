@@ -1,0 +1,105 @@
+==============================================================================
+ FICHE DE CAMPAGNE - SC-0
+ Eco-Sentinelle, station K1, lagune de Korba
+==============================================================================
+
+ Scenario      : Reference - aucune panne
+ Archive le    : 2026-08-09 17:54:42
+ Note          : reference, duree 102 s
+
+------------------------------------------------------------------------------
+ SENSCRIPTS ATTACHES AUX NOEUDS
+------------------------------------------------------------------------------
+   GW_passerelle.csc
+   S1_temperature.csc
+   S2_ph.csc
+   S3_conductivite.csc
+   S4_oxygene.csc
+   S5_redox.csc
+
+   Remarque : le fichier S5_potentiel.csc present dans le dossier scripts/
+   est un vestige d'une version anterieure. Il n'est attache a aucun noeud
+   et a ete supprime pour eviter toute ambiguite dans les archives.
+
+------------------------------------------------------------------------------
+ VOLUMETRIE
+------------------------------------------------------------------------------
+   Journal de simulation : 6918 lignes
+   Mesures supervisees   : 390
+   Alertes journalisees  : 267
+
+------------------------------------------------------------------------------
+ CONDITIONS EXPERIMENTALES
+------------------------------------------------------------------------------
+   Duree de simulation retenue    : 102 s pour toutes les campagnes du LT-5
+   Fenetre de donnees             : index 9600, 20 juillet 2026
+   Nombre de cycles par capteur   : 48
+   Delai entre deux emissions     : 2000 ms
+   Topologie                      : 5 capteurs en croix de 20 m + SINK_9
+                                    a 300 m
+   Radio                          : LoRa SF7, portee 1000 m, 14 dBm,
+                                    NID 13108
+   Batterie initiale CupCarbon    : 19160 J sur les cinq capteurs
+   Cout d'emission du pont MQTT   : 0.35 % par message, identique partout
+   Seuils du tableau de bord      : T > 30 degC, pH > 9.0,
+                                    variation COND > 20 %, OD < 3.0 mg/L,
+                                    ORP < 80 mV
+   Seuil de silence               : 15 s
+   Seuil de batterie faible       : 15 %
+
+------------------------------------------------------------------------------
+ RESULTATS
+------------------------------------------------------------------------------
+   Instant reel de la panne (t_panne)  : sans objet (campagne de reference)
+   Instant de la premiere alerte       : sans objet
+   Delai de detection                  : sans objet
+
+   METRIQUES DE REFERENCE
+     Duree analysee            : 102.39 s
+     Messages emis / recus     : 260 / 260
+     PDR                       : 100.00 %    Taux de perte : 0.00 %
+     Latence moyenne           : 0.000000 s
+     Messages par noeud        : 52 pour chacun des cinq capteurs
+     Energie consommee         : 2.2963 J a 2.3036 J
+     Autonomie extrapolee      : 236.5 h a 237.3 h
+     Alertes batterie          : 0
+     Alertes de seuil          : 260
+     Marquages Fog MARK/UNMARK : 26 marquages, 9 changements d'etat
+
+------------------------------------------------------------------------------
+ VALIDATION DU TEST DE NON-REGRESSION
+------------------------------------------------------------------------------
+   Aucune alerte de batterie, aucune perte de message, volume strictement
+   identique sur les cinq noeuds : la configuration nominale est saine et
+   peut servir de reference a l'ensemble des campagnes de panne.
+
+------------------------------------------------------------------------------
+ RESERVES METHODOLOGIQUES
+------------------------------------------------------------------------------
+   1. Alertes de fin de campagne
+      Cinq alertes de type SILENCE sont journalisees en fin de campagne.
+      Elles ne correspondent a aucune anomalie : elles sont levees
+      lorsque les noeuds cessent normalement d'emettre a l'issue des
+      48 cycles. Le tableau de bord ne peut pas distinguer une fin de
+      campagne d'une panne reelle. Ces alertes sont exclues de l'analyse,
+      et la meme exclusion est appliquee aux six campagnes afin de
+      preserver la comparabilite.
+
+   2. Alertes de seuil environnementales
+      Les 260 alertes de seuil sont legitimes. Elles refletent l'hypoxie
+      estivale reelle du 20 juillet : l'oxygene dissous descend a
+      2.21 mg/L, sous le seuil de 3.0 mg/L, la temperature depasse
+      30 degC et le potentiel redox reste inferieur a 80 mV. Elles
+      constituent le bruit de fond environnemental commun a toutes les
+      campagnes et ne doivent pas etre confondues avec des alertes de
+      panne.
+
+   3. Latence nulle
+      La latence de transmission mesuree est nulle. Le simulateur
+      horodate l'emission et la reception au sein du meme pas de
+      simulation pour une liaison directe a un saut. Cette metrique
+      n'est donc pas exploitable en l'etat et ne devient significative
+      qu'en presence de collisions ou de retransmissions, c'est-a-dire
+      dans la campagne SC-4B.
+
+==============================================================================

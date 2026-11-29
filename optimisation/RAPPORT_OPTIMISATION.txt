@@ -1,0 +1,197 @@
+==============================================================================
+ ECO-SENTINELLE - OPTIMISATION ENERGETIQUE
+ Autonomie des noeuds et couplage avec la detection
+==============================================================================
+
+------------------------------------------------------------------------------
+ 1. IDENTIFICATION DU MODELE ENERGETIQUE
+------------------------------------------------------------------------------
+
+ La consommation d'un noeud se decompose en une part de veille,
+ proportionnelle a la duree, et une part d'emission,
+ proportionnelle au nombre de messages :
+
+     E(T) = P_repos · T  +  N · E_emission
+
+ Ces deux termes sont identifies a partir de la campagne SC-1,
+ ou deux noeuds ont emis des volumes differents sur une meme
+ duree de simulation.
+
+   Noeud S1 : 52 messages, 2.120602 J
+   Noeud S4 : 28 messages, 1.925274 J
+   Duree commune : 102.39 s
+
+   E_emission = (2.120602 - 1.925274) / (52 - 28)
+              = 0.008139 J par message
+
+   P_repos    = (2.120602 - 52 x 0.008139) / 102.39
+              = 0.016578 W
+
+ Cette identification ne repose sur aucune hypothese exterieure :
+ les deux inconnues sont deduites de mesures produites par le
+ simulateur lui-meme.
+
+------------------------------------------------------------------------------
+ 2. VERIFICATION DU MODELE
+------------------------------------------------------------------------------
+
+ CAMPAGNE NOEUD    MESSAGES   MESUREE (J)   PREDITE (J)   ECART (J)
+ --------------------------------------------------------------------
+ SC-0     S1             52      2.303642      2.120602    0.183040
+ SC-0     S2             52      2.296320      2.120602    0.175718
+ SC-0     S3             52      2.296320      2.120602    0.175718
+ SC-0     S4             52      2.296320      2.120602    0.175718
+ SC-0     S5             52      2.303642      2.120602    0.183040
+ SC-1     S1             52      2.120602      2.120602    0.000000
+ SC-1     S2             52      2.113280      2.120602    0.007322
+ SC-1     S3             52      2.120602      2.120602    0.000000
+ SC-1     S4             28      1.925274      1.925274    0.000000
+ SC-1     S5             52      2.120602      2.120602    0.000000
+
+ Le modele reproduit exactement les consommations de la campagne
+ SC-1, dont il est issu. Un ecart apparait en revanche sur SC-0,
+ atteignant 0.183040 J, soit 8.6 % de la consommation mesuree.
+
+ Cet ecart est instructif. Les noeuds de SC-0 consomment plus que
+ ceux de SC-1 alors qu'ils emettent le meme nombre de messages
+ sur la meme duree. La difference tient a ce qu'ils recoivent
+ davantage : les cinq capteurs etant distants de vingt metres
+ pour une portee radio de mille metres, chacun entend les
+ emissions de ses voisins. En SC-1, le capteur S4 cessant
+ d'emettre, ses quatre voisins recoivent vingt-quatre messages
+ de moins et consomment d'autant moins.
+
+ La consommation comporte donc un troisieme terme, l'ecoute du
+ trafic voisin, que les donnees disponibles ne permettent pas
+ d'isoler des deux autres. Ce terme etant lui aussi
+ proportionnel au nombre d'emissions du reseau, il varie dans le
+ meme sens que le terme d'emission lorsque la periode change :
+ les tendances etablies dans la suite restent valides, mais les
+ autonomies calculees sont legerement optimistes.
+
+------------------------------------------------------------------------------
+ 3. AUTONOMIE EN FONCTION DE LA PERIODE D'EMISSION
+------------------------------------------------------------------------------
+
+ PERIODE    PUISSANCE (W)    AUTONOMIE       GAIN    PART REPOS   ADMISSIBLE
+ --------------------------------------------------------------------------
+ 1 s             0.024716     215.3 h   -16.5 %         67.1 %          oui
+ 2 s             0.020647     257.8 h    +0.0 %         80.3 %          oui
+ 5 s             0.018205     292.3 h   +13.4 %         91.1 %          oui
+ 10 s            0.017392     306.0 h   +18.7 %         95.3 %          non
+ 15 s            0.017120     310.9 h   +20.6 %         96.8 %          non
+ 30 s            0.016849     315.9 h   +22.5 %         98.4 %          non
+ 60 s            0.016713     318.4 h   +23.5 %         99.2 %          non
+ 120 s           0.016646     319.7 h   +24.0 %         99.6 %          non
+ 300 s           0.016605     320.5 h   +24.3 %         99.8 %          non
+ 600 s           0.016591     320.8 h   +24.4 %         99.9 %          non
+
+------------------------------------------------------------------------------
+ 4. RESULTAT PRINCIPAL : LA PERIODE N'EST PAS LE BON LEVIER
+------------------------------------------------------------------------------
+
+ Dans la configuration actuelle, une emission toutes les 2 s,
+ l'autonomie atteint 257.8 h. La part de la consommation imputable
+ a la veille et a l'ecoute represente deja 80.3 % du total.
+
+ Il en resulte que l'allongement de la periode d'emission ne peut
+ produire qu'un gain limite. Meme en supprimant integralement les
+ emissions, l'autonomie plafonnerait a 321.0 h, soit un gain
+ maximal de 24.5 % par rapport a la configuration actuelle.
+
+ Le levier determinant n'est donc pas la cadence d'emission mais
+ la consommation de veille. Une mise en sommeil du module radio
+ entre deux emissions, technique usuelle sur les noeuds LoRaWAN,
+ agirait directement sur ce terme dominant.
+
+ A titre indicatif, une reduction de la puissance de repos dans
+ les proportions suivantes conduirait aux autonomies ci-dessous,
+ a periode d'emission inchangee :
+
+ REDUCTION DE LA VEILLE        AUTONOMIE         GAIN
+ ------------------------------------------------------
+ aucune                         257.8 h        +0 %
+ 50 %                           430.7 h       +67 %
+ 80 %                           720.7 h      +180 %
+ 90 %                           929.3 h      +261 %
+ 95 %                          1086.6 h      +322 %
+
+ Ce resultat oriente la conception d'un deploiement reel : le
+ dimensionnement doit porter en priorite sur le mode veille du
+ noeud, non sur la frequence des mesures.
+
+------------------------------------------------------------------------------
+ 5. COUPLAGE AVEC LA CAPACITE DE DETECTION
+------------------------------------------------------------------------------
+
+ L'allongement de la periode d'emission n'est pas sans effet sur
+ la surveillance. Deux contraintes le limitent.
+
+ Premiere contrainte : le delai de detection d'une panne ne peut
+ etre inferieur a la periode d'emission. Un capteur qui n'emet
+ qu'une fois par minute ne peut voir sa defaillance constatee en
+ moins d'une minute.
+
+ Seconde contrainte : la regle de silence declare un noeud
+ defaillant apres 15 s sans message. Si la periode approche ce
+ seuil, un noeud sain est declare silencieux entre deux emissions
+ normales. En retenant une marge de 3 periodes, la periode
+ admissible ne peut exceder 5.0 s.
+
+ PERIODE         AUTONOMIE  DELAI MINIMAL     ADMISSIBLE
+ ----------------------------------------------------------
+ 1 s               215.3 h            1 s            oui
+ 2 s               257.8 h            2 s            oui
+ 5 s               292.3 h            5 s            oui
+ 10 s              306.0 h           10 s            non
+ 15 s              310.9 h           15 s            non
+ 30 s              315.9 h           30 s            non
+ 60 s              318.4 h           60 s            non
+ 120 s             319.7 h          120 s            non
+ 300 s             320.5 h          300 s            non
+ 600 s             320.8 h          600 s            non
+
+------------------------------------------------------------------------------
+ 6. CONFIGURATION RECOMMANDEE
+------------------------------------------------------------------------------
+
+ Sous la contrainte de la regle de silence, la periode la plus
+ econome demeure 5 s. Elle porte l'autonomie de 257.8 h a
+ 292.3 h, soit un gain de 13.4 %, pour un delai de detection
+ minimal porte de 2 s a 5 s.
+
+ Ce reglage suppose toutefois de reconsiderer conjointement le
+ seuil de silence : les deux parametres ne peuvent etre fixes
+ independamment l'un de l'autre. Un seuil de silence egal a
+ trois periodes constitue un compromis raisonnable, en ce qu'il
+ tolere la perte de deux messages consecutifs avant de conclure
+ a une defaillance.
+
+ Il reste que le gain obtenu, de l'ordre de 13 %, demeure sans
+ commune mesure avec celui qu'apporterait une reduction de la
+ consommation de veille. La conclusion d'ingenierie est donc
+ claire : l'optimisation doit porter sur le mode veille du
+ noeud, la cadence d'emission etant contrainte par l'exigence
+ de surveillance.
+
+------------------------------------------------------------------------------
+ 7. LIMITES
+------------------------------------------------------------------------------
+
+ Le modele est identifie sur le comportement energetique de
+ CupCarbon, qui applique un cout unitaire constant par emission
+ et une consommation de veille invariante. Un noeud reel voit sa
+ capacite de batterie varier avec la temperature, dans une
+ proportion notable sur un site ou l'ecart thermique annuel
+ depasse vingt degres, et sa batterie vieillit.
+
+ A cela s'ajoute le terme d'ecoute du trafic voisin, mis en
+ evidence au paragraphe 2 et non separable des autres avec les
+ donnees disponibles. Son isolement supposerait une campagne
+ specifique, ou un noeud unique emettrait sans voisin actif.
+
+ Les autonomies presentees constituent donc des bornes
+ superieures, exploitables pour comparer des configurations entre
+ elles mais non pour dimensionner un deploiement sans marge.
+
+==============================================================================

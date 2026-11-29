@@ -1,0 +1,13 @@
+CAMPAGNE ML-10
+ete_normal - S5 - blocage
+
+Periode simulee : 2 jour(s) a partir du 2026-06-23 00:00:00 (96 mesures, 30 min reelles = 2 s simulees, 192 s dans CupCarbon)
+Topologie : directe capteurs -> SINK_9 ; S6 sans script
+Panne : blocage sur S5 a partir du cycle 12 (t = 24 s simule, 2026-06-23 +6 h)
+Amplitude (Ghinea et al. 2023) en ecart-type annuel : 4.87
+
+Etapes :
+  1. CupCarbon ferme : Copy-Item scenarios\ML-10\*.csc scripts\ -Force
+  2. Ouvrir CupCarbon, lancer la simulation, attendre la fin + 5 s
+  3. py detecteur_ml_cupcarbon.py ML-10
+  4. py archiver_campagne.py ML-10

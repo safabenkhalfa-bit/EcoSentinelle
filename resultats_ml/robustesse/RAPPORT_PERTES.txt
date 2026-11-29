@@ -1,0 +1,36 @@
+==============================================================================
+ ECO-SENTINELLE - ETUDES COMPLEMENTAIRES (2026-11-03 14:58)
+==============================================================================
+ Campagnes : ML-01-R ML-02-R ML-03-R ML-04-R ML-05-R ML-06-R ML-07-R ML-08-R ML-09-R ML-10-R ML-11-R ML-12-R ML-13-R
+ Detecteurs : v1, v2
+
+==============================================================================
+ 4. ROBUSTESSE AUX PERTES DE PAQUETS (pertes aleatoires independantes)
+==============================================================================
+ Taux : 0 %, 5 %, 10 %, 20 %, 30 % ; 10 tirages par taux et par campagne
+
+ Detecteur v1 (fausses alertes : moyenne par tirage, 13 campagnes) :
+            detection_%  delai_median_h  couverture_%  fa_lignes  fa_episodes IC95_detection
+taux_perte                                                                                  
+0.00               58.3             8.5          20.2       61.0         13.0      [33 ; 83]
+0.05               63.3             8.5          19.2       58.0         14.1      [38 ; 88]
+0.10               69.2            17.0          18.1       54.8         12.7      [44 ; 92]
+0.20               72.5            17.0          16.4       49.5         18.1      [48 ; 92]
+0.30               65.0            17.0          13.5       43.4         17.2      [41 ; 87]
+
+ Detecteur v2 (fausses alertes : moyenne par tirage, 13 campagnes) :
+            detection_%  delai_median_h  couverture_%  fa_lignes  fa_episodes IC95_detection
+taux_perte                                                                                  
+0.00               66.7            12.8          20.4        3.0          2.0      [42 ; 92]
+0.05               67.5            17.0          19.2        3.8          2.5      [43 ; 88]
+0.10               70.0            17.0          18.2        4.1          2.7      [45 ; 91]
+0.20               72.5            17.0          16.4        9.0          5.4      [48 ; 95]
+0.30               65.0            17.0          13.5        9.6          5.7      [43 ; 87]
+
+ Lecture : une mesure perdue est une case vide ; les caracteristiques sont
+ calculees sur les mesures restantes. Pas de reentrainement. Seules les alarmes
+ portant sur une mesure RECUE sont comptees. Une hausse de la detection avec les
+ pertes, si les IC se recouvrent et que le delai augmente, n'est pas une amelioration :
+ les trous rendent certaines pannes limites visibles par hasard.
+
+ Duree : 5 min

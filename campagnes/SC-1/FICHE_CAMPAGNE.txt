@@ -1,0 +1,92 @@
+==============================================================================
+ FICHE DE CAMPAGNE - SC-1
+ Eco-Sentinelle, station K1, lagune de Korba
+==============================================================================
+
+ Scenario      : Arret du capteur S4 (oxygene dissous)
+ Archive le    : 2026-08-10 12:33:06
+ Note          : arret capteur S4 a t=48 s, duree 102 s
+
+------------------------------------------------------------------------------
+ SENSCRIPTS ATTACHES AUX NOEUDS
+------------------------------------------------------------------------------
+   GW_passerelle.csc
+   S1_temperature.csc
+   S2_ph.csc
+   S3_conductivite.csc
+   S4_oxygene.csc
+   S5_potentiel.csc
+   S5_redox.csc
+
+------------------------------------------------------------------------------
+ VOLUMETRIE
+------------------------------------------------------------------------------
+   Journal de simulation : 6464 lignes
+   Mesures supervisees   : 362
+   Alertes journalisees  : 261
+
+------------------------------------------------------------------------------
+ A REMPLIR APRES LECTURE DU RAPPORT DE METRIQUES
+------------------------------------------------------------------------------
+   Instant reel de la panne (t_panne)  : ......... s
+   Instant de la premiere alerte       : ......... s
+   Delai de detection                  : ......... s
+   Interpretation de l'ecart avec SC-0 :
+     ....................................................
+     ....................................................
+Instant reel de la panne (t_panne)  : 48 s
+   Instant de la premiere alerte       : 61 s (SILENCE, 46 s + 15 s)
+   Delai de detection                  : 13 s
+
+   METRIQUES OBSERVEES
+     Duree analysee       : 102.39 s
+     Messages S4          : 28  (contre 52 en SC-0)
+     Messages S1,S2,S3,S5 : 52  (identiques a SC-0)
+     Energie S4           : 1.925 J  -  autonomie 283.0 h
+     Energie des autres   : 2.121 J  -  autonomie 256.9 h
+     PDR                  : 100.00 %
+
+   ARTEFACT DE SIMULATION A DOCUMENTER
+     Le SenScript comporte une instruction loop qui relance le
+     programme apres les 48 cycles, soit 96 s. La simulation ayant
+     dure 102 s, le noeud S4 a repris ses emissions a t = 96 s, ce
+     qui explique les 28 messages au lieu des 24 programmes. La
+     fenetre de panne exploitable s'etend donc de t = 48 s a
+     t = 96 s. Le tableau de bord a correctement signale cette
+     reprise par un message INFO "Reprise des emissions du noeud S4",
+     ce qui confirme au passage sa capacite a constater un
+     retablissement.
+
+   INTERPRETATION
+     1. Detection reactive et non preventive
+        L'alerte survient 13 s apres la panne, soit le seuil de
+        tolerance au silence. Contrairement a SC-2, ou l'epuisement
+        progressif de la batterie permettait un avertissement 8 s
+        avant la defaillance, l'arret d'un capteur est brutal et ne
+        laisse aucun signe precurseur. Le delai de detection depend
+        donc de la nature de la panne autant que de la qualite du
+        systeme de surveillance.
+
+     2. Confirmation de la limite du PDR
+        Le PDR reste a 100.00 % alors que le parametre le plus
+        critique du site n'est plus mesure pendant 48 s. Ce constat,
+        deja etabli en SC-2, se verifie sur un mode de defaillance
+        different : la metrique est aveugle a toute defaillance de
+        l'emetteur, quelle qu'en soit la cause.
+
+     3. Effet energetique paradoxal
+        Le noeud en panne consomme 1.925 J contre 2.121 J pour les
+        noeuds sains, soit une autonomie extrapolee de 283 h contre
+        257 h. Un capteur defaillant apparait donc comme le noeud le
+        plus econome du reseau. Toute strategie de supervision fondee
+        sur la seule consommation energetique classerait ce noeud
+        parmi les mieux portants.
+
+     4. Gravite operationnelle
+        S4 mesure l'oxygene dissous, parametre le plus critique de la
+        lagune en periode estivale. Pendant les 48 s d'arret, sept
+        depassements du seuil de 3.0 mg/L auraient du etre signales
+        et ne l'ont pas ete. En exploitation reelle, un episode
+        d'hypoxie pourrait donc passer totalement inapercu, alors
+        que l'ensemble des indicateurs reseau resterait au vert.
+==============================================================================
